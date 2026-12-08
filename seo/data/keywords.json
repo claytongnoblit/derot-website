@@ -689,7 +689,9 @@
       "content_type": "how-to",
       "angle": "Leaving fight-or-flight with the exhale, illustrated with what happens during an agitating feed.",
       "seasonality": [],
-      "status": "queued"
+      "status": "published",
+      "post": "get-out-of-fight-or-flight",
+      "published": "2026-12-08"
     },
     {
       "keyword": "fight or flight response",
@@ -701,8 +703,9 @@
       "content_type": "explainer",
       "angle": "The stress response explained through a modern trigger: the infinite scroll.",
       "seasonality": [],
-      "status": "queued",
-      "notes": "Encyclopedic SERP (Cleveland Clinic, Simply Psychology)."
+      "status": "covered",
+      "notes": "Encyclopedic SERP (Cleveland Clinic, Simply Psychology).",
+      "covered_by": "get-out-of-fight-or-flight"
     },
     {
       "keyword": "stuck in fight or flight",
@@ -714,8 +717,9 @@
       "content_type": "faq",
       "angle": "Why you feel stuck switched on and the small repeated resets that help.",
       "seasonality": [],
-      "status": "queued",
-      "notes": "Reddit and therapist blogs rank."
+      "status": "covered",
+      "notes": "Reddit and therapist blogs rank.",
+      "covered_by": "get-out-of-fight-or-flight"
     },
     {
       "keyword": "how to activate parasympathetic nervous system",
@@ -3236,9 +3240,10 @@
       "content_type": "how-to",
       "angle": "How to come down after a stress spike (including one set off by a feed), with honest notes on how long it takes.",
       "seasonality": [],
-      "status": "queued",
+      "status": "covered",
       "source": "expansion",
-      "added": "2026-10-18"
+      "added": "2026-10-18",
+      "covered_by": "get-out-of-fight-or-flight"
     },
     {
       "keyword": "how long to reset nervous system",
@@ -3250,9 +3255,10 @@
       "content_type": "faq",
       "angle": "An honest timeline: a few slow breaths can shift how you feel within minutes, while a lasting change in baseline comes from practising often.",
       "seasonality": [],
-      "status": "queued",
+      "status": "covered",
       "source": "expansion",
-      "added": "2026-10-18"
+      "added": "2026-10-18",
+      "covered_by": "get-out-of-fight-or-flight"
     },
     {
       "keyword": "how long to do physiological sigh",
