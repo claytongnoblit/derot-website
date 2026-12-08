@@ -1,0 +1,287 @@
+{
+  "title_options": [
+    "Why does box breathing make me anxious? Causes and gentler fixes",
+    "Box breathing making you anxious? Why it happens and what to try instead",
+    "Why box breathing can backfire (and the no-hold rhythm that often feels better)"
+  ],
+  "search_intent": "Informational and troubleshooting. The searcher has tried box breathing and felt more anxious, dizzy, or short of air. They want to know why it happens, whether they are doing it wrong or something is wrong with them, whether it is safe, and what to do instead. They need a quick reassuring answer, plain mechanisms, graded fixes, and an alternative technique.",
+  "serp_summary": "No top result answers this exact question. Results are generic box breathing how-tos (Cleveland Clinic, Healthline, Medical News Today, Calm, Psychology Today, LifeStance, Navy SEAL syndications) that present 4-4-4-4 as calming for everyone. At most they say \"stay at your comfort level\" or \"sit down if dizzy.\" Patient.info comes closest: one line saying box breathing may not suit people who become very conscious of their breathing, plus a therapist suggesting a slightly longer out-breath. Forums (CAMH community, Hacker News) show real people getting dizzy or panicky. None uses an FAQ format, explains air hunger, CO2, or over-breathing, offers graded fixes, mentions that research tailored hold length to each person, or admits how small the evidence comparing techniques is.",
+  "gaps": [
+    "Permission backed by evidence: box breathing worked about as well as cyclic sighing on average for state anxiety in Balban 2023, but that study sized holds to each person's CO2 tolerance (3-4 s up to 8-10 s). The holds are meant to fit you.",
+    "Plain explanation of three mechanisms: air hunger from rising CO2 during holds (stronger in people prone to panic), over-breathing through big inhales that lowers CO2 and causes dizziness and tingling, and tense breath-watching (present this one as a hypothesis).",
+    "Graded fixes to try before quitting: 3-3-3-3 or 2-2-2-2, a soft open-throat pause, small nose breaths, dropping the empty-lung hold first. Label them as practical suggestions that studies have not tested.",
+    "A no-hold alternative (Calm 4-6, which works out to 6 breaths per minute), stated honestly: a longer exhale is not proven better for HRV, and the case for it is that it has no holds and is easy to do.",
+    "A 60-second mid-scroll script for switching from box breathing to 4-6, when the feed has already wound you up.",
+    "Honesty about evidence: the meta-analysis effects are small to medium, breathing-only effects on state anxiety are inconsistent, and the comparison trials are small.",
+    "Clear safety notes on breath holds, dizziness, panic history, and symptoms happening for the first time."
+  ],
+  "outline": [
+    {
+      "h2": "Why does box breathing make me anxious? The quick answer",
+      "points": [
+        "40-60 word standalone answer: the holds can trigger air hunger as CO2 rises, big inhales can tip you into over-breathing, and close counting can make you watch your breath tensely. This is about fit, not failure.",
+        "Define box breathing (4-4-4-4: inhale, hold, exhale, hold). One line of arithmetic: about 3.75 breaths per minute.",
+        "Reframe: in Balban 2023, box breathing reduced state anxiety about as much as cyclic sighing on average, and the researchers sized the holds to each person's CO2 tolerance.",
+        "Link the glossary entry for box breathing if it exists, and link the box breathing timer."
+      ]
+    },
+    {
+      "h2": "Why breath holds can feel like air hunger",
+      "points": [
+        "CO2 builds up during a hold, and the brain can read that as not enough air (the suffocation alarm hypothesis, Kyriakoulis 2021).",
+        "People with panic disorder end voluntary breath holds sooner, even with similar CO2 levels (Asmundson & Stein, via the Telch review).",
+        "What it feels like: a tight throat, an urge to gulp, the count turning into a countdown.",
+        "The empty-lung hold is often the harder one (present this as observation, not research)."
+      ]
+    },
+    {
+      "h2": "Are you over-breathing on the inhale? Why box breathing makes you dizzy",
+      "points": [
+        "Meuret et al.: 'the usual instruction to breathe slowly can actually lead to decreases in pCO2' because people take deeper breaths.",
+        "Low CO2 causes lightheadedness, tingling, a pounding heart, and the feeling you can't catch your breath (MedlinePlus, NHS).",
+        "Usually unpleasant but not harmful, and it settles as your breathing calms down.",
+        "Cleveland Clinic: breathe 'very gently and not straining.'"
+      ]
+    },
+    {
+      "h2": "When counting turns into watching your breath",
+      "points": [
+        "Patient.info: box breathing 'might not suit people who become very conscious of their breathing when they're anxious.'",
+        "Present this as a plausible explanation, not an established finding.",
+        "Chin 2024 notes that deep breathing can sometimes worsen anxiety, especially in panic disorder."
+      ]
+    },
+    {
+      "h2": "Quick fixes to try before you give up on box breathing",
+      "points": [
+        "Numbered steps: shorten to 3-3-3-3 or 2-2-2-2 (try them in the custom timer).",
+        "Make the hold a soft pause with an open throat, not a clamped one.",
+        "Take small nose breaths: sip, don't gulp.",
+        "Drop the empty-lung hold first, then both holds if needed.",
+        "Make clear these are our suggestions and haven't been tested in studies. Stop if you feel dizzy."
+      ]
+    },
+    {
+      "h2": "A gentler alternative: long-exhale 4-6 breathing with no holds",
+      "points": [
+        "Inhale 4, exhale 6: 10 seconds per breath, so 6 breaths per minute, the rate that comes up most consistently in slow-breathing research (Zaccaro, as background).",
+        "Vahrmeyer quote: let the out-breath be slightly longer than the in-breath.",
+        "Be honest: Meehan & Shaffer 2024 found no HRV difference between 1:1 and 1:2 ratios. The real case for 4-6 is that there are no holds and it's easy.",
+        "Cyclic sighing is another no-hold option (Balban). Link the physiological sigh tool and the calm 4-6 tool."
+      ]
+    },
+    {
+      "h2": "A 60-second script for switching mid-scroll",
+      "points": [
+        "Set the scene: you're 20 minutes into the feed, jaw tight, which is the worst moment to wrestle with a hold.",
+        "Script: put the phone down or stop scrolling, drop your shoulders, take 2 normal breaths, then do 5-6 rounds of inhale 4 through the nose and exhale 6 through soft lips, keeping the breaths small.",
+        "If box breathing usually works for you, try one round of 3-3-3-3 first and switch if you feel air hunger.",
+        "One light DeRot mention: it pauses your scroll so you can reset with a few calming breaths, with Calm 4-6 as the default (pre-launch, link to the newsletter)."
+      ]
+    },
+    {
+      "h2": "What the evidence does and doesn't show",
+      "points": [
+        "Fincham 2023: 12 RCTs, 785 adults, stress g = -0.35 (small to medium), moderate risk of bias, and pace didn't moderate the effect.",
+        "Chin 2024: breathing-only effects on state anxiety were inconsistent (I² = 96%).",
+        "Balban: small groups (21 people did box breathing), 4 weeks only, conflict of interest, and 10% reported negative experiences.",
+        "Conclusion: no technique works for everyone, so choose the one that feels good."
+      ]
+    },
+    {
+      "h2": "When to stop and when to get help",
+      "points": [
+        "Stop if you feel dizzy, tingly, or short of air. Sit down and breathe normally.",
+        "Take care with breath holds if you have a history of panic, are pregnant, have a heart or lung condition, or have a history of fainting. Never do holds in water or while driving.",
+        "If symptoms are happening for the first time or don't settle, seek medical care.",
+        "If breathing exercises reliably make things worse, talk to a GP or therapist. Breathing retraining approaches exist for panic. In a crisis, call 988 in the US or local emergency services."
+      ]
+    }
+  ],
+  "questions": [
+    "Why does box breathing make me dizzy or lightheaded? Is that dangerous?",
+    "Can I do box breathing without the holds? Is 3-3-3-3 still box breathing?",
+    "Is it bad to hold your breath when you're anxious?",
+    "Why do I feel like I can't get a full breath during breathing exercises?",
+    "Should I breathe through my nose or mouth for box breathing?",
+    "Can breathing exercises trigger a panic attack?",
+    "Box breathing vs 4-7-8 vs cyclic sighing: which is best for anxiety?"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "publisher": "Cell Reports Medicine (Balban et al.)",
+      "year": "2023",
+      "key_findings": "Remote RCT, 108 randomized, 5 min a day for 28 days. Box breathing holds were set by a CO2 tolerance test (3-4 s, 5-6 s, or 8-10 s). State anxiety change: box -3.75, sighing -3.85, no significant difference between groups. Only sighing reduced respiratory rate and differed from mindfulness on positive affect. 10% reported negative experiences. Exploratory study with a conflict of interest."
+    },
+    {
+      "id": "S2",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "title": "Cyclic sighing can help breathe away anxiety",
+      "publisher": "Stanford Medicine",
+      "year": "2023",
+      "key_findings": "Lay summary of Balban. Says 111 volunteers, 5 min a day for a month. Describes cyclic sighing as a double inhale followed by a long exhale."
+    },
+    {
+      "id": "S3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/",
+      "title": "Effect of breathwork on stress and mental health: a meta-analysis of RCTs",
+      "publisher": "Scientific Reports (Fincham et al.)",
+      "year": "2023",
+      "key_findings": "12 RCTs, 785 adults. Stress g = -0.35 (95% CI -0.55 to -0.14). Pacing did not moderate the effect. Moderate risk of bias."
+    },
+    {
+      "id": "S4",
+      "url": "https://frontiersin.org/articles/10.3389/fpsyg.2024.1412928/full",
+      "title": "A systematic review of brief respiratory, embodiment, cognitive, and mindfulness interventions to reduce state anxiety",
+      "publisher": "Frontiers in Psychology (Chin et al.)",
+      "year": "2024",
+      "key_findings": "12 RCTs. Breathing-only interventions were not significant vs control (g = -0.46, I² = 96%). Notes deep breathing can sometimes worsen anxiety, especially in panic disorder."
+    },
+    {
+      "id": "S5",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2890048",
+      "title": "Feedback of end-tidal pCO2 as a therapeutic approach for panic disorder",
+      "publisher": "Journal of Psychiatric Research (Meuret et al.)",
+      "year": "2008",
+      "key_findings": "Says the usual instruction to breathe slowly can lower pCO2 through deeper breaths. 37 adults with panic disorder. Preliminary, with no active control."
+    },
+    {
+      "id": "S6",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11310264",
+      "title": "Do longer exhalations increase HRV during slow-paced breathing?",
+      "publisher": "Applied Psychophysiology and Biofeedback (Meehan & Shaffer)",
+      "year": "2024",
+      "key_findings": "At 6 breaths/min, no HRV difference between 1:1 and 1:2 ratios (N = 26, replication N = 16). Prior studies are mixed. Recommends respecting client preference and avoiding overbreathing."
+    },
+    {
+      "id": "S7",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpsyt.2021.784884/full",
+      "title": "Cold facial immersion, breath holding and CO2 challenge in panic disorder",
+      "publisher": "Frontiers in Psychiatry (Kyriakoulis et al.)",
+      "year": "2021",
+      "key_findings": "Describes the suffocation alarm hypothesis: the brain misreads rising CO2 as not enough air. Panic disorder is associated with air hunger. Use for mechanism only."
+    },
+    {
+      "id": "S8",
+      "url": "https://labs.la.utexas.edu/telch/files/2015/02/Biological-Challenge-Manipulation.pdf",
+      "title": "Biological challenge manipulation",
+      "publisher": "University of Texas at Austin, Telch lab",
+      "year": "n.d.",
+      "key_findings": "Reports Asmundson & Stein 1994: people with panic disorder held their breath for significantly shorter times than controls despite similar end-tidal CO2."
+    },
+    {
+      "id": "S9",
+      "url": "https://medlineplus.gov/ency/article/003071.htm",
+      "title": "Hyperventilation",
+      "publisher": "MedlinePlus, US National Library of Medicine",
+      "year": "current",
+      "key_findings": "Excess breathing lowers blood CO2 and causes lightheadedness, tingling, a pounding heart, and the feeling you can't catch your breath. Rapid breathing for the first time may be an emergency."
+    },
+    {
+      "id": "S10",
+      "url": "https://royalberkshire.nhs.uk:443/media/wrfeeeki/hyperventilation-syndrome_jun22.pdf",
+      "title": "Hyperventilation syndrome",
+      "publisher": "Royal Berkshire NHS Foundation Trust",
+      "year": "2022",
+      "key_findings": "Over-breathing symptoms include tingling, dizziness, and air hunger. Described as very unpleasant but not harmful, settling as breathing slows. Verify wording before quoting."
+    },
+    {
+      "id": "S11",
+      "url": "https://patient.info/features/mental-health/box-breathing-simple-technique-surprising-results",
+      "title": "Box breathing: simple technique, surprising results",
+      "publisher": "Patient.info",
+      "year": "n.d.",
+      "key_findings": "Says box breathing may not suit people who become very conscious of their breathing when anxious. Vahrmeyer suggests a slightly longer out-breath."
+    },
+    {
+      "id": "S12",
+      "url": "https://health.clevelandclinic.org/box-breathing-benefits/",
+      "title": "Box breathing benefits",
+      "publisher": "Cleveland Clinic",
+      "year": "n.d.",
+      "key_findings": "4-4-4-4 through the nose. 'Stay at your comfort level, making sure you're breathing very gently and not straining.'"
+    },
+    {
+      "id": "S13",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnhum.2018.00353/full",
+      "title": "How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing",
+      "publisher": "Frontiers in Human Neuroscience (Zaccaro et al.)",
+      "year": "2018",
+      "key_findings": "Slow breathing under 10 breaths/min is linked to higher HRV and better emotional states. Mechanisms are still under debate."
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "In a 28-day remote trial (108 randomized, 5 min a day), box breathing reduced state anxiety by 3.75 points vs 3.85 for cyclic sighing, with no significant difference between groups.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "Box breathing hold length in the trial was set by each person's CO2 tolerance: 3-4 s for low tolerance, 5-6 s for moderate, and 8-10 s for high.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "About 10% of participants reported negative experiences in the debrief, and only 21 people were in the box breathing group.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "Cyclic sighing is a double inhale followed by a long exhale. Stanford's summary describes 111 volunteers practicing 5 minutes a day for a month.",
+      "source_id": "S2"
+    },
+    {
+      "fact": "A meta-analysis of 12 RCTs (785 adults) found a small to medium effect of breathwork on stress (g = -0.35), with most studies at moderate risk of bias.",
+      "source_id": "S3"
+    },
+    {
+      "fact": "Breathing-only interventions for state anxiety were not significant vs control, with very high heterogeneity (I² = 96%), and deep breathing can sometimes worsen anxiety, especially in panic disorder.",
+      "source_id": "S4"
+    },
+    {
+      "fact": "Meuret et al.: 'the usual instruction to breathe slowly can actually lead to decreases in pCO2,' attributed to deeper breaths.",
+      "source_id": "S5"
+    },
+    {
+      "fact": "At 6 breaths per minute, a 1:2 inhale-to-exhale ratio produced no more HRV than 1:1 (N = 26 plus a replication of 16).",
+      "source_id": "S6"
+    },
+    {
+      "fact": "The suffocation alarm hypothesis proposes that panic arises when the brain misreads rising CO2 as not enough air.",
+      "source_id": "S7"
+    },
+    {
+      "fact": "People with panic disorder held their breath for significantly shorter times than controls despite no difference in end-tidal CO2 (Asmundson & Stein 1994).",
+      "source_id": "S8"
+    },
+    {
+      "fact": "Excessive breathing lowers blood CO2, causing lightheadedness, tingling, a pounding heartbeat, and feeling as if you can't catch your breath.",
+      "source_id": "S9"
+    },
+    {
+      "fact": "Box breathing 'might not suit people who become very conscious of their breathing when they're anxious.'",
+      "source_id": "S11"
+    },
+    {
+      "fact": "Cleveland Clinic advises breathing 'very gently and not straining' during box breathing.",
+      "source_id": "S12"
+    },
+    {
+      "fact": "Slow breathing under 10 breaths per minute is associated with higher HRV and better emotional states, though the mechanisms are still debated.",
+      "source_id": "S13"
+    }
+  ],
+  "safety_notes": [
+    "Stop if you feel dizzy, lightheaded, tingly, or short of air. Sit down and return to normal, relaxed breathing. These symptoms usually settle (S9, S10).",
+    "Breath holds are not for everyone: take care with a history of panic attacks or panic disorder, pregnancy, heart or lung conditions, or a history of fainting. Check with a doctor first. Never practice holds in water or while driving.",
+    "Don't force big breaths. Keep them small and through the nose, with soft holds and no strain (S5, S12).",
+    "If rapid breathing, chest pain, or breathlessness happens for the first time or doesn't settle, seek medical care (S9).",
+    "Make no treatment claims: breathing may help you feel calmer but does not treat anxiety or panic disorder. If exercises reliably make distress worse, or anxiety persists, talk to a GP or therapist.",
+    "In a crisis, contact local emergency services or call or text 988 in the US.",
+    "Present the quick fixes (3-3-3-3, soft holds, dropping the second hold) as untested practical suggestions.",
+    "Use the Balban sample as 108 randomized. Don't quote 'Breathwork may help some but not others' unless it can be confirmed verbatim. Verify the NHS wording before quoting."
+  ],
+  "word_count_target": 1800,
+  "dropped_sources": [],
+  "research_notes": "I've finished the research (all 10 searches used, plus page fetches) and am writing up the notes now.\n\n# Research notes: why does box breathing make me anxious\n\n## SERP ANALYSIS\n\n**What ranks:** No page in the top results answers this exact question. The results are general box breathing explainers:\n- **Cleveland Clinic** (`health.clevelandclinic.org/box-breathing-benefits/`): a quoted-expert how-to with a benefits list. Its only safety advice is \"Stay at your comfort level, making sure you're breathing very gently and not straining\" and \"You don't want to go too slowly or too quickly.\" It doesn't mention dizziness, never suggests shorter counts, and only talks about stretching the count out over time.\n- **Patient.info feature:** the closest match. It says box breathing \"might not suit people who become very conscious of their breathing when they're anxious.\" Psychotherapist Mark Vahrmeyer suggests \"simply slowing the breath and allowing the out-breath to be slightly longer than the in-breath may be more helpful.\" That's one sentence, with no physiology and no script.\n- **Medical News Today, Healthline (including a COPD page), Calm blog, Psychology Today, LifeStance, Klarity, Deseret, Yahoo/AOL syndication, Bustle, HowStuffWorks, Inverse:** standard \"Navy SEAL\" how-tos. Some add a line that dizziness is common at first, that you shouldn't count so slowly you get lightheaded, and that you should sit and breathe normally if dizzy.\n- **Forums:** an evolutionhealth.care (CAMH) community thread where a poster with panic attacks got dizzy \"within moments,\" and a Hacker News thread. I found no Reddit thread for this exact query.\n\n**Format:** listicle-style how-tos and benefits explainers. None uses an FAQ format built around the backfire problem.\n\n**What they do well:** clear 4-4-4-4 steps and short, readable sections.\n\n**What they miss or get wrong:**\n- They frame box breathing as universally calming, so a reader who reacts badly assumes they're doing it wrong.\n- None explains why the holds can feel like air hunger: CO2 builds up during a hold, and people prone to panic are more sensitive to that.\n- None explains that trying to breathe slowly can make some people over-breathe by taking bigger breaths, which lowers CO2 and causes dizziness and tingling.\n- None offers graded fixes (3-3-3-3, a soft open-throat hold, nose breathing, dropping the second hold) or a decision path for when to switch techniques.\n- None mentions that in the main comparison study, box breathing holds were sized to each person's CO2 tolerance (3-4 s up to 8-10 s). Even the research didn't use one fixed count for everyone.\n- None is honest about how small the comparative evidence is, and none gives a real-moment script.\n\n## GAPS AND ANGLE\n\n1. **Permission, backed by evidence.** In Balban 2023, box breathing reduced state anxiety about as much as cyclic sighing on average (−3.75 vs −3.85, no significant difference). So box breathing isn't \"bad.\" The real issue is fit for the individual, and the study itself scaled hold length to each person's CO2 tolerance. That makes this a strong, citable reframe: \"the holds are supposed to fit you, not the other way round.\"\n2. **Three plain mechanisms:**\n   - **(a) Air hunger from holds.** CO2 rises during a hold. The suffocation-alarm idea, and evidence that people with panic disorder end voluntary breath holds sooner, explain why a hold can feel threatening.\n   - **(b) Over-breathing on the inhale.** Meuret et al. note \"the usual instruction to breathe slowly can actually lead to decreases in pCO2\" through deeper breaths. Low CO2 brings dizziness and tingling (MedlinePlus, NHS).\n   - **(c) Watching your breath tensely.** Anxiety amplifies breathing sensations (interoception research), and Patient.info's \"very conscious of their breathing\" line supports this. Frame it as a hypothesis, not an established finding.\n3. **Graded fixes before quitting:** 3-3-3-3 or 2-2-2-2; a soft \"pause at the top\" with an open throat instead of a clamped glottis; smaller nose breaths (\"sip, don't gulp\"); dropping the empty-lung hold first. These are practical suggestions from us, not study-tested.\n4. **The alternative: Calm 4-6 with no holds.** That's 10 s per breath, which is 6 breaths per minute, the most consistently supported element in slow-breathing research. Be honest that a longer exhale isn't proven better for HRV: Meehan & Shaffer 2024 found no difference between 1:1 and 1:2. The case for 4-6 is that there are no holds and it's easier to do. Vahrmeyer recommends something similar.\n5. **DeRot angle:** you apply this mid-scroll, when the feed has already wound you up, which is the worst time to start fighting air hunger in a hold. Give a 60-second script for switching from box to 4-6 and link to the /tools/ calm 4-6 and box timers (try 3-3-3-3 in the custom timer).\n6. **Evidence honesty:** the Fincham meta-analysis covers 12 RCTs, the effect is small to medium, and risk of bias is moderate. Chin 2024 found breathing-only interventions for state anxiety were inconsistent. Fincham coverage quotes \"Breathwork may help some but not others.\" Only quote that if the writer can confirm it verbatim in a cited source.\n\n## QUESTIONS (People Also Ask, forum style)\n- Why does box breathing make me feel more anxious or panicky?\n- Why does box breathing make me dizzy or lightheaded? Is that dangerous?\n- Why does box breathing not work for me?\n- Is it bad to hold your breath when you're anxious?\n- Can I do box breathing without the holds? Is 3-3-3-3 still box breathing?\n- Is breathing out longer than you breathe in better for anxiety?\n- Box breathing vs 4-7-8 vs cyclic sighing: which is best for anxiety?\n- Why do I feel short of air or like I can't get a full breath during breathing exercises?\n- Should I breathe through my nose or mouth for box breathing?\n- How long before box breathing starts to feel calming? (A forum poster said it took several minutes of practice.)\n- Can breathing exercises trigger a panic attack?\n\n## SOURCES\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9873947 | Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.) | Cell Reports Medicine | 2023 | Remote RCT, 5 min a day for 28 days. 108 randomized per Methods (Stanford news says 111): mindfulness 24, cyclic sighing 30, box 21, cyclic hyperventilation 33. Box holds were set by a CO2 tolerance test: 3-4 s per phase if tolerance was 0-20 s, 5-6 s for 25-45 s, 8-10 s for 50-75+ s. Positive affect change: sighing +1.89, box +1.84, hyperventilation +1.97, mindfulness +1.22. Only sighing differed significantly from mindfulness in the mixed model. State anxiety: box −3.75, sighing −3.85, mindfulness −3.95, hyperventilation −1.81, no significant differences between groups. Only sighing reduced respiratory rate significantly vs mindfulness. No HRV or resting heart rate changes in any group. 10% reported negative experiences in the debrief (not broken down by group, as far as I saw). Limitations: exploratory, retrospectively registered, adherence not verified, 4 weeks only, COI (Huberman/WHOOP).\nhttps://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html | Cyclic sighing can help breathe away anxiety | Stanford Medicine | 2023 | Lay summary of Balban; states 111 volunteers, 5 min a day for a month; cyclic sighing = long exhale after a double inhale.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/ | Effect of breathwork on stress and mental health: a meta-analysis of RCTs (Fincham, Strauss, Montero-Marin, Cavanagh) | Scientific Reports | 2023 | 12 RCTs, 785 adults. Stress g = −0.35 (95% CI −0.55 to −0.14), small to medium. Similar small-to-medium effects for anxiety and depression. Slow vs fast pacing didn't moderate the effect. Most studies at moderate risk of bias. Search ran to Feb 2022. PROSPERO CRD42022296709.\nhttps://frontiersin.org/articles/10.3389/fpsyg.2024.1412928/full | A systematic review of brief respiratory, embodiment, cognitive, and mindfulness interventions to reduce state anxiety (Chin, Gorman, Beck, Russell, Stephan, Harrison) | Frontiers in Psychology | 2024 | 12 RCTs. Breathing-only interventions weren't significant vs control: active breathing change g = −0.46 (CI −2.18 to 1.25, I² = 96%), passive attention to breath g = −0.21 (CI −0.75 to 0.34). Effects ranged from large to none depending on technique. Notes \"deep breathing in some cases can worsen anxiety,\" and that hyperventilation-style and deep breathing can intensify anxiety, especially in panic disorder. Moderate effects were consistent for combination techniques using passive attention.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2890048 | Feedback of end-tidal pCO2 as a therapeutic approach for panic disorder (Meuret, Wilhelm, Ritz, Roth) | Journal of Psychiatric Research | 2007/2008 | 37 adults with panic disorder (20 capnometry-assisted training, 17 wait-list). Quote: \"the usual instruction to breathe slowly can actually lead to decreases in pCO2,\" attributed to deeper breaths. pCO2 went from hypocapnic to normal, and 68% were panic-free at 12 months. Preliminary: no active control, uncontrolled follow-up.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11310264 | Do longer exhalations increase HRV during slow-paced breathing? (Meehan & Shaffer) | Applied Psychophysiology and Biofeedback | 2024 | At 6 breaths/min, 1:1 vs 1:2 inhale-to-exhale, N = 26 plus a replication with N = 16: no difference in time-, frequency-, or nonlinear HRV. Review of 9 prior studies: 4 favored longer exhales, 3 found no effect, others favored equal or longer inhales. Includes Bae et al. 2021 (n = 28; a longer exhale raised RMSSD and HF at about 14 breaths/min) and Lin et al. 2014 (n = 47; equal 5:5 gave higher LF). Clinical guidance: default to 1:1 respecting client preference, provided it doesn't cause problems such as overbreathing.\nhttps://www.frontiersin.org/articles/10.3389/fpsyt.2021.784884/full | Cold facial immersion, breath holding and CO2 challenge in panic disorder (Kyriakoulis et al.) | Frontiers in Psychiatry | 2021 | Describes the \"suffocation alarm\" hypothesis: panic arises when the brain misreads rising CO2 as not enough air. Panic disorder is associated with air hunger and dyspnea. Use for the mechanism only, not for intervention claims (a 2025 follow-up didn't support cold facial immersion).\nhttps://labs.la.utexas.edu/telch/files/2015/02/Biological-Challenge-Manipulation.pdf | Biological challenge manipulation (Telch & Jaimez review) | University of Texas at Austin lab | n.d. | Reports Asmundson & Stein (1994): people with panic disorder held their breath for significantly shorter times than people with social phobia or controls, despite no difference in end-tidal CO2. They may read breath-hold sensations as suffocation.\nhttps://medlineplus.gov/ency/article/003071.htm | Hyperventilation | MedlinePlus (US National Library of Medicine) | current | \"Excessive breathing creates a low level of carbon dioxide in your blood. This causes many of the symptoms.\" Symptoms include lightheadedness, dizziness, \"feeling as if you can't catch your breath,\" tingling, and a pounding heartbeat. Can happen with panic, anxiety, or stress. Contact a provider for rapid breathing the first time, which may be an emergency.\nhttps://royalberkshire.nhs.uk:443/media/wrfeeeki/hyperventilation-syndrome_jun22.pdf | Hyperventilation syndrome | Royal Berkshire NHS Foundation Trust | 2022 | Over-breathing symptoms: tingling in fingers or around the mouth, dizziness, palpitations, chest tightness, feeling unable to get enough air. Often happens at rest. \"Very unpleasant but not harmful,\" and symptoms settle as breathing slows. (Details came from a search summary; the writer should verify before quoting.)\nhttps://patient.info/features/mental-health/box-breathing-simple-technique-surprising-results | Box breathing: simple technique, surprising results | Patient.info | n.d. | \"Box breathing might not suit people who become very conscious of their breathing when they're anxious.\" Psychotherapist Mark Vahrmeyer: \"Rather than the four-four-four-four pattern, simply slowing the breath and allowing the out-breath to be slightly longer than the in-breath may be more helpful.\" The quote is verbatim, so it's usable with attribution.\nhttps://health.clevelandclinic.org/box-breathing-benefits/ | Box breathing benefits | Cleveland Clinic | n.d. | 4-4-4-4 through the nose, 3-4 rounds. \"Stay at your comfort level, making sure you're breathing very gently and not straining.\" Useful as authoritative support for \"gentle, not strained.\"\nhttps://www.frontiersin.org/articles/10.3389/fnhum.2018.00353/full | How breath-control can change your life: systematic review on psycho-physiological correlates of slow breathing (Zaccaro et al.) | Frontiers in Human Neuroscience | 2018 | Review of slow breathing under 10 breaths/min in healthy people. Linked to higher HRV and better emotional states, but the mechanisms are \"still under debate.\" Use for background only.\n\n## SAFETY\n- **Stop if dizzy, lightheaded, tingling, or short of air.** Go back to normal, relaxed breathing and stay seated. These are signs of over-breathing and low CO2 (MedlinePlus, NHS). They're unpleasant but usually settle as breathing slows.\n- **Breath holds aren't for everyone:** take care with a history of panic attacks or panic disorder (CO2 and breath-hold sensitivity), pregnancy, heart or lung conditions (Healthline has a COPD-specific box breathing page), or a history of fainting. Talk to a doctor first. Never practice holds in water or while driving.\n- **Don't force big breaths.** Slow-breathing instructions can push people into deeper breaths that lower CO2 (Meuret 2007). Keep breaths small and through the nose, and the holds soft (no clamped throat or strain), in line with Cleveland Clinic's \"very gently and not straining.\"\n- **First-time symptoms need checking.** If rapid breathing, chest pain, or breathlessness happen for the first time or don't settle after you stop, get medical care. It may be an emergency (MedlinePlus).\n- **No treatment claims.** Breathing may help you feel calmer, but it doesn't treat anxiety or panic disorder. If breathing exercises reliably make distress worse, or anxiety is persistent, talk to a GP or therapist. Breathing retraining and capnometry-guided approaches exist for panic.\n- **Crisis line:** if a reader may be in crisis, point to local emergency services or 988 in the US.\n\n**Notes for the writer:**\n- Use 108 (randomized, per the paper) for the Balban sample, or say \"about 110 adults,\" and link the PMC paper.\n- I couldn't load the Bae 2021 and Russo 2017 PubMed pages (bot check). They aren't listed as sources, so cite Bae through the Meehan & Shaffer review.\n- The 4-6 = 6 breaths/min and 4-4-4-4 ≈ 3.75 breaths/min figures are simple arithmetic, not sourced claims.\n- The quick fixes (3-3-3-3, soft holds, nose breathing, dropping the second hold first) are our practical suggestions. None of the sources tested them, so present them as things to try, not proven fixes."
+}
