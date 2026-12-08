@@ -2100,8 +2100,10 @@
       "content_type": "list",
       "angle": "Honest roundup of breathing apps, with DeRot as the one that shows up inside your scroll.",
       "seasonality": [],
-      "status": "queued",
-      "notes": "Listicles from Verywell, Healthline, app blogs."
+      "status": "published",
+      "notes": "Listicles from Verywell, Healthline, app blogs.",
+      "post": "best-breathing-apps",
+      "published": "2026-12-08"
     },
     {
       "keyword": "best breathing app for anxiety",
@@ -2374,7 +2376,7 @@
       "angle": "Apple's Breathe/Mindfulness reminders vs a breath that triggers when you actually need it.",
       "seasonality": [],
       "status": "covered",
-      "covered_by": "breathing-exercise-app-iphone"
+      "covered_by": "best-breathing-apps"
     },
     {
       "keyword": "breathing exercise app for iphone",
@@ -3908,9 +3910,10 @@
       "content_type": "comparison",
       "angle": "A neutral roundup of breathing apps for winding down, with DeRot placed apart for the in-bed scroll.",
       "seasonality": [],
-      "status": "queued",
+      "status": "covered",
       "source": "expansion",
-      "added": "2026-11-10"
+      "added": "2026-11-10",
+      "covered_by": "best-breathing-apps"
     },
     {
       "keyword": "best breathing apps for apple watch",
@@ -3922,9 +3925,10 @@
       "content_type": "comparison",
       "angle": "An honest comparison for wrist-based breathing, written for HRV-minded readers.",
       "seasonality": [],
-      "status": "queued",
+      "status": "covered",
       "source": "expansion",
-      "added": "2026-11-10"
+      "added": "2026-11-10",
+      "covered_by": "best-breathing-apps"
     },
     {
       "keyword": "how to take a mental break",

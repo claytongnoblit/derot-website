@@ -1,0 +1,336 @@
+{
+  "title_options": [
+    "Best breathing apps, sorted by the job you need done",
+    "Best breathing apps for a fast reset, sleep, Apple Watch and HRV, compared",
+    "The best breathing apps (and the moment you'll actually use one)"
+  ],
+  "search_intent": "Commercial investigation. Searchers want a trustworthy shortlist of breathing apps, help choosing between them by use case (quick calm, guided programs, sleep, Apple Watch, biofeedback), current prices, and a sense of whether these apps work. Format that ranks: list or roundup with app-by-app entries. We beat it with neutral, dated, sourced facts sorted by job, plus a retention and \"when will you use it\" lens.",
+  "serp_summary": "Results mix single App Store listings (Lungy, The Breathing App, Breathe+) with roundups. Several roundups are brand-run with no disclosure: Othership's two lists put Othership first, give no criteria, show undated or missing prices and inconsistent trial lengths for itself, and include no evidence or safety notes. Art of Living and Breethe also place their own apps. Affiliate listicles (MobileAppDaily, TechRound, The Good Trade, Uproxx 2023) sort by vague categories like anxiety, kids, or free. MakeUseOf's roundup still ranks but returns a 404. Apple Watch coverage is thin and outdated, and often treats Breathe as a standalone app even though Apple moved it into Mindfulness. No result covers retention, safety, separates timers from programs from biofeedback, or asks when a reader would actually open one of these apps.",
+  "gaps": [
+    "Retention evidence: breathing-exercise apps had a median 30-day retention of 0.0% (Baumel 2019). No ranking page mentions this.",
+    "No neutral, disclosed roundup that sorts apps by job rather than by an unexplained rank.",
+    "Prices with no dates or billing periods. We give USD prices as listed, checked December 8, 2026, and write 'billing period not stated' where the listing is unclear.",
+    "No one separates timers, guided programs and HRV biofeedback tools.",
+    "Apple Watch info is outdated: Breathe now sits inside the Mindfulness app.",
+    "No proportional evidence framing: breathwork has small-to-moderate effects on stress, HRV biofeedback has larger but lower-certainty effects, and no study shows one branded app beats another.",
+    "No safety notes on breath holds and fast or power breathing, even though Othership and Breathwrk include those styles.",
+    "Nobody covers the mid-scroll moment, when you're already wound up and least likely to remember to open an app.",
+    "A free option with no app at all (the derot.org /tools/ timers)."
+  ],
+  "outline": [
+    {
+      "h2": "What are the best breathing apps? The short answer",
+      "points": [
+        "Opening answer, 40-60 words, that names picks by job: Breathe+ or The Breathing App for a fast reset, Othership or Breathwrk for guided programs, Calm for sleep wind-down, Apple's Mindfulness Breathe session or Lungy on Apple Watch, HeartMath for HRV biofeedback.",
+        "Disclosure within the first 100 words: 'DeRot makes an app in this category. We do not rank our own app, and no app paid to be included.'",
+        "DeRot-free summary table with these columns: App | Best for | How it works | Free option | Price (as listed) | Platforms. Prices in USD, checked December 8, 2026, with 'billing period not stated' where the listing is unclear."
+      ]
+    },
+    {
+      "h2": "How we compared breathing apps",
+      "points": [
+        "Criteria: how it guides you (timer, program, biofeedback), when you'd realistically use it, free option, price as listed, and platforms including Apple Watch.",
+        "All facts come from official US App Store listings and Apple Support, checked December 8, 2026. We write 'not stated' where a listing is silent.",
+        "No star ratings, scores or hands-on testing claims.",
+        "Evidence context: no study compares branded breathing apps head to head."
+      ]
+    },
+    {
+      "h2": "Best breathing apps for a fast reset in the moment",
+      "points": [
+        "Breathe+, with fields in this order: Best for, How it works, What stands out, Drawbacks, Price.",
+        "The Breathing App, with the same fields. It uses resonance breathing at about 5-7 breaths per minute and runs with the screen off. Its listing shows two sets of subscription prices with no explanation of the difference.",
+        "Link to the free calm 4-6 timer and the box breathing timer in /tools/."
+      ]
+    },
+    {
+      "h2": "Best breathwork apps for guided programs",
+      "points": [
+        "Othership, same fields. Drawbacks: some styles use holds or fast breathing (Wim Hof Method), and price tiers are unlabeled.",
+        "Breathwrk, same fields. Drawbacks: in-app purchase tiers have unclear billing periods, and there's no Apple Watch app. Free for Peloton members.",
+        "Safety callout on breath holds and power breathing."
+      ]
+    },
+    {
+      "h2": "Best breathing apps for sleep and winding down",
+      "points": [
+        "Calm, same fields, including its Apple Watch companion.",
+        "Breathwrk's 4-7-8 sleep category and Othership's DOWN style, as cross-references.",
+        "Evidence honesty: Balban found no change in sleep, and HRV biofeedback showed its smallest effects on sleep (Lehrer 2020). Keep claims to wind-down and relaxation.",
+        "Link to the 4-7-8 timer."
+      ]
+    },
+    {
+      "h2": "Best breathing apps for Apple Watch",
+      "points": [
+        "Apple Mindfulness Breathe session: what changed (Breathe now lives inside Mindfulness), 1-5 minute sessions, haptics settings, breath rate set in Settings. Attribute the 4-10 breaths-per-minute figure to the App Store listing.",
+        "Lungy: watchOS 10+, heart rate via Apple Watch or Polar H10.",
+        "The Calm Watch companion can quick-start breathing exercises.",
+        "Breathe+, The Breathing App and HeartMath: Apple Watch support not stated on their listings."
+      ]
+    },
+    {
+      "h2": "Best HRV and biofeedback breathing apps",
+      "points": [
+        "HeartMath, same fields. It reads HRV coherence from the phone camera or a sensor. Its listing says it is 'not a medical device.' Sensor price not stated.",
+        "Lungy, same fields. The microphone drives real-time visuals.",
+        "Evidence: Goessl 2017 found larger but lower-certainty effects. Explain plainly whether you need a sensor."
+      ]
+    },
+    {
+      "h2": "Why most people stop using breathing apps, and when you'll actually use one",
+      "points": [
+        "Baumel 2019: breathing apps had a median 30-day retention of 0.0% and a median daily open rate of 1.6%, against 4.7% for mindfulness apps.",
+        "Most apps assume you'll remember to open them while calm. The hardest moment is mid-scroll, when you're already wound up.",
+        "Friction research: a short pause at the moment you open an app reduced openings, and the option to back out mattered most (Grüning 2023; disclose that a co-author founded one sec). Effects can fade after breaks (Haliburton 2024).",
+        "A 30-second script for the mid-scroll moment: two or three cyclic sighs, or calm 4-6 breathing.",
+        "Which should you pick? Write as if-then lines, for example 'If you want X, pick Y.'"
+      ]
+    },
+    {
+      "h2": "Where DeRot fits (our app)",
+      "points": [
+        "Pre-launch iOS app. It pauses your apps while you reset with a few calming breaths, meeting you mid-scroll rather than waiting for you to remember it.",
+        "Who it isn't for: people who want a guided course library, Apple Watch biofeedback, or a hard lockout.",
+        "CTA to the launch newsletter. The free /tools/ timers are there for anyone who wants no app at all.",
+        "Link down to the free, iPhone, nervous-system and pause-app roundups (inventory URLs only)."
+      ]
+    }
+  ],
+  "questions": [
+    "What is the best free breathing app?",
+    "Is the Apple Watch Breathe app still available, and where did it go?",
+    "Are breathing apps worth paying for, or is a timer enough?",
+    "Do breathing apps actually work, and what does the research say?",
+    "What's the difference between breathwork apps and HRV biofeedback apps? Do I need a sensor?",
+    "Why do I stop using breathing apps, and how do I make it stick?",
+    "Can a breathing app help after doomscrolling?"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6785720",
+      "title": "Objective User Engagement With Mental Health Apps: Systematic Search and Panel-Based Usage Analysis",
+      "publisher": "Journal of Medical Internet Research (Baumel et al.)",
+      "year": "2019",
+      "key_findings": "Study of 93 Android apps with at least 10,000 installs. Breathing-exercise apps had a median daily open rate of 1.6% and median 15- and 30-day retention of 0.0%, against 4.7% at day 30 for mindfulness apps and 3.3% overall. Limits: Android only, panel data, retention data for only 59 apps."
+    },
+    {
+      "id": "S2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/",
+      "title": "Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials",
+      "publisher": "Scientific Reports (Fincham et al.)",
+      "year": "2023",
+      "key_findings": "Stress: g = -0.35 across 12 RCTs and 785 adults. Anxiety g = -0.32, depression g = -0.40. No stress study was at low risk of bias, adverse events were poorly reported, and the authors warn of 'a miscalibration between hype and evidence.'"
+    },
+    {
+      "id": "S3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "publisher": "Cell Reports Medicine (Balban et al.)",
+      "year": "2023",
+      "key_findings": "Remote RCT, 108 randomized, 5 minutes a day for 28 days. Breathwork beat mindfulness on positive affect, and cyclic sighing was the only single protocol that differed significantly from mindfulness. Both arms reduced anxiety. No change in HRV or sleep. Exploratory study."
+    },
+    {
+      "id": "S4",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "title": "Cyclic sighing can help breathe away anxiety",
+      "publisher": "Stanford Medicine",
+      "year": "2023",
+      "key_findings": "Plain-language summary of Balban 2023. Use as a reader-friendly link only (not opened in full)."
+    },
+    {
+      "id": "S5",
+      "url": "https://open.bu.edu/handle/2144/26911",
+      "title": "The effect of heart rate variability biofeedback training on stress and anxiety: a meta-analysis",
+      "publisher": "Psychological Medicine / Boston University (Goessl, Curtiss, Hofmann)",
+      "year": "2017",
+      "key_findings": "24 studies, 484 participants. Controlled g = 0.83 on self-reported stress and anxiety. The authors call for more well-controlled studies. Figures come from a search summary, so verify before quoting."
+    },
+    {
+      "id": "S6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32385728/",
+      "title": "Heart rate variability biofeedback improves emotional and physical health and performance: a systematic review and meta-analysis",
+      "publisher": "Applied Psychophysiology and Biofeedback (Lehrer et al.)",
+      "year": "2020",
+      "key_findings": "Largest effects for anxiety, depression and anger, smallest for sleep, PTSD and quality of life. Few studies per outcome. From a search summary, so confirm on PubMed before quoting."
+    },
+    {
+      "id": "S7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409",
+      "title": "Directing smartphone use through the self-nudge app one sec",
+      "publisher": "PNAS (Grüning, Riedel, Lorenz-Spreen)",
+      "year": "2023",
+      "key_findings": "280 participants over 6 weeks: target-app openings fell 57%, and about 36% of opening attempts were dismissed. In a follow-up (N = 500), the option to dismiss had the strongest effect. Co-author Riedel founded one sec."
+    },
+    {
+      "id": "S8",
+      "url": "https://www.medien.ifi.lmu.de/pubdb/publications/pub/haliburton2024chi/haliburton2024chi.pdf",
+      "title": "A Longitudinal In-the-Wild Investigation of Design Frictions to Prevent Smartphone Overuse",
+      "publisher": "CHI 2024 / LMU Munich (Haliburton et al.)",
+      "year": "2024",
+      "key_findings": "1,039 one sec users. Friction reduced opening attempts over time, and the effect faded after breaks. From a search summary, so verify before quoting."
+    },
+    {
+      "id": "S9",
+      "url": "https://support.apple.com/guide/watch/breathe-apd371dfe3d7/watchos",
+      "title": "Start a Reflect or Breathe session on Apple Watch",
+      "publisher": "Apple Support",
+      "year": "2026",
+      "key_findings": "Breathe is a session inside the Mindfulness app. Sessions run 1-5 minutes. Breath rate is set in Settings > Mindfulness. Haptics: None, Minimal or Prominent. Heart rate is shown on the Summary screen and in Health."
+    },
+    {
+      "id": "S10",
+      "url": "https://apps.apple.com/us/app/id1459455352",
+      "title": "Breathe (Apple) App Store listing",
+      "publisher": "Apple App Store",
+      "year": "2026",
+      "key_findings": "Free, Apple Watch only. Lists 4-10 breaths per minute and watchOS 6+, so it may be the older standalone listing. Checked December 8, 2026."
+    },
+    {
+      "id": "S11",
+      "url": "https://apple.co/29WxLx6",
+      "title": "Breathe+ App Store listing",
+      "publisher": "Dynamic App Design LLC / App Store",
+      "year": "2026",
+      "key_findings": "Inhale and exhale 1-32 s each with optional holds. Sessions 1-60 minutes. Free with in-app purchases: $9.99 monthly, $29.99 yearly, $69.99 Unlock Everything. Platforms: iPhone, iPad, Mac, Vision Pro. Apple Watch not stated."
+    },
+    {
+      "id": "S12",
+      "url": "https://apps.apple.com/app/id1285982210",
+      "title": "The Breathing App: Calm Daily App Store listing",
+      "publisher": "Breathing App, LLC / App Store",
+      "year": "2026",
+      "key_findings": "Resonance breathing at about 5-7 breaths per minute. Runs with the screen off. No ads, no account. Free tier with sessions up to 20 minutes. Listed at $4.99/month and $44.99/year, plus $3.99/month and $39.99/year Premium lines the listing doesn't explain. 7-day trial."
+    },
+    {
+      "id": "S13",
+      "url": "https://apps.apple.com/us/app/id1481804500?l=en-us",
+      "title": "Breathwrk: Breathing Exercises App Store listing",
+      "publisher": "Peloton Interactive / App Store",
+      "year": "2026",
+      "key_findings": "Calming, energizing, sleep (4-7-8) and health categories. Free with in-app purchases, Pro tiers listed from $1.99 to $69.99 with billing periods not stated. Free for Peloton members. iPhone, Mac, Vision Pro. No Apple Watch."
+    },
+    {
+      "id": "S14",
+      "url": "https://apps.apple.com/us/app/othership-guided-breathwork/id1590348936",
+      "title": "Othership: Guided Breathwork App Store listing",
+      "publisher": "Breathwork Plus Inc / App Store",
+      "year": "2026",
+      "key_findings": "500+ music-driven sessions from about 60 seconds to 60 minutes, in UP, DOWN, ALL AROUND, BODY and BRAIN styles. Methods include Wim Hof Method, box and 4-7-8. Five rotating free sessions. Monthly $17.99 or $12.99, Yearly $129.99 or $99.99. No Apple Watch."
+    },
+    {
+      "id": "S15",
+      "url": "https://apps.apple.com/us/app/calm/id571800810",
+      "title": "Calm App Store listing",
+      "publisher": "Calm.com, Inc. / App Store",
+      "year": "2026",
+      "key_findings": "Meditation and sleep app with a breathwork section and 100+ Sleep Stories. Some content free forever. Premium listed from $14.99 to $79.99, billing periods not stated. Apple Watch companion can quick-start breathing exercises."
+    },
+    {
+      "id": "S16",
+      "url": "https://apps.apple.com/us/app/lungy-interactive-breathing/id1545223887",
+      "title": "Lungy App Store listing",
+      "publisher": "Pia Health Ltd / App Store",
+      "year": "2026",
+      "key_findings": "The microphone drives real-time visuals. Includes cyclic sighing and courses. Heart rate via Apple Watch or Polar H10. Free daily exercises. Paid unlocks from $3.99 to $39.99, billing periods not stated. Apple Watch, watchOS 10+."
+    },
+    {
+      "id": "S17",
+      "url": "https://apps.apple.com/us/app/heartmath/id6446414998",
+      "title": "HeartMath App Store listing",
+      "publisher": "HeartMath Inc. / App Store",
+      "year": "2026",
+      "key_findings": "HRV coherence feedback from the phone camera or a Coherence Plus sensor. Listing says 'not a medical device.' Premium $79.00 or $99.99/year, 7-day trial. iPhone and Vision Pro. Sensor price not stated."
+    },
+    {
+      "id": "S18",
+      "url": "https://apps.apple.com/us/app/inner-balance/id569278747",
+      "title": "Inner Balance App Store listing",
+      "publisher": "HeartMath Inc. / App Store",
+      "year": "2026",
+      "key_findings": "Older HeartMath app that requires an earlobe sensor."
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "In a study of 93 mental health apps, apps built around breathing exercises had a median 30-day retention of 0.0% and a median daily open rate of 1.6%.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "At day 30, median retention was 4.7% for mindfulness apps and 3.3% across all apps.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "Across 12 RCTs with 785 adults, breathwork reduced stress with a small-to-moderate effect (g = -0.35), and no stress study was at low risk of bias.",
+      "source_id": "S2"
+    },
+    {
+      "fact": "Five minutes a day of exhale-focused cyclic sighing for 28 days improved positive mood more than mindfulness meditation in a 108-person randomized trial. The trial found no change in sleep or HRV.",
+      "source_id": "S3"
+    },
+    {
+      "fact": "HRV biofeedback showed a controlled effect of g = 0.83 on self-reported stress and anxiety across 24 studies. The authors call for better-controlled trials.",
+      "source_id": "S5"
+    },
+    {
+      "fact": "HRV biofeedback showed its smallest effects on sleep, PTSD and quality of life.",
+      "source_id": "S6"
+    },
+    {
+      "fact": "A short pause before opening target apps cut openings by 57% over 6 weeks, and the option to back out was the strongest ingredient.",
+      "source_id": "S7"
+    },
+    {
+      "fact": "The effect of friction faded after users took breaks from it.",
+      "source_id": "S8"
+    },
+    {
+      "fact": "On Apple Watch, Breathe is a session inside the Mindfulness app, lasting 1 to 5 minutes, with breath rate and haptics set in Settings.",
+      "source_id": "S9"
+    },
+    {
+      "fact": "Apple's Breathe App Store listing states 4-10 breaths per minute.",
+      "source_id": "S10"
+    },
+    {
+      "fact": "Breathe+ lets you set inhale and exhale from 1 to 32 seconds each and lists $29.99/year (checked December 8, 2026).",
+      "source_id": "S11"
+    },
+    {
+      "fact": "The Breathing App paces resonance breathing at about 5-7 breaths per minute, with free sessions up to 20 minutes.",
+      "source_id": "S12"
+    },
+    {
+      "fact": "Breathwrk is free for Peloton members, with Pro tiers listed from $1.99 to $69.99 and billing periods not stated.",
+      "source_id": "S13"
+    },
+    {
+      "fact": "Othership offers 500+ sessions, including Wim Hof Method-style breathing, and lists Yearly at $129.99 or $99.99.",
+      "source_id": "S14"
+    },
+    {
+      "fact": "Calm's Apple Watch companion can quick-start breathing exercises. Premium is listed from $14.99 to $79.99, billing periods not stated.",
+      "source_id": "S15"
+    },
+    {
+      "fact": "Lungy uses the iPhone microphone so its visuals respond to your breath, and it supports Apple Watch on watchOS 10+.",
+      "source_id": "S16"
+    },
+    {
+      "fact": "HeartMath reads HRV through the phone camera or a sensor, says on its listing that it is 'not a medical device,' and lists Premium at $79.00 or $99.99 per year.",
+      "source_id": "S17"
+    }
+  ],
+  "safety_notes": [
+    "Stop if you feel dizzy, lightheaded or tingly, and go back to normal breathing. Adverse events were rarely reported in the trials, so the evidence on harms is thin (S2).",
+    "Breath holds and fast or power breathing (Wim Hof-style breathing, long box or 4-7-8 holds) aren't for everyone, including people who are pregnant, have heart or lung conditions, or have a history of fainting, seizures or panic. Never practice them in or near water or while driving. Note this in the Drawbacks for Othership and Breathwrk.",
+    "No treatment claims. Breathing apps don't treat anxiety, insomnia or any other condition. Use 'may help you feel calmer.'",
+    "Keep sleep claims to wind-down and relaxation, with no numbers.",
+    "For persistent anxiety, sleep problems or distress, talk to a professional. In a crisis, contact local emergency services or call 988 in the US.",
+    "Recommend gentle exhale-focused patterns (calm 4-6, cyclic sigh) for the mid-scroll moment."
+  ],
+  "word_count_target": 2800,
+  "dropped_sources": [],
+  "research_notes": "I've finished the research for \"best breathing apps.\" The strongest finding fits the \"when will you actually use it\" angle: in a 2019 JMIR study of 93 mental health apps, breathing-exercise apps had a median 30-day retention of 0.0%. All app facts are from official listings checked December 8, 2026, with \"not stated\" wherever a listing is silent.\n\n# Research notes: best breathing apps (pillar roundup)\n\n## SERP ANALYSIS\n\n**What ranks.** The results are a mix of single App Store listings (Lungy, The Breathing App, Breathe+) and a few kinds of roundup:\n1. **Brand-run roundups.** Othership has two: \"Best deep breathing apps\" (titled 20, actually 25 entries) and \"25+ Breathwork Apps.\" Art of Living has one (it lists its own Sattva app). Breethe has a \"which free breathing app is best\" comparison, and Pzizz has a blog post.\n2. **Affiliate and listicle sites.** MobileAppDaily, TechRound, The Good Trade (\"5 Best Meditation & Breathing Apps To Reduce Anxiety\"), Uproxx (2023, stale) and Mind Is The Master. The MakeUseOf roundup still ranks but now returns a 404, which is a freshness gap we can fill.\n3. **Apple Watch results.** These are AlternativeTo pages, a TechWiser list, a Product Hunt alternatives page, a 2016 TechRepublic gallery and a scatter of new indie Watch apps (WatchBreath, BreathWorx, Happy Breathe).\n\n**How they choose and order apps.** I opened the Othership page in full. It puts Othership first in its health section, states no criteria, method or ranking logic, and never says Othership publishes the list, despite repeated Othership trial calls to action. Its prices are undated, and some entries have none (Paced Breathing, Prana Breath). It gives inconsistent trial lengths for itself (7, 14 and 30 days). It cites no evidence and has no safety notes. Art of Living and Breethe also place their own apps without clear disclosure. The listicles sort by vague categories (anxiety, kids, free) rather than by the job the reader needs done.\n\n**What they cover well.** They name lots of apps, give rough price ranges, and offer some sorting into \"free\" and \"for anxiety.\"\n\n**What they miss or get wrong:**\n- No research citations, or unsourced claims like \"highly effective for anxiety.\"\n- No dates on prices, and the price data is often wrong or missing.\n- They don't separate courses and programs from timers from biofeedback tools.\n- Apple Watch coverage is thin and outdated. Apple folded Breathe into the Mindfulness app, but many pages still describe it as a standalone app or compare it to 2016-era Calm.\n- They ignore retention, the fact that most people stop opening these apps.\n- No safety notes on breath holds or fast breathing.\n- Nothing about when you would actually reach for one of these apps.\n\n## GAPS AND ANGLE\n\n1. **The \"when will you actually use it\" lens, with evidence.** In [Baumel et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6785720) (93 apps), apps built around breathing exercises had a median day-30 retention of 0.0% and a median daily open rate of 1.6%. Mindfulness apps reached 4.7% at day 30 and trackers 6.1%. This backs up the reader's experience of downloading a breathing app and forgetting it. It's the information gain: the app has to show up at the moment you're wound up, because you won't remember it then.\n2. **Sort by the job, not a score.** Use these buckets, each with the same fields:\n   - **Fast reset:** Breathe+, The Breathing App\n   - **Guided programs:** Othership, Breathwrk\n   - **Sleep wind-down:** Calm, plus Breathwrk's 4-7-8 sleep category\n   - **Apple Watch:** Apple's Mindfulness/Breathe, the Calm Watch app, Lungy's Watch support\n   - **HRV/biofeedback:** HeartMath with camera or sensor, Lungy's real-time breath visuals\n3. **Honest evidence framing.**\n   - Breathwork has small-to-medium effects on stress ([Fincham 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/), g = −0.35).\n   - Five minutes a day of exhale-focused cyclic sighing beat mindfulness on positive mood ([Balban 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947)).\n   - HRV biofeedback shows larger but lower-certainty effects ([Goessl 2017](https://open.bu.edu/handle/2144/26911)).\n   - No study shows one branded app beats another.\n4. **The mid-scroll moment.** The friction research suggests what makes an in-the-moment pause work: a short interruption at the moment you open an app ([Grüning 2023, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409)), and the option to back out mattered most. That sets up \"Where DeRot fits (our app),\" which should say pre-launch, meets you mid-scroll, and newsletter call to action. Also mention the free /tools/ timers for anyone who wants no app at all.\n5. **Link down rather than repeat.** As the pillar, link to the free, iPhone, nervous-system and pause-app roundups. Use only URLs that are in the site inventory, which I don't have.\n6. **Disclosure in the first 100 words**, plus a DeRot-free summary table. Columns: App | Best for | How it works | Free option | Price (as listed) | Platforms.\n\n### App fact sheet (official App Store listings, US store, checked December 8, 2026; USD)\n\n**Breathe+** (Dynamic App Design LLC) | [listing](https://apple.co/29WxLx6), which redirects to apps.apple.com id1106998959\n- How it works: full-screen breathing visual. Inhale and exhale 1-32 s each, optional holds 1-32 s. Guided sessions 1-60 min or open-ended. Breath counter, history graphs and streaks, HealthKit mindful minutes, reminders.\n- Platforms: iPhone, iPad, Mac (M1+), Vision Pro. Apple Watch: not stated.\n- Price: free with in-app purchases. Monthly $9.99, Yearly $29.99, \"Unlock Everything\" $69.99 (billing period not stated). Remove Ads, Themes and Usage History are $3.99 each.\n\n**The Breathing App: Calm Daily** (Breathing App, LLC) | [listing](https://apps.apple.com/app/id1285982210)\n- How it works: resonance breathing at \"about 5-7 breaths per minute.\" You pick a session length and ratio. Sessions run with the screen off and in the background. No ads, no account required.\n- Free tier: Resonance and Kids ratios, sessions up to 20 min.\n- Premium: more ratios, unlimited timers, alternate-nostril breathing, and Personal Ratios (inhale and exhale 1-30 s, holds 0-90 s). 7-day free trial.\n- Price: Monthly Subscription $4.99/month, Annual Subscription $44.99/year. Also listed: Monthly Premium $3.99/month and Annual Premium $39.99/year. The listing doesn't explain the difference.\n- Platforms: iPhone, iPad, Mac (M1+), Vision Pro. Apple Watch: not stated.\n\n**Breathwrk: Breathing Exercises** (Peloton Interactive) | [listing](https://apps.apple.com/us/app/id1481804500?l=en-us)\n- How it works: guided exercises in calming, focusing/energizing, sleep (4-7-8) and health categories. Daily classes, habit tracking, reminders, lung score and exhale tests, Apple Health, offline use.\n- Free for Peloton All Access, Guide and App+ members.\n- Price: free with in-app purchases. The list is messy: \"Breathwrk Pro\" from $1.99 to $69.99, \"Premium Monthly\" $9.00. Billing periods are mostly not stated, so don't print a single price. Use \"free with in-app purchases; Pro tiers listed from $1.99 to $69.99, billing periods not stated.\"\n- Platforms: listed as \"Only for iPhone\" (iOS 26+), also Mac (M1+) and Vision Pro. No Apple Watch.\n\n**Othership: Guided Breathwork** (Breathwork Plus Inc) | [listing](https://apps.apple.com/us/app/othership-guided-breathwork/id1590348936)\n- How it works: music-driven guided breathwork, 500+ on-demand sessions from about 60 seconds to 60 minutes. Five styles: UP, DOWN (\"deep rest and better sleep\"), ALL AROUND, BODY, BRAIN. Methods include box, Wim Hof Method, Buteyko, coherent and 4-7-8. Also somatic, hypnosis and sound content.\n- Free option: the developer says five rotating sessions are free. Free memberships on request for financial need.\n- Price: Monthly $17.99 or $12.99, Yearly $129.99 or $99.99 (tiers not labeled). Trial: not stated on the listing.\n- Platforms: iPhone, iPad, Vision Pro. No Apple Watch. Syncs mindful minutes to Apple Health.\n\n**Calm** (Calm.com, Inc.) | [listing](https://apps.apple.com/us/app/calm/id571800810)\n- How it works: a meditation and sleep app with a breathwork section. Sleep Stories (100+), sleep sounds and music, 7- and 21-day programs.\n- Free to download, no ads, some content free forever. Premium is an auto-renewing subscription.\n- Price: in-app purchase lines from $14.99 to $79.99, billing periods not labeled. Write \"Premium listed from $14.99 to $79.99; billing periods not stated on listing.\" The separate Calm Sleep app lists $69.99/year, per a search snippet of its listing (not opened).\n- Platforms: iPhone, iPad, Mac, Vision Pro, Apple TV, and an Apple Watch companion (watchOS 11+) that can \"quick-start breathing exercises.\"\n\n**Apple Watch Mindfulness, Breathe session** (Apple) | [Apple Support](https://support.apple.com/guide/watch/breathe-apd371dfe3d7/watchos), [App Store listing](https://apps.apple.com/us/app/id1459455352)\n- How it works (support page): open Mindfulness, tap Breathe, inhale as the animation grows and exhale as it shrinks. Duration \"between 1 and 5 minutes.\" Breath rate is set in Settings > Mindfulness > Breath Rate. Haptics: None, Minimal or Prominent. Heart rate is shown on the Summary screen and in Health.\n- Breath-rate range: the support page doesn't give it. The listing says 4-10 breaths per minute. That listing names Apple Inc. as developer and says watchOS 6+, so it may describe the older standalone Breathe app. Attribute the 4-10 figure to the listing.\n- Price: free.\n\n**Lungy** (Pia Health Ltd) | [listing](https://apps.apple.com/us/app/lungy-interactive-breathing/id1545223887)\n- How it works: you breathe into the iPhone microphone and the visuals respond in real time. Customizable exercises, courses (Calming Stress, Falling Asleep), cyclic sighing, mood journal, HealthKit. Heart-rate tracking via Apple Watch or a Polar H10. No internet needed.\n- Free tier: \"unlimited access to daily breathing exercises.\" Deluxe unlocks everything.\n- Price: \"Unlock Full Access\" lines from $3.99 to $39.99 and \"Lifetime Access (Launch Offer)\" at $22.99 or $39.99. Billing periods not stated.\n- Platforms: iPhone, iPad, Apple Watch (watchOS 10+).\n- Note: a search snippet claimed Lungy added a \"Focus mode/App Blocker.\" The listing I opened doesn't state this. Leave it out.\n\n**HeartMath** (HeartMath Inc.) | [listing](https://apps.apple.com/us/app/heartmath/id6446414998)\n- How it works: real-time HRV coherence feedback from the phone camera, or the Inner Balance Coherence Plus sensor for \"a more precise signal.\" Guided and game modes, HRV spectrum, courses. The older [Inner Balance listing](https://apps.apple.com/us/app/inner-balance/id569278747) requires an earlobe sensor.\n- Disclaimer on the listing: \"for stress education and resilience training... not a medical device.\"\n- Free option: free intro, 7-day free trial, lifetime access for sensor owners.\n- Price: HeartMath Premium $79.00 or $99.99, renews yearly. Sensor price: not stated on the listing.\n- Platforms: \"Only for iPhone\" (iOS 26+), plus Vision Pro. Apple Watch: not stated.\n\n**Possible extra Watch-only mentions** (from search snippets only, listings not opened): WatchBreath, BreathWorx, Happy Breathe. Either drop them or open the listings before including.\n\n**Free no-app option:** derot.org /tools/ timers (box, 4-7-8, calm 4-6, physiological sigh, custom).\n\n## QUESTIONS (People Also Ask style)\n\n- What is the best free breathing app? (Link down to the free roundup.)\n- Is the Apple Watch Breathe app still available, and where did it go? (It's now a session inside Mindfulness.)\n- What's the best Apple Watch Breathe alternative with custom patterns?\n- Are breathing apps worth paying for, or is a timer enough?\n- Which breathing app is best for sleep?\n- Do breathing apps actually work, and what does the research say?\n- What's the difference between breathwork apps and HRV biofeedback apps? Do I need a sensor?\n- Why do I stop using breathing apps, and how do I make it stick?\n- Is box breathing or 4-7-8 better for anxiety in the moment?\n- Can a breathing app help after doomscrolling?\n\n## SOURCES\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6785720 | Objective User Engagement With Mental Health Apps: Systematic Search and Panel-Based Usage Analysis (Baumel et al.) | J Med Internet Res | 2019 | 93 Android apps with ≥10,000 installs. Median daily open rate 4.0%, median 15-day retention 3.9%, 30-day retention 3.3%. Breathing-exercise apps: median open rate 1.6%, median 15- and 30-day retention 0.0%. Mindfulness/meditation 4.7%, trackers 6.1%, peer support 8.9% at day 30. 27 of 93 apps included breathing exercises (7 as the main technique). Android only, panel data, only 59 apps had retention data.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/ | Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials (Fincham et al.) | Scientific Reports | 2023 | 12 RCTs, 785 adults for stress: g = −0.35 (95% CI −0.55 to −0.14). Anxiety g = −0.32 (k = 20), depression g = −0.40 (k = 18). No stress study at low risk of bias. Slow vs fast breathing was not a significant moderator (fast k = 2). Authors warn against \"a miscalibration between hype and evidence.\" No physiological outcomes, adverse events poorly reported.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9873947 | Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.) | Cell Reports Medicine | 2023 | Remote RCT, 108 randomized. 5 min/day for 28 days of cyclic sighing, box breathing, cyclic hyperventilation with retention, or mindfulness. Breathwork beat mindfulness on positive affect and lowered respiratory rate (p < 0.05). Cyclic sighing was the only single protocol that differed significantly from mindfulness on positive affect. Both arms reduced state anxiety with no difference between them. No change in HRV or sleep. Exploratory, small groups, registered retrospectively.\n\nhttps://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html | Cyclic sighing can help breathe away anxiety | Stanford Medicine | 2023 | Plain-language summary of Balban 2023, usable for a reader-friendly link (not opened in full).\n\nhttps://open.bu.edu/handle/2144/26911 | The effect of heart rate variability biofeedback training on stress and anxiety: a meta-analysis (Goessl, Curtiss, Hofmann) | Psychological Medicine (BU repository) | 2017 | 24 studies, 484 participants. Pre-post Hedges' g = 0.81, controlled g = 0.83 on self-reported stress and anxiety. Authors say more well-controlled studies are needed. Figures are from the search summary; I didn't open the page.\n\nhttps://pubmed.ncbi.nlm.nih.gov/32385728/ | Heart rate variability biofeedback improves emotional and physical health and performance: a systematic review and meta-analysis (Lehrer et al.) | Applied Psychophysiology and Biofeedback | 2020 | Few studies per outcome. Largest effects for anxiety, depression and anger; smallest for PTSD, sleep and quality of life. Useful caveat for the sleep bucket. From the search summary; open PubMed to confirm before quoting.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9974409 | Directing smartphone use through the self-nudge app one sec (Grüning, Riedel, Lorenz-Spreen) | PNAS | 2023 | 280 participants over 6 weeks (719 recruited). Opening of target apps down 57%. About 36% of opening attempts dismissed. Attempts fell 37% from week 1 to week 6. Follow-up experiment (N = 500): the option to dismiss had the strongest effect, the 10-second delay worked but added nothing beyond it, and the deliberation message did nothing. Co-author Riedel is one sec's founder; disclose if cited.\n\nhttps://www.medien.ifi.lmu.de/pubdb/publications/pub/haliburton2024chi/haliburton2024chi.pdf | A Longitudinal In-the-Wild Investigation of Design Frictions to Prevent Smartphone Overuse (Haliburton et al.) | CHI 2024 / LMU | 2024 | 1,039 organic one sec users. Friction reduced opening attempts over time, and the effect faded after breaks from the friction. From the search summary; I didn't open the PDF.\n\nhttps://support.apple.com/guide/watch/breathe-apd371dfe3d7/watchos | Start a Reflect or Breathe session on Apple Watch | Apple Support | current | Breathe sits inside the Mindfulness app. Duration 1-5 min. Breath rate set in Settings > Mindfulness. Haptics None/Minimal/Prominent. Heart rate shown on Summary and in Health.\n\nhttps://apps.apple.com/us/app/id1459455352 | Breathe (Apple) App Store listing | Apple | checked 2026-12-08 | Free, Watch only. 1-5 min sessions, 4-10 breaths per minute, haptics, mindful minutes in Health. Lists watchOS 6+, so it may be the older standalone listing.\n\nCompetitor listings, all checked 2026-12-08 (details in the fact sheet above):\n- https://apple.co/29WxLx6 | Breathe+ | Dynamic App Design LLC\n- https://apps.apple.com/app/id1285982210 | The Breathing App | Breathing App, LLC\n- https://apps.apple.com/us/app/id1481804500?l=en-us | Breathwrk | Peloton\n- https://apps.apple.com/us/app/othership-guided-breathwork/id1590348936 | Othership | Breathwork Plus Inc\n- https://apps.apple.com/us/app/calm/id571800810 | Calm | Calm.com\n- https://apps.apple.com/us/app/lungy-interactive-breathing/id1545223887 | Lungy | Pia Health\n- https://apps.apple.com/us/app/heartmath/id6446414998 | HeartMath | HeartMath Inc.\n\nSERP reference only, not for citing claims:\n- https://www.othership.us/resources/best-deep-breathing-apps (brand-run, no disclosure)\n- https://www.thegoodtrade.com/features/best-meditation-apps\n- https://www.mobileappdaily.com/products/best-breathing-apps\n\n## SAFETY\n\n- **Dizziness.** Stop if dizzy, lightheaded or tingling, and go back to normal breathing. Fincham 2023 notes that adverse events were rarely reported in the trials, so the evidence on harms is thin.\n- **Breath holds and fast or power breathing.** These include Wim Hof-style breathing, cyclic hyperventilation with retention, breath of fire, and long 4-7-8 or box holds. They aren't for everyone: pregnancy, heart or lung conditions, a history of fainting or seizures, or panic attacks. Never do them in or near water, or while driving. Othership and Breathwrk both include these styles, so note it in their Drawbacks.\n- **No treatment claims.** Breathing apps aren't treatment for anxiety, insomnia or other conditions. HeartMath's own listing says it is \"not a medical device.\" The research shows small-to-moderate effects on self-reported stress, so use \"may help you feel calmer.\"\n- **When to get help.** Persistent anxiety, sleep problems or distress mean talking to a professional. For anyone in crisis: local emergency services or 988 in the US.\n- **Exhale-focused patterns for the mid-scroll moment.** Calm 4-6 and cyclic sighing are the gentlest picks. Balban found the sighing protocol performed best, without long holds.\n- **Sleep.** HRV biofeedback showed its smallest effects on sleep (Lehrer 2020), and Balban found no sleep change. Keep sleep claims to \"wind-down\" and \"relaxation,\" with no numbers.\n\nThings to fix or check before writing:\n- **Sleep evidence.** I found no dedicated sleep-breathing study within the search budget, so the sleep section has no direct evidence to cite.\n- **Unverified figures.** I didn't open the Goessl, Lehrer and Haliburton pages, so those figures come from search summaries.\n- **Muddled prices.** Several listings have unlabeled in-app purchase tiers (Breathwrk, Calm, Lungy). The table should say \"billing period not stated\" rather than one tidy price.\n- **Apple Watch range.** The 4-10 breaths-per-minute figure comes from a listing that may be outdated, so attribute it to the listing.\n- **Internal links.** I don't have the site inventory, so the links to the free, iPhone, nervous-system and pause-app roundups need the real URLs."
+}
