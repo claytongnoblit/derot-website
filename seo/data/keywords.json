@@ -2183,8 +2183,10 @@
       "content_type": "comparison",
       "angle": "For people who found Opal too strict: a regulating alternative.",
       "seasonality": [],
-      "status": "queued",
-      "notes": "AlternativeTo and low-quality listicles rank."
+      "status": "published",
+      "notes": "AlternativeTo and low-quality listicles rank.",
+      "post": "opal-alternative",
+      "published": "2026-12-08"
     },
     {
       "keyword": "opal app review",
@@ -2299,7 +2301,8 @@
       "content_type": "comparison",
       "angle": "Screen Time limits get ignored; a calming interruption sticks.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "opal-alternative"
     },
     {
       "keyword": "google pause point iphone",
@@ -2341,7 +2344,7 @@
       "seasonality": [],
       "status": "covered",
       "notes": "Chrome extension 'Mindful Scroll' competes.",
-      "covered_by": "app-blocker-vs-breathing-app"
+      "covered_by": "opal-alternative"
     },
     {
       "keyword": "best app to stop doomscrolling",

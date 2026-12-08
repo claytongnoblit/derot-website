@@ -1,0 +1,287 @@
+{
+  "title_options": [
+    "Opal alternatives, sorted by how strict they are",
+    "Opal alternative: gentler options compared",
+    "Opal alternatives for when the lockout is too much (or not enough)"
+  ],
+  "search_intent": "Commercial investigation. The searcher has used or looked at Opal and wants a different app. Many found Deep Focus too strict, or the price too high, or noticed the minutes went down while the wound-up feeling stayed. They want a neutral list sorted by approach (built-in limits, friction/delay, hard blockers), with current prices, a free option, platform notes, and a clear \"pick this if\" verdict.",
+  "serp_summary": "Two kinds of page rank. The first is thin directory pages (AlternativeTo, G2, GetApp, Product Hunt, WebCatalog), some of which confuse Opal with unrelated software. The second is roundups written by app makers that put their own product first: Habit Doom (disclosed), Dull (undisclosed) and Kahf Guard (undisclosed, aimed at Android and families). They use a list, a table and a FAQ, roughly sorted by strictness. Habit Doom's split between hard blockers and friction tools is closest to our angle. None cites peer-reviewed research. Dull quotes \"57%\" without explaining it. Prices are stale or conflicting. None treats how scrolling leaves you feeling as a reason to switch, and none gives Apple Screen Time a fair, plain explanation.",
+  "gaps": [
+    "A truly neutral roundup: disclose that DeRot makes an app, never rank it, and give every competitor fact a December 2026 App Store check date",
+    "Sort by approach and strictness: built-in limits, then friction and delay, then hard blockers",
+    "Explain the one sec PNAS findings correctly, including that the dismiss option did the work and the message alone did nothing, users were happier with their consumption (d = 0.81), and the developer co-authored the study",
+    "Treat the feeling (tense, wired) as a reason to switch, with proportionate evidence: browsing was followed by slightly more negative emotion (small effect, adolescent sample), and exhale-focused breathing improved mood in an RCT",
+    "Say plainly when a blocker is the better fit: exams, deadlines, sleep",
+    "Give an honest account of Apple Screen Time, which is free and already on the phone, and of what Apple's documentation doesn't say",
+    "Correct the price errors in the results (one sec $19.99/yr, ScreenZen free with tips)"
+  ],
+  "outline": [
+    {
+      "h2": "What is the best Opal alternative? (quick answer)",
+      "points": [
+        "40-60 word answer-first opening: Apple Screen Time if you want free basics, one sec or ScreenZen if you want a pause instead of a lockout, Freedom if you still want a hard limit",
+        "Disclosure in the first 100 words: DeRot makes an app in this category; we don't rank our own app, and no app paid to be included",
+        "Summary table without DeRot. Columns: App | Best for | How it works | Free option | Price (as listed) | Platforms. Rows: Apple Screen Time, one sec, ScreenZen, Freedom, Opal (for reference)"
+      ]
+    },
+    {
+      "h2": "Why people look for an Opal alternative",
+      "points": [
+        "Deep Focus is described as 'the maximum level of protection, you can't bypass or cancel,' which is great for some people and too much for others",
+        "Cost: yearly $99.99 as listed",
+        "Fewer minutes doesn't always mean you feel better. The problem is how the feed leaves you, not only how long you were on it",
+        "Keep the feeling evidence small and non-alarmist: Colasante (adolescents, small effect), Verduyn (passive use)"
+      ]
+    },
+    {
+      "h2": "How we compared",
+      "points": [
+        "Criteria: how it intervenes, how strict it is or whether you can step out, what it costs (free tier and listed prices), platforms",
+        "All facts come from each app's own App Store listing or website, US storefront, checked December 8, 2026",
+        "No star ratings, no invented testing"
+      ]
+    },
+    {
+      "h2": "Built-in limits: Apple Screen Time",
+      "points": [
+        "Same fields in the same order: Best for, How it works, What stands out, Drawbacks, Price",
+        "App Limits by category or app, Downtime, optional passcode, free",
+        "Don't describe what happens when a limit runs out (Apple's page doesn't say)"
+      ]
+    },
+    {
+      "h2": "Friction and delay apps: one sec and ScreenZen",
+      "points": [
+        "one sec: delays access instead of blocking, breathing animation through Shortcuts, Re-Intervention, Safari extension, one app free, Pro $6.99/mo, $19.99/yr, $99.99 lifetime, iOS 15+ and macOS 14+",
+        "ScreenZen: a wait that can grow with each open, interrupted scrolling, daily goals, optional strict blocks, breathing during the wait, free with optional tips, iOS/macOS/visionOS on the App Store, and the site also lists Windows and Android",
+        "Do friction apps work? PNAS: 36% of opening attempts dismissed, actual openings down 57%, attempts down 37%, the dismiss option was the effective feature. Note the self-report and the developer co-author",
+        "CHI 2024: 1,039 users over about 13.4 weeks, openings became more intentional (from the snippet; hedge it)"
+      ]
+    },
+    {
+      "h2": "Hard blockers, if you still want a firm limit: Freedom (and Opal for reference)",
+      "points": [
+        "Freedom: blocks apps and sites in sessions, Premium adds Locked Mode, schedules and 5-minute breaks, 7-day trial then $39.99/yr, other IAPs listed, iOS 16.1+",
+        "Opal for reference: limits, schedules, Breaks with an intention, Focus Difficulty levels, iPhone only, iOS 18+",
+        "Say plainly that a blocker is the better fit for exams, deadlines, sleep, or anyone who wants a session they can't cancel"
+      ]
+    },
+    {
+      "h2": "Which Opal alternative should you pick?",
+      "points": [
+        "If-then lines: free and built in, a pause you can step out of, one app free, Mac support, a firm lockout, multiple platforms",
+        "This is the section most likely to be quoted, so keep each line self-contained"
+      ]
+    },
+    {
+      "h2": "Where DeRot fits (our app)",
+      "points": [
+        "The non-blocking option: it meets you mid-scroll, after the feed has wound you up, and brings you back down with a few calming breaths (Calm 4-6 by default)",
+        "Lead with the feeling: shoulders drop, the wired feeling fades. Cite Balban for exhale-led breathing and mood (anxiety fell in all groups, no difference) and Laborde for slow breathing and HRV",
+        "Who it's not for: anyone who wants a hard lockout",
+        "Pre-launch: coming soon to iOS. Link the free /tools/ calm 4-6 breathing timer. Never use 'locks' or 'breathe before you open'",
+        "Safety: stop if dizzy; talk to a professional for persistent distress"
+      ]
+    }
+  ],
+  "questions": [
+    "Is there a free alternative to Opal?",
+    "Is Opal worth $99.99 a year?",
+    "What is less strict than Opal?",
+    "one sec vs Opal: which works better?",
+    "Can Apple Screen Time replace Opal?",
+    "Is ScreenZen really free?",
+    "Do apps that make you pause before opening social media actually work?",
+    "Is there an app that helps you calm down instead of just blocking?",
+    "Which Opal alternative works on Mac or Android?"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409",
+      "title": "Directing smartphone use through the self-nudge app one sec",
+      "publisher": "PNAS (via PMC)",
+      "year": "2023",
+      "key_findings": "Field study, 280 users over 6 weeks: 36% of opening attempts dismissed, attempts down 37%, actual openings down 57%, self-reported use down 77 min/day, happier with consumption d = 0.81. Experiment (N = 500): the dismiss option was the effective feature and the message alone had no effect. Co-author Riedel is the one sec developer."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.medien.ifi.lmu.de/pubdb/publications/pub/haliburton2024chi/haliburton2024chi.pdf",
+      "title": "A Longitudinal In-the-Wild Investigation of Design Frictions to Prevent Smartphone Overuse",
+      "publisher": "CHI 2024, LMU Munich",
+      "year": "2024",
+      "key_findings": "1,039 one sec users over an average of 13.4 weeks, 249 surveyed. Social media apps were the most common targets. Frictions reduced opening attempts and made opens more intentional over time. Numbers come from the snippet, so hedge them."
+    },
+    {
+      "id": "S3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "publisher": "Cell Reports Medicine (via PMC)",
+      "year": "2023",
+      "key_findings": "RCT, 108 participants, 5 min/day for 28 days. Cyclic sighing beat mindfulness on positive affect. Anxiety fell in all groups with no difference. No HRV effect. Self-report, retrospectively registered."
+    },
+    {
+      "id": "S4",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "title": "Cyclic sighing can help breathe away anxiety",
+      "publisher": "Stanford Medicine",
+      "year": "2023",
+      "key_findings": "Plain-language summary: exhale-focused cyclic sighing gave the largest gains in positive feelings, and the effect grew with consecutive days of practice."
+    },
+    {
+      "id": "S5",
+      "url": "https://eprints.bournemouth.ac.uk/38169/",
+      "title": "Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and meta-analysis",
+      "publisher": "Neuroscience & Biobehavioral Reviews (Bournemouth eprints)",
+      "year": "2022",
+      "key_findings": "223 studies. Slow breathing raised vagally mediated HRV during, immediately after and after interventions. Low-cost, 'with few adverse effects expected.'"
+    },
+    {
+      "id": "S6",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/11624169",
+      "title": "Bidirectional Associations of Adolescents' Momentary Social Media Use and Negative Emotions",
+      "publisher": "Affective Science (via PMC)",
+      "year": "2024",
+      "key_findings": "154 adolescents, 6,240 occasions. Browsing predicted slightly more negative emotion at the next prompt (β = 0.11, small). Posting didn't. Adolescent sample."
+    },
+    {
+      "id": "S7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25706656/",
+      "title": "Passive Facebook usage undermines affective well-being",
+      "publisher": "Journal of Experimental Psychology: General (PubMed)",
+      "year": "2015",
+      "key_findings": "Passive Facebook use led to declines in affective well-being in a lab study and a field study. Don't quote sample sizes."
+    },
+    {
+      "id": "S8",
+      "url": "https://apps.apple.com/app/id1497465230",
+      "title": "Opal: Screen Time Control (App Store)",
+      "publisher": "Opal OS / Apple App Store",
+      "year": "2026",
+      "key_findings": "Free with IAPs: Weekly $4.99/$9.99, Monthly $19.99, Yearly $99.99, Pro $59.99 (period not stated). Deep Focus: 'you can't bypass or cancel.' Only for iPhone, iOS 18.0+."
+    },
+    {
+      "id": "S9",
+      "url": "https://apps.apple.com/app/id1532875441",
+      "title": "one sec, screen time + focus (App Store)",
+      "publisher": "riedel.wtf apps S.L. / Apple App Store",
+      "year": "2026",
+      "key_findings": "Delays access instead of blocking, breathing animation, Re-Intervention, Safari extension. One app free. Pro $6.99/mo, $19.99/yr, $99.99 lifetime. Family $9.99/mo, $29.99/yr, $149 lifetime. iOS 15+, macOS 14+."
+    },
+    {
+      "id": "S10",
+      "url": "https://apps.apple.com/us/app/-/id1541027222",
+      "title": "ScreenZen: Screen Time Control (App Store)",
+      "publisher": "ScreenZen LLC / Apple App Store",
+      "year": "2026",
+      "key_findings": "A wait that can grow with each open, interrupted scrolling, goals, strict blocks, Settings lock, breathing during the wait. Free, with optional tips of $5/$10/$20/$40. iOS/iPadOS 16.4+, macOS 13+, visionOS."
+    },
+    {
+      "id": "S11",
+      "url": "https://screenzen.co/",
+      "title": "ScreenZen official site",
+      "publisher": "ScreenZen",
+      "year": "2026",
+      "key_findings": "Donation-supported and free. Lists iOS, macOS, Windows and Android. Lock mode protects against common loopholes."
+    },
+    {
+      "id": "S12",
+      "url": "https://apps.apple.com/us/app/freedom-control-screen-time/id1269788228",
+      "title": "Freedom: Screen Time Control (App Store)",
+      "publisher": "Eighty Percent Solutions / Apple App Store",
+      "year": "2026",
+      "key_findings": "Session blocking of apps and sites. Premium adds Locked Mode, schedules, longer sessions. 5-minute breaks. Free to use; 7-day trial then $39.99/yr; other IAPs $59.99 yearly, $8.99/$12.99 monthly, $199 Forever. iOS/iPadOS 16.1+."
+    },
+    {
+      "id": "S13",
+      "url": "https://support.apple.com/en-asia/guide/iphone/iphbfa595995/15.0/ios",
+      "title": "Set up Screen Time for yourself on iPhone",
+      "publisher": "Apple Support",
+      "year": "2026",
+      "key_findings": "App Limits by category or app. Downtime allows only chosen apps, calls and messages. Optional passcode. Built in and free. Doesn't say what happens when a limit is reached."
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "Opal's App Store listing describes Deep Focus as 'the maximum level of protection, you can't bypass or cancel.'",
+      "source_id": "S8"
+    },
+    {
+      "fact": "Opal's yearly in-app purchase is listed at $99.99 (US App Store, checked December 2026), and the app is listed as 'Only for iPhone,' iOS 18.0+.",
+      "source_id": "S8"
+    },
+    {
+      "fact": "one sec 'delays access to distracting apps instead of blocking apps completely.' One app is free, and Pro is $6.99/month, $19.99/year or $99.99 lifetime.",
+      "source_id": "S9"
+    },
+    {
+      "fact": "one sec runs on iPhone/iPad (iOS 15+) and Mac (macOS 14+).",
+      "source_id": "S9"
+    },
+    {
+      "fact": "ScreenZen is free, and its only in-app purchases are optional tips of $5, $10, $20 and $40.",
+      "source_id": "S10"
+    },
+    {
+      "fact": "ScreenZen's website lists iOS, macOS, Windows and Android.",
+      "source_id": "S11"
+    },
+    {
+      "fact": "Freedom Premium offers a 7-day trial, then costs $39.99/year, and includes Locked Mode and scheduled blocks.",
+      "source_id": "S12"
+    },
+    {
+      "fact": "Apple Screen Time lets you set time limits for app categories or individual apps, plus Downtime that allows only chosen apps, calls and messages.",
+      "source_id": "S13"
+    },
+    {
+      "fact": "In a 6-week field study of 280 one sec users, 36% of opening attempts were dismissed after the pause and actual openings fell 57%.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "In the controlled experiment, the option to dismiss was the most effective feature; the deliberation message alone had no effect. The one sec developer co-authored the study.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "one sec users reported being happier with their consumption after 6 weeks (d = 0.81, self-reported).",
+      "source_id": "S1"
+    },
+    {
+      "fact": "A CHI 2024 study tracked 1,039 one sec users over about 13.4 weeks and found frictions made app opens more intentional over time.",
+      "source_id": "S2"
+    },
+    {
+      "fact": "In a 108-person RCT, 5 minutes a day of exhale-focused cyclic sighing raised positive mood more than mindfulness, but anxiety fell similarly in all groups and HRV didn't change.",
+      "source_id": "S3"
+    },
+    {
+      "fact": "The cyclic sighing benefit grew with consecutive days of practice.",
+      "source_id": "S4"
+    },
+    {
+      "fact": "A meta-analysis of 223 studies found voluntary slow breathing increases vagally mediated heart rate variability, 'with few adverse effects expected.'",
+      "source_id": "S5"
+    },
+    {
+      "fact": "Among 154 adolescents, browsing social media predicted slightly more negative emotion afterward (β = 0.11, a small effect), while posting did not.",
+      "source_id": "S6"
+    },
+    {
+      "fact": "Passive Facebook use was followed by declines in affective well-being in experimental and experience-sampling studies.",
+      "source_id": "S7"
+    }
+  ],
+  "safety_notes": [
+    "Breathing segments: keep breathing slow and exhale-led; stop and return to normal breathing if dizzy or lightheaded",
+    "Breath holds (box breathing) and fast breathing may not suit people who are pregnant or who have heart or lung conditions, fainting, or panic history",
+    "Never claim breathing treats anxiety. In Balban, anxiety fell equally across all groups and HRV didn't change",
+    "Social-media mood effects are small and vary between people (the Colasante sample was adolescents). Don't be alarmist or clinical",
+    "The one sec study was co-authored by its developer and relies on self-report. Say so",
+    "Persistent anxiety, sleep trouble or distress: talk to a professional. In crisis: local emergency services or 988 in the US",
+    "Don't quote Freedom's 'addictions' wording. Don't say DeRot 'locks' anything or call it 'breathe before you open.' Don't describe Screen Time's limit-reached behavior. Don't claim Opal has an Android app or that Deep Focus is Premium-only",
+    "DeRot is pre-launch: say 'coming soon to iOS,' never that it's available to download"
+  ],
+  "word_count_target": 2200,
+  "dropped_sources": [],
+  "research_notes": "# Research notes: \"opal alternative\" (comparison), checked December 8, 2026\n\n## SERP ANALYSIS\n\n**What ranks.** Three kinds of page hold the results:\n1. **Directory and aggregator pages** like [AlternativeTo](https://alternativeto.net/software/opal), G2, GetApp, Product Hunt and WebCatalog. These are thin, user-voted lists. Some mix up Opal the screen-time app with Opal the outliner or Opal the business software.\n2. **Roundups written by app makers.** Every editorial roundup I found is written by a company that sells one of the apps it lists:\n   - [Habit Doom](https://habitdoom.com/blog/opal-alternatives) puts its own app first, then one sec, Freedom, ClearSpace, ScreenZen, Jomo and Cold Turkey. It does disclose: \"this blog is published by Habit Doom, one of the apps on this list.\" It doesn't explain how it ranked the apps. Its prices come from the App Store and makers' sites. It splits apps into \"hard blockers\" and \"friction tools,\" cites no research, and mentions breathing only in passing.\n   - [Dull](https://www.getdull.app/opal-alternative/) ranks itself first, then one sec, UNDOOMED and Apple Screen Time. There is no formal disclosure. It says Opal costs $99.99/year and that Deep Focus can't be bypassed. It cites the one sec study's \"57%\" figure with no link and never mentions stress.\n   - [Kahf Guard](https://kahfguard.com/opal-app-alternative/) ranks itself \"#1 Best Overall,\" then Freedom, BlockerX, StayFree, ScreenZen and AppBlock. It is aimed at Android users and families. There is no disclosure, no criteria weighting, no real prices for competitors and no research.\n   - Developer posts on DEV Community (Nudge, for Android) and a TaskGate landing page are also self-promotion.\n3. **Opal's own App Store listing**, which ranks for the brand query.\n\n**Format.** The roundups use a list, a comparison table and a FAQ, sorted roughly by strictness. Habit Doom's \"hard blocker vs friction tool\" split is the closest to our planned angle.\n\n**What they do well.** Price tables. Habit Doom states that its prices come from the US App Store. Clear naming of Deep Focus as the strict mode people want to get away from.\n\n**What they miss or get wrong.**\n- No roundup cites peer-reviewed research. Dull quotes \"57%\" without explaining it.\n- None of them treats how the user feels (tense, wired) as a reason to switch. All of them define the problem as minutes or focus.\n- They all rank their own product first, mostly without disclosure.\n- Prices are stale or conflict:\n  - Habit Doom gives one sec at $19.99/year. Search snippets elsewhere said $4.99/month or $39.99/year. The current App Store listing shows $6.99/month, $19.99/year and $99.99 lifetime.\n  - One review site quoted \"$30/mo\" for ScreenZen, which is nonsense: the app is free with optional tips.\n- None of them points out that Apple Screen Time is free and already on the phone, then explains plainly what it does and doesn't do.\n- I found no Reddit threads in the results (no candid user sentiment).\n\n## GAPS AND ANGLE\n\n- **Be the neutral roundup in a field of self-ranking vendors.** Disclose that DeRot makes an app, never rank it, and give every competitor fact a December 2026 App Store check date.\n- **Sort by approach and strictness:**\n  1. Built-in limits (Apple Screen Time)\n  2. Friction and delay (one sec, ScreenZen)\n  3. Hard blockers (Freedom, and Opal itself for comparison)\n- **Use evidence no competitor uses.** The one sec PNAS field data includes a finding nobody quotes: users said they were happier with their consumption (d = 0.81), and the dismiss option was the feature that worked, not the message. That supports \"a pause you can step out of beats a lockout\" with real numbers. Note the conflict of interest: co-author Frederik Riedel built one sec.\n- **The feeling gap.** Research shows browsing can be followed by slightly more negative emotion, though the effect is small and varies a lot between people. Exhale-focused breathing improved mood in an RCT. This is where DeRot fits: an option that doesn't block, applied mid-scroll.\n- **Say plainly when a blocker wins.** If you need a session you can't cancel (exams, deadlines, sleep), Opal Deep Focus or Freedom Locked Mode is the right tool.\n- **Accuracy cautions for the writer:**\n  - The Apple support pages I read don't say what happens when a limit runs out. Don't claim \"Ignore Limit / One More Minute\" behavior.\n  - Opal's App Store listing says \"Only for iPhone.\" Third-party pages say there is an Android version, but I couldn't verify that on an official page.\n  - On the Opal listing, Deep Focus being Premium-only comes from a user review, not the developer. Leave it out or label it.\n\n## QUESTIONS (People Also Ask, forum-style)\n\n- Is there a free alternative to Opal? (Apple Screen Time, ScreenZen's free core, one sec free for one app)\n- Is Opal worth $99.99 a year?\n- What is less strict than Opal? Can you get around Opal's Deep Focus?\n- one sec vs Opal: which works better?\n- Can Apple Screen Time replace Opal?\n- Is ScreenZen really free? How does it make money? (tips/donations)\n- Do friction apps that make you pause actually work?\n- What is a \"mindful scroll\" app?\n- Is there an app that helps you calm down instead of just blocking?\n- Which Opal alternative works on Mac or Android?\n\n## SOURCES\n\n**Research and authoritative sources**\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9974409 | Grüning, Riedel, Lorenz-Spreen. \"Directing smartphone use through the self-nudge app one sec\" | PNAS 120(8) e2213114120 | 2023 |\n- **Field study:** 280 users completed 6 weeks (719 recruited).\n- 36% of attempts to open a target app were dismissed after the pause: 43% in week 1, settling at 32-34%.\n- Opening attempts fell 37% (166 per user in week 1 to 105 in week 6). Actual openings fell 57%.\n- Self-reported use fell by 77 minutes/day (d = -0.56). Use felt less problematic (d = -0.70) and users were happier with their consumption (d = 0.81).\n- **Controlled experiment:** N = 500 in 5 conditions. Effect sizes: d = 0.72 for skipped videos, d = 0.68 for watch time. The dismiss option was the most effective feature; the deliberation message alone had no effect.\n- **Conflict of interest:** co-author Riedel is the one sec developer.\n\nhttps://www.medien.ifi.lmu.de/pubdb/publications/pub/haliburton2024chi/haliburton2024chi.pdf | Haliburton, Grüning et al. \"A Longitudinal In-the-Wild Investigation of Design Frictions to Prevent Smartphone Overuse\" | CHI 2024 (LMU Munich) | 2024 | Usage data from N = 1,039 one sec users over an average of 13.4 weeks, plus survey answers from 249 of them. Users overwhelmingly chose social media apps as targets. Short frictions cut opening attempts and made openings more intentional over time. (Numbers come from the search snippet; the PDF wasn't readable.)\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9873947 | Balban et al. \"Brief structured respiration practices enhance mood and reduce physiological arousal\" | Cell Reports Medicine | 2023 |\n- **Design:** remote RCT, 108 randomized (30 cyclic sighing, 21 box breathing, 33 cyclic hyperventilation, 24 mindfulness), 5 min/day for 28 days.\n- **Positive mood:** daily positive affect rose +1.91 for breathwork vs +1.22 for mindfulness. Cyclic sighing beat mindfulness on positive affect and on lowering respiratory rate (p < 0.05).\n- **Anxiety:** fell in all groups, with no difference between them.\n- **No effect** on HRV, resting heart rate or sleep.\n- **Limitations:** registered retrospectively, self-report, 4-week follow-up, small arms.\n\nhttps://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html | \"Cyclic sighing can help breathe away anxiety\" | Stanford Medicine | 2023 | Plain-language summary of the Balban trial. The exhale-focused cyclic sighing produced the largest gains in positive feelings, and the effect grew with consecutive days of practice.\n\nhttps://eprints.bournemouth.ac.uk/38169/ | Laborde et al. \"Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis\" | Neuroscience & Biobehavioral Reviews 138:104711 | 2022 | 223 studies included out of 1,842 abstracts (172 during-session, 16 immediately-after, 49 after-intervention). Voluntary slow breathing raised vagally mediated HRV at all three time points. The authors call it low-tech and low-cost, \"with few adverse effects expected.\"\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/11624169 | Colasante et al. \"Bidirectional Associations of Adolescents' Momentary Social Media Use and Negative Emotions\" | Affective Science 5(4) | 2024 | 154 adolescents aged 12-15, 4 prompts/day for 14 days (6,240 occasions). Browsing predicted more negative emotion at the next prompt (β = 0.11, about 4% of within-person variance, described as small). Posting didn't. Negative emotions didn't predict later browsing. **Caveat:** adolescent sample, not adults.\n\nhttps://pubmed.ncbi.nlm.nih.gov/25706656/ | Verduyn et al. \"Passive Facebook usage undermines affective well-being: Experimental and longitudinal evidence\" | Journal of Experimental Psychology: General (PubMed) | 2015 | In a lab study, passive Facebook use led to declines in affective well-being over time. A field study using experience sampling replicated this. (I didn't verify sample sizes, so don't quote numbers.)\n\n**App facts.** All checked December 8, 2026, US storefront, prices in USD.\n\nhttps://apps.apple.com/app/id1497465230 | Opal: Screen Time Control (App Store) | Opal OS | 2026 |\n- **Price:** free with in-app purchases. Listed IAPs: Weekly $4.99 and $9.99, Monthly $19.99, Yearly $99.99, \"Opal Pro Subscription\" $59.99 (billing period not stated).\n- **Features:** app limits, scheduled blocks, Breaks with an intention and timer, and \"Focus Difficulty\" levels.\n- **Deep Focus:** \"the maximum level of protection, you can't bypass or cancel.\" The App Store wording; the dash in the original was replaced with a comma.\n- **Platforms:** \"Only for iPhone,\" iOS 18.0+.\n\nhttps://apps.apple.com/app/id1532875441 | one sec, screen time + focus (App Store) | riedel.wtf apps S.L. | 2026 |\n- **How it works:** \"DELAYS access to distracting apps instead of blocking apps completely.\" Shows a breathing animation through Shortcuts automation. Re-Intervention sends you back to the pause after a set time (example given: 5 minutes). Free Safari extension for websites.\n- **Free tier:** one app free.\n- **Pro:** $6.99/month, $19.99/year, $99.99 lifetime. Family: $9.99/month, $29.99/year, $149.00 lifetime.\n- **Platforms:** iPhone/iPad (iOS 15+) and Mac (macOS 14+).\n\nhttps://apps.apple.com/us/app/-/id1541027222 | ScreenZen: Screen Time Control (App Store) | ScreenZen LLC | 2026 |\n- **How it works:** a wait before an app opens that can grow with each open. \"Interrupted scrolling\" in short timed sessions. Daily goals with an optional block once you hit them. Schedules, an \"Is this important\" prompt, and strict blocks by time range or number of opens. A Settings lock. Breathing exercises and other activities during the wait.\n- **Price:** free. IAPs are optional tips of $5, $10, $20 and $40 (billing period not stated).\n- **Platforms:** iOS/iPadOS 16.4+, macOS 13+, visionOS.\n\nhttps://screenzen.co/ | ScreenZen official site | ScreenZen | 2026 | \"The only donation-supported screen time app that blocks distracting apps and websites.\" Free, with optional donations. Platforms: \"iOS, macOS, Windows and Android.\" Offers a lock mode that \"protects against common loopholes.\"\n\nhttps://apps.apple.com/us/app/freedom-control-screen-time/id1269788228 | Freedom: Screen Time Control (App Store) | Eighty Percent Solutions | 2026 |\n- **How it works:** blocks apps and websites during sessions. Premium adds scheduled and recurring blocks, \"Locked Mode\" and longer sessions. 5-minute breaks without ending a session. Syncs across devices.\n- **Price:** \"free to use.\" Premium has a 7-day trial, then $39.99/year. Other listed IAPs: $59.99 yearly, $8.99 and $12.99 monthly, $199.00 \"Freedom Forever.\"\n- **Platforms:** iOS/iPadOS 16.1+.\n- **Wording caution:** the listing uses \"addictions\" language. Don't quote it.\n\nhttps://support.apple.com/en-asia/guide/iphone/iphbfa595995/15.0/ios | Set up Screen Time for yourself on iPhone (iPhone User Guide) | Apple | ongoing | App Limits: \"You can set a time limit for a category of apps... and for individual apps.\" Downtime: \"only calls, messages, and apps you choose to allow are available.\" Optional passcode for changing settings. Free and built into iOS. The page doesn't say what happens when a limit is reached.\n\n## SAFETY\n\n- **The breathing in DeRot and ScreenZen is slow and exhale-led.** Stop if you feel dizzy or lightheaded, and go back to normal breathing.\n- **Holds and fast breathing aren't for everyone.** Box breathing's holds and cyclic hyperventilation (one Balban arm) may not suit people who are pregnant, have heart or lung conditions, or have a history of fainting or panic.\n- **Don't overclaim.** In the Balban trial anxiety fell in all groups, including mindfulness, with no difference between them, and there was no HRV change. Don't claim breathing treats anxiety; say it \"can help you feel calmer.\"\n- **The social-media mood effects are small and vary between people.** The Colasante sample was adolescents. Don't be alarmist or clinical.\n- **Treat the one sec study carefully.** The developer co-authored it, and the satisfaction and time numbers are self-reported. Say so.\n- **For persistent anxiety, sleep trouble or distress,** suggest talking to a professional. If someone may be in crisis, point them to local emergency services or 988 in the US.\n- **The DeRot section needs the brand rules:** never say \"locks,\" never \"breathe before you open,\" and no \"addiction\" framing, even when quoting competitors."
+}

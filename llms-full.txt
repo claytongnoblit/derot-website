@@ -1,5 +1,218 @@
 # DeRot blog: full text
 
+# Opal Alternatives, Sorted by How Strict You Want It
+
+URL: https://derot.org/blog/opal-alternative/
+Updated: 2026-12-08
+
+Key takeaways:
+- Apple Screen Time is the free Opal alternative already on your iPhone: App Limits by app or category, Downtime, and an optional passcode.
+- one sec and ScreenZen replace Opal's lockout with a pause you can step out of. one sec is free for one app, and ScreenZen is free with optional tips.
+- In a 6-week study of 280 one sec users, actual app openings fell 57%, and a controlled experiment in the same paper found that the option to dismiss was the most effective feature. One of the study's authors is the app's developer.
+- Freedom is the better Opal alternative if you still want a hard limit. Premium is $39.99/year after a 7-day trial, compared with Opal's $99.99 yearly plan (US App Store, checked December 8, 2026).
+- Limit apps are built to cut minutes, not to ease the tense, wired feeling you can carry out of a feed. A few slow breaths with a long exhale can help with that, whatever limit app you use.
+
+The best Opal alternative depends on how strict you want it to be. Apple Screen Time is the free option already on your iPhone. one sec and ScreenZen replace the lockout with a pause you can step out of. Freedom is the pick if you still want a firm, scheduled block.
+
+A disclosure first: DeRot makes an app in this category. We don't rank our own app, and no app paid to be included. Every price and feature below comes from each app's own App Store listing or website (US storefront, checked December 8, 2026).
+
+| App | Best for | How it works | Free option | Price (as listed) | Platforms |
+|---|---|---|---|---|---|
+| Apple Screen Time | Free basics with nothing to install | App Limits by app or category, Downtime, optional passcode | Yes, built in | Free | iPhone (built into iOS) |
+| one sec | A pause instead of a lockout | Delays opening with a short intervention, such as a breathing animation, then lets you continue or close | One app free | Pro $6.99/month, $19.99/year, or $99.99 lifetime | iPhone and iPad (iOS 15+), Mac (macOS 14+) |
+| ScreenZen | Free friction across many apps | A wait before opening that can grow with each open, plus optional strict blocks | Free, optional tips | Free; tips of $5, $10, $20 or $40 | iOS/iPadOS 16.4+, macOS 13+, visionOS; website also lists Windows and Android |
+| Freedom | A firm, scheduled block | Blocks apps and sites in sessions; Premium adds Locked Mode and schedules | Free to use; 7-day Premium trial | Premium $39.99/year after the trial | iPhone and iPad (iOS/iPadOS 16.1+), visionOS; website also lists Mac, Windows, Android, ChromeOS and Linux |
+| Opal (for reference) | Sessions with set difficulty levels | Limits, schedules, Breaks, and Deep Focus sessions you can't cancel | Free download with in-app purchases | Yearly $99.99 | iPhone only (iOS 18.0+) |
+
+## Why people look for an Opal alternative
+
+People usually leave Opal for one of three reasons. The sessions felt too strict, the price felt high, or the minutes went down but they still came out of the feed feeling wound up.
+
+**Strictness.** Opal's App Store listing describes Deep Focus as [its maximum level of protection, one you can't bypass or cancel](https://apps.apple.com/app/id1497465230). If you're cramming for an exam, that's the whole point. If you only wanted to stop opening Instagram on autopilot, a session you can't step out of can start to feel like being policed. And a rule that feels like policing often turns into a game of getting around it. We cover that pattern in [why app blockers don't work for some people](/blog/why-app-blockers-dont-work/).
+
+**Cost.** The US App Store lists [Opal's yearly plan at $99.99](https://apps.apple.com/app/id1497465230), along with weekly options at $4.99 and $9.99, a monthly plan at $19.99, and a Pro purchase at $59.99 with no billing period stated. That's a real cost if the sessions end up feeling like something to work around.
+
+**The feeling.** Fewer minutes is not the same as feeling better. Most people who switch can still picture the moment: you pick up the phone to check one thing and surface twenty minutes later with your jaw clenched. The research on this is real but modest. In a study of 154 adolescents, [browsing social media predicted slightly more negative emotion at the next check-in](https://pmc.ncbi.nlm.nih.gov/articles/11624169) (β = 0.11, a small effect), while posting did not. Earlier lab and field studies found that [passive Facebook use was followed by declines in affective well-being](https://pubmed.ncbi.nlm.nih.gov/25706656/). These are average effects, they vary a lot between people, and the first sample was teenagers. Still, they point the same way as everyday experience: much of what a scroll costs you is how you feel when you put the phone down. A blocker can shorten the session, but it isn't designed to help with the tension you carry out of it.
+
+## How we compared
+
+We judged each Opal alternative on four criteria, using only what each app states about itself.
+
+1. **How it intervenes.** Does it set a limit, add a pause, or block the app outright?
+2. **How strict it is.** Can you step out of it in the moment, or is that the point?
+3. **What it costs.** The free tier and listed prices, with the billing period, as shown on the US App Store.
+4. **Platforms.** Which devices and minimum OS versions each listing names.
+
+Every app fact comes from that app's App Store listing or official website, US storefront, checked December 8, 2026. We didn't use star ratings, scores or review counts, and we didn't invent a testing period. Research claims link to peer-reviewed studies or university sources, with their limits noted. Prices change, so check the listing before you subscribe.
+
+## Built-in limits: Apple Screen Time (the free Opal alternative)
+
+Apple Screen Time is the free, built-in Opal alternative. It covers the basics (daily app limits and quiet hours) without another app or subscription.
+
+### Apple Screen Time
+
+**Best for:** People who want simple daily limits and a quiet window, and don't want to pay or install anything.
+
+**How it works:** According to [Apple's Screen Time guide](https://support.apple.com/en-asia/guide/iphone/iphbfa595995/15.0/ios), you can set App Limits for whole categories (such as social) or for individual apps. You can also schedule Downtime, which allows only the apps, calls and messages you choose. A Screen Time passcode is optional.
+
+**What stands out:** It's free and already on your phone, and it lives in Settings, so there's no third-party app asking for permissions.
+
+**Drawbacks:** It's a minutes tool. Apple's guide covers limits and schedules, not a pause, breathing step or moment to reflect. Apple's documentation also doesn't spell out what happens when you reach a limit, so try it on your own phone before you rely on it. And if you set the passcode yourself, you know the passcode.
+
+**Price:** Free, built in.
+
+If you're searching for an Apple Screen Time alternative, you usually want one of two things: something gentler or something firmer. The rest of this list covers both.
+
+## Friction and delay apps: one sec and ScreenZen
+
+Friction apps put a short, deliberate pause between you and the app, then let you decide. They're the obvious step down from Opal if the lockout felt too rigid. (Our glossary entry on [friction in app design](/glossary/#friction) explains the idea.)
+
+### one sec
+
+**Best for:** People who want a nudge rather than a wall, and want to start with one app for free.
+
+**How it works:** The listing says one sec ["delays access to distracting apps instead of blocking apps completely."](https://apps.apple.com/app/id1532875441) When you open a chosen app, a short intervention such as a breathing animation plays (set up through iOS Shortcuts), and then you either continue or close the app.
+
+**What stands out:** The listing also names a Re-Intervention feature, a Safari extension and a Mac version. It has the strongest published research of any app here (see below).
+
+**Drawbacks:** The free tier covers one app, and more apps need Pro. Most of the friction happens at the moment you open an app, which is where it works best.
+
+**Price:** [One app free; Pro is $6.99/month, $19.99/year or $99.99 lifetime](https://apps.apple.com/app/id1532875441). Family plans are $9.99/month, $29.99/year or $149 lifetime.
+
+**Platforms:** iPhone and iPad (iOS 15+) and Mac (macOS 14+).
+
+For a closer look at this approach, see our guide to [one sec alternatives](/blog/one-sec-alternative/).
+
+### ScreenZen
+
+**Best for:** People who want friction on many apps without paying, with the option to make it stricter.
+
+**How it works:** The [ScreenZen listing](https://apps.apple.com/us/app/-/id1541027222) describes a wait before an app opens that can grow with each open, interrupted scrolling, daily goals, and breathing during the wait. You can add strict blocks and a Settings lock if you want firmer rules. The [official site](https://screenzen.co/) says its lock mode protects against common loopholes.
+
+**What stands out:** It's free and donation-supported, and you can dial the strictness up or down. Interrupted scrolling means it can step in during a session, not only at the moment you open an app.
+
+**Drawbacks:** There are a lot of settings to choose between. The Windows and Android versions appear on the website rather than the App Store listing, so check the site for those.
+
+**Price:** [Free, with optional tips of $5, $10, $20 or $40](https://apps.apple.com/us/app/-/id1541027222) as the only in-app purchases.
+
+**Platforms:** iOS/iPadOS 16.4+, macOS 13+ and visionOS on the App Store, and the [website also lists Windows and Android](https://screenzen.co/).
+
+### Do friction apps actually work?
+
+The early evidence is encouraging. It comes mostly from studies of one sec, and the main ingredient seems to be a real choice to walk away.
+
+In a [6-week field study of 280 one sec users published in PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409), 36% of opening attempts were dismissed after the pause. Opening attempts fell 37%, and actual openings fell 57%. That 57% figure, which gets quoted a lot without context, counts openings that actually went through, so it includes both fewer attempts and more dismissals. It isn't a measure of time saved. Users also reported being happier with their consumption after six weeks (d = 0.81, a large effect by usual conventions, but self-reported).
+
+The same paper ran a controlled experiment with 500 people, and it's the more useful finding. [The option to dismiss was the most effective feature, and the deliberation message on its own had no effect](https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409). The pause helps because it gives you a moment to choose, and you're free to choose either way.
+
+Two caveats. Some outcomes rely on self-report, and the one sec developer, Riedel, co-authored the PNAS paper. A later [CHI 2024 study](https://www.medien.ifi.lmu.de/pubdb/publications/pub/haliburton2024chi/haliburton2024chi.pdf) followed 1,039 one sec users for an average of about 13.4 weeks. As the authors summarize it, frictions reduced opening attempts and made opens more intentional over time, and social media apps were the most common targets. The one sec developer co-authored that study too, so neither paper is fully independent evidence. We didn't find peer-reviewed studies of ScreenZen specifically. It uses a similar mechanism, but that isn't the same as evidence that it works.
+
+## Hard blockers, if you still want a firm limit: Freedom (and Opal for reference)
+
+A hard blocker is the better fit when what you need is a firm boundary, not a nudge. Exams, deadlines and protecting your sleep are the clearest cases.
+
+### Freedom
+
+**Best for:** A firm, scheduled block across apps and websites, for less than Opal's yearly price.
+
+**How it works:** The [Freedom listing](https://apps.apple.com/us/app/freedom-control-screen-time/id1269788228) describes sessions that block chosen apps and sites. Premium adds Locked Mode, scheduled blocks and longer sessions, and the listing mentions 5-minute breaks.
+
+**What stands out:** It blocks websites as well as apps, and its yearly Premium price is well under Opal's.
+
+**Drawbacks:** Locked Mode and schedules need Premium. The listing shows several plan prices, which makes it harder to tell what you'll actually pay. Like any blocker, it deals with minutes, not with how you feel when you stop.
+
+**Price:** [Free to use; Premium has a 7-day trial, then $39.99/year](https://apps.apple.com/us/app/freedom-control-screen-time/id1269788228). Other listed in-app purchases include $59.99 yearly, $8.99 and $12.99 monthly, and $199 Forever.
+
+**Platforms:** iPhone and iPad (iOS/iPadOS 16.1+) and visionOS on the [App Store](https://apps.apple.com/us/app/freedom-control-screen-time/id1269788228). Freedom's own website also lists Mac, Windows, Android, ChromeOS and Linux versions.
+
+### Opal (for reference)
+
+**Best for:** People on a recent iPhone who want sessions with set difficulty levels.
+
+**How it works:** [Opal's listing](https://apps.apple.com/app/id1497465230) describes app limits, schedules, Breaks taken with an intention, and Focus Difficulty levels. Deep Focus is the strictest level.
+
+**What stands out:** Deep Focus can't be bypassed or cancelled, which is exactly what some people want.
+
+**Drawbacks:** It's listed as only for iPhone and needs iOS 18.0+. The yearly plan is the most expensive here.
+
+**Price:** Weekly $4.99 or $9.99, monthly $19.99, yearly $99.99, and Pro $59.99 (period not stated).
+
+If you've noticed that you tap through every pause without thinking, a firmer tool is the honest answer, and there's nothing wrong with choosing one. We set out the tradeoffs in [app blocker vs breathing app](/blog/app-blocker-vs-breathing-app/).
+
+## Which Opal alternative should you pick?
+
+Match the tool to the job. Each line below stands on its own.
+
+- **If you want something free that's already on your phone,** use Apple Screen Time's App Limits and Downtime.
+- **If Opal felt too strict and you want a pause you can step out of,** try one sec or ScreenZen.
+- **If you only want to slow down one app,** one sec's free tier covers one app.
+- **If you want friction on several apps without paying,** ScreenZen is free, with optional tips.
+- **If you want the option of stricter rules inside a friction app,** ScreenZen offers strict blocks and a Settings lock.
+- **If you want it on your Mac too,** one sec lists macOS 14+, ScreenZen lists macOS 13+, and Freedom's website lists a Mac version.
+- **If you also use Windows or Android,** ScreenZen's and Freedom's websites both list them.
+- **If you need a firm limit for exams, deadlines or sleep,** use a hard blocker: Freedom, or Opal's Deep Focus.
+- **If Opal's price is the problem but you like blocking,** Freedom Premium is listed at $39.99/year, compared with Opal's $99.99 yearly plan.
+- **If your minutes are fine but you still come out of the feed wired,** a limit won't fix that on its own. Add a short breathing reset (below).
+
+## The part no blocker covers: coming back down mid-scroll
+
+If you leave the feed tense, a few slow breaths with a long exhale can help you settle, whichever limit app you use. It works best in the middle of the scroll, when you notice your shoulders are up and your thumb is still going.
+
+The evidence is promising and still developing. In a [randomized trial with 108 participants](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947), five minutes a day of exhale-focused cyclic sighing improved positive mood more than mindfulness meditation. Anxiety fell in every group, with no significant difference between groups, and heart rate variability didn't change. So the trial doesn't show that breathing does more for anxiety than other approaches. [Stanford Medicine's summary](https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html) notes that the benefit grew with consecutive days of practice. More broadly, a [meta-analysis of 223 studies](https://eprints.bournemouth.ac.uk/38169/) found that voluntary slow breathing increases vagally mediated heart rate variability, "with few adverse effects expected."
+
+### A 30-second reset you can use with any app
+
+1. Notice the cue: tight jaw, raised shoulders, the feeling of being wired, or a thumb that's still scrolling.
+2. Lower the phone or turn it face down. You don't have to close the app.
+3. Breathe in gently through your nose for a count of 4.
+4. Breathe out slowly through your nose or pursed lips for a count of 6, letting your shoulders drop.
+5. Repeat for three rounds, about 30 seconds in total.
+6. Then choose: keep scrolling on purpose, or put the phone down.
+
+If you want a pacer, our free [Calm 4-6 breathing timer](/tools/calm-breathing-4-6/) keeps the count for you. Keep the breathing easy rather than forced. If you feel dizzy or lightheaded, stop and breathe normally. Breath holds (as in box breathing) and fast breathing aren't for everyone, especially if you're pregnant or have a heart or lung condition, a history of fainting, or panic attacks. If anxiety, poor sleep or distress keeps coming back, talk to a professional. If you're in crisis, contact local emergency services or call or text 988 in the US.
+
+## Where DeRot fits (our app)
+
+DeRot is the non-blocking option here, a mindful scroll app rather than a lockout. It meets you mid-scroll, after the feed has already wound you up, and pauses your apps while you reset with a few calming breaths: Calm (in for 4, out for 6) by default, plus Box and 4-7-8, with Pro unlocking Custom patterns. What we're aiming for is the moment your shoulders drop and the wired feeling fades. If you end up using your phone less, that's a side effect.
+
+It isn't for everyone. If you want a hard lockout you can't step out of, Freedom or Opal's Deep Focus will suit you better. Our app is coming soon to iOS. Until then, the free breathing tools on this site do the same reset in your browser.
+
+## FAQ
+**Is there a free alternative to Opal?**
+Yes. Apple Screen Time is free and built into iPhone, with App Limits by app or category, Downtime and an optional passcode. ScreenZen is also free, and its only in-app purchases are optional tips of $5, $10, $20 or $40. one sec is free for one app. Pro, which covers more apps, is $19.99 a year (US App Store, checked December 2026).
+
+**Is Opal worth $99.99 a year?**
+It can be if you specifically want Deep Focus sessions that can't be bypassed or cancelled, and you're on iPhone with iOS 18 or later. If you mainly want firm blocking for less, Freedom Premium is listed at $39.99 a year after a 7-day trial. If the lockout felt too rigid, a friction app like one sec or ScreenZen costs less and is gentler.
+
+**What is less strict than Opal?**
+Friction apps are the main step down. one sec delays access to an app instead of blocking it, then lets you continue or close. ScreenZen adds a wait before opening that can grow with each open, and the strict blocks are optional. In a PNAS study of one sec, being able to dismiss the app was the feature that reduced openings.
+
+**one sec vs Opal: which works better?**
+They do different jobs. Opal blocks apps, and its Deep Focus sessions can't be cancelled, which suits exams and deadlines. one sec adds a pause and lets you choose. A 6-week study found one sec users' actual app openings fell 57%, though the developer co-authored the study and some outcomes were self-reported. Opal hasn't been tested in the same studies, so a direct comparison isn't possible.
+
+**Can Apple Screen Time replace Opal?**
+For basic daily limits and a scheduled quiet window, often yes. Screen Time covers App Limits, Downtime and an optional passcode, at no cost. It doesn't have Opal-style difficulty levels or a session you can't cancel, and a passcode you set yourself is one you know. If you need a firmer boundary, look at a dedicated blocker like Freedom.
+
+**Which Opal alternative works on Mac or Android?**
+Opal is listed as iPhone only. one sec lists Mac (macOS 14 or later) as well as iPhone and iPad. ScreenZen's App Store listing includes macOS 13 or later and visionOS, and its website also lists Windows and Android. Freedom's App Store listing covers iPhone, iPad (iOS/iPadOS 16.1 or later) and visionOS, and its website also lists Mac, Windows, Android, ChromeOS and Linux.
+
+## Sources
+- Directing smartphone use through the self-nudge app one sec: https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409
+- A Longitudinal In-the-Wild Investigation of Design Frictions to Prevent Smartphone Overuse: https://www.medien.ifi.lmu.de/pubdb/publications/pub/haliburton2024chi/haliburton2024chi.pdf
+- Brief structured respiration practices enhance mood and reduce physiological arousal: https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947
+- Cyclic sighing can help breathe away anxiety: https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html
+- Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and meta-analysis: https://eprints.bournemouth.ac.uk/38169/
+- Bidirectional Associations of Adolescents' Momentary Social Media Use and Negative Emotions: https://pmc.ncbi.nlm.nih.gov/articles/11624169
+- Passive Facebook usage undermines affective well-being: https://pubmed.ncbi.nlm.nih.gov/25706656/
+- Opal: Screen Time Control (App Store): https://apps.apple.com/app/id1497465230
+- one sec, screen time + focus (App Store): https://apps.apple.com/app/id1532875441
+- ScreenZen: Screen Time Control (App Store): https://apps.apple.com/us/app/-/id1541027222
+- ScreenZen official site: https://screenzen.co/
+- Freedom: Screen Time Control (App Store): https://apps.apple.com/us/app/freedom-control-screen-time/id1269788228
+- Set up Screen Time for yourself on iPhone: https://support.apple.com/en-asia/guide/iphone/iphbfa595995/15.0/ios
+
+---
+
 # How to Have a Healthy Relationship With Your Phone (No Rehab Rules)
 
 URL: https://derot.org/blog/healthy-relationship-with-phone/

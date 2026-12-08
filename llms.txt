@@ -12,18 +12,8 @@ Key facts: made by NinetyFourVentures LLC; no account required; works on-device;
 - [Free Breathing Exercises Online: Guided Timers](https://derot.org/tools/): Free guided breathing exercises in your browser: box breathing, 4-7-8, calm 4-6 breathing, the physiological sigh, and a custom breathing timer.
 - [Physiological Sigh Timer: Cyclic Sighing Guide](https://derot.org/tools/physiological-sigh/): Free guided physiological sigh: a double inhale through the nose and a long exhale. Practice cyclic sighing with a calm visual timer.
 
-## Digital wellbeing and mindful phone use
-- [How to Have a Healthy Relationship With Your Phone (No Rehab Rules)](https://derot.org/blog/healthy-relationship-with-phone/): Build a healthy relationship with your phone by judging how you feel after, not minutes. A 1-week self-check, 4 habits, and a 60-second mid-scroll reset.
-- [Why App Blockers Don't Work for Some People (and What Helps Instead)](https://derot.org/blog/why-app-blockers-dont-work/): Why app blockers don't work for some people: they manage minutes, not the wired state that sends you back. The evidence, plus a 30-second reset to try.
-- [Screen Time Guilt: Why It Makes the Scroll Worse (and What Helps)](https://derot.org/blog/screen-time-guilt/): Screen time guilt adds stress without changing the habit. Why the number misleads, what research shows, and a 30-second reset for mid-scroll.
-
-## Nervous system regulation
-- [How to Get Out of Fight or Flight Mode: A 60-Second Way Back Down](https://derot.org/blog/get-out-of-fight-or-flight/): How to get out of fight or flight mode in about 60 seconds: 3 simple steps, why the exhale helps, and how long your body takes to fully settle.
-- [Why Do I Feel Wired but Tired? What's Happening and How to Come Down](https://derot.org/blog/why-do-i-feel-wired-but-tired/): Why do I feel wired but tired? Your stress response is still on while your energy is spent. Here's the honest science and a 60-second way to come down.
-- [Parasympathetic Breathing: Why Longer Exhales Bring You Back Down](https://derot.org/blog/parasympathetic-breathing/): Parasympathetic breathing explained: which parts of a breath calm you (slow rate, long exhale, nose), how patterns compare, and a 30-second reset.
-- [Nervous System Overload From Your Phone: How to Come Down Mid-Scroll](https://derot.org/blog/nervous-system-overload-from-phone/): Nervous system overload from your phone: why scrolling leaves you wired, what research shows, and a 60-second script to calm down mid-scroll.
-
 ## Comparisons and alternatives
+- [Opal Alternatives, Sorted by How Strict You Want It](https://derot.org/blog/opal-alternative/): Looking for an Opal alternative? We compare Apple Screen Time, one sec, ScreenZen and Freedom by strictness, price and platforms, checked December 2026.
 - [Best Breathing Apps, Compared by What You Need Them For](https://derot.org/blog/best-breathing-apps/): Best breathing apps sorted by job: quick resets, guided breathwork, sleep, Apple Watch and HRV biofeedback. Prices checked Dec 2026, no paid picks.
 - [App Blocker vs Breathing App: Block, Delay, or Regulate?](https://derot.org/blog/app-blocker-vs-breathing-app/): App blocker vs breathing app: a neutral comparison of blocking, delay, and breathing apps, with the research, prices as listed, and who each one suits.
 - [Clearspace Alternatives: Pause Apps, Blockers, or a Mid-Scroll Reset](https://derot.org/blog/clearspace-alternative/): Clearspace alternatives compared: one sec, ScreenZen, Screen Time and Pause Point, with how each steps in, how strict it is, and prices checked Nov 2026.
@@ -34,6 +24,17 @@ Key facts: made by NinetyFourVentures LLC; no account required; works on-device;
 - [Best Free Breathing Apps, Compared: What's Actually Free](https://derot.org/blog/best-free-breathing-apps/): The best free breathing apps compared by what the free tier really includes: techniques, paywalls, accounts, and prices checked 3 Nov 2026.
 - [Screen Time Apps That Aren't Blockers: Gentle Options, Compared](https://derot.org/blog/screen-time-app-not-blocker/): A neutral list of screen time apps that aren't blockers: one sec, ScreenZen, Inscreen, Jomo and Screen Time, compared by how they step in and price.
 - [Best Apps for Nervous System Regulation, Compared](https://derot.org/blog/best-apps-nervous-system-regulation/): The best apps for nervous system regulation compared: Apple Mindfulness, Breathe2Relax, Breathwrk, HeartMath and Settle, with dated prices and evidence.
+
+## Digital wellbeing and mindful phone use
+- [How to Have a Healthy Relationship With Your Phone (No Rehab Rules)](https://derot.org/blog/healthy-relationship-with-phone/): Build a healthy relationship with your phone by judging how you feel after, not minutes. A 1-week self-check, 4 habits, and a 60-second mid-scroll reset.
+- [Why App Blockers Don't Work for Some People (and What Helps Instead)](https://derot.org/blog/why-app-blockers-dont-work/): Why app blockers don't work for some people: they manage minutes, not the wired state that sends you back. The evidence, plus a 30-second reset to try.
+- [Screen Time Guilt: Why It Makes the Scroll Worse (and What Helps)](https://derot.org/blog/screen-time-guilt/): Screen time guilt adds stress without changing the habit. Why the number misleads, what research shows, and a 30-second reset for mid-scroll.
+
+## Nervous system regulation
+- [How to Get Out of Fight or Flight Mode: A 60-Second Way Back Down](https://derot.org/blog/get-out-of-fight-or-flight/): How to get out of fight or flight mode in about 60 seconds: 3 simple steps, why the exhale helps, and how long your body takes to fully settle.
+- [Why Do I Feel Wired but Tired? What's Happening and How to Come Down](https://derot.org/blog/why-do-i-feel-wired-but-tired/): Why do I feel wired but tired? Your stress response is still on while your energy is spent. Here's the honest science and a 60-second way to come down.
+- [Parasympathetic Breathing: Why Longer Exhales Bring You Back Down](https://derot.org/blog/parasympathetic-breathing/): Parasympathetic breathing explained: which parts of a breath calm you (slow rate, long exhale, nose), how patterns compare, and a 30-second reset.
+- [Nervous System Overload From Your Phone: How to Come Down Mid-Scroll](https://derot.org/blog/nervous-system-overload-from-phone/): Nervous system overload from your phone: why scrolling leaves you wired, what research shows, and a 60-second script to calm down mid-scroll.
 
 ## Sleep and winding down
 - [How to Stop Revenge Bedtime Procrastination and Keep Your Evening](https://derot.org/blog/stop-revenge-bedtime-procrastination/): How to stop revenge bedtime procrastination without banning your phone: why it happens, a 30-second mid-scroll reset, and a script for tonight.
