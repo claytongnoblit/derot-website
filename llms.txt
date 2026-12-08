@@ -12,6 +12,11 @@ Key facts: made by NinetyFourVentures LLC; no account required; works on-device;
 - [Free Breathing Exercises Online: Guided Timers](https://derot.org/tools/): Free guided breathing exercises in your browser: box breathing, 4-7-8, calm 4-6 breathing, the physiological sigh, and a custom breathing timer.
 - [Physiological Sigh Timer: Cyclic Sighing Guide](https://derot.org/tools/physiological-sigh/): Free guided physiological sigh: a double inhale through the nose and a long exhale. Practice cyclic sighing with a calm visual timer.
 
+## Digital wellbeing and mindful phone use
+- [How to Have a Healthy Relationship With Your Phone (No Rehab Rules)](https://derot.org/blog/healthy-relationship-with-phone/): Build a healthy relationship with your phone by judging how you feel after, not minutes. A 1-week self-check, 4 habits, and a 60-second mid-scroll reset.
+- [Why App Blockers Don't Work for Some People (and What Helps Instead)](https://derot.org/blog/why-app-blockers-dont-work/): Why app blockers don't work for some people: they manage minutes, not the wired state that sends you back. The evidence, plus a 30-second reset to try.
+- [Screen Time Guilt: Why It Makes the Scroll Worse (and What Helps)](https://derot.org/blog/screen-time-guilt/): Screen time guilt adds stress without changing the habit. Why the number misleads, what research shows, and a 30-second reset for mid-scroll.
+
 ## Sleep and winding down
 - [How to Stop Revenge Bedtime Procrastination and Keep Your Evening](https://derot.org/blog/stop-revenge-bedtime-procrastination/): How to stop revenge bedtime procrastination without banning your phone: why it happens, a 30-second mid-scroll reset, and a script for tonight.
 - [Is Scrolling Before Bed Bad? What Matters More Than Blue Light](https://derot.org/blog/is-scrolling-before-bed-bad/): Is scrolling before bed bad? Blue light is often a smaller factor than you've heard. See what the research says, and a 10-second test to check yourself.
@@ -46,10 +51,6 @@ Key facts: made by NinetyFourVentures LLC; no account required; works on-device;
 - [How Long to Do a Physiological Sigh: 1 to 3 Sighs or 5 Minutes](https://derot.org/blog/how-long-to-do-physiological-sigh/): How long to do a physiological sigh: 1 to 3 sighs for a quick reset, or 5 minutes of cyclic sighing daily, the only dose a trial has tested.
 - [How Long Should You Do Box Breathing For? From 1 Minute to 5](https://derot.org/blog/how-long-to-do-box-breathing/): How long should you do box breathing for? About 1 minute (4 rounds) takes the edge off. 5 minutes is a fuller reset. Rounds, research, and safety.
 - [4-6 Breathing: How to Do the Calm Pattern in 60 Seconds](https://derot.org/blog/4-6-breathing-how-to/): 4-6 breathing means in for 4, out for 6, no holds, about 6 breaths a minute. Clear steps, a 60-second mid-scroll script, common mistakes and safety tips.
-
-## Digital wellbeing and mindful phone use
-- [Why App Blockers Don't Work for Some People (and What Helps Instead)](https://derot.org/blog/why-app-blockers-dont-work/): Why app blockers don't work for some people: they manage minutes, not the wired state that sends you back. The evidence, plus a 30-second reset to try.
-- [Screen Time Guilt: Why It Makes the Scroll Worse (and What Helps)](https://derot.org/blog/screen-time-guilt/): Screen time guilt adds stress without changing the habit. Why the number misleads, what research shows, and a 30-second reset for mid-scroll.
 
 ## Glossary
 - [Breathing and Calm Glossary](https://derot.org/glossary/): Plain-English, sourced definitions of breathing techniques, nervous system terms, and scrolling words, from box breathing and vagal tone to doomscrolling.

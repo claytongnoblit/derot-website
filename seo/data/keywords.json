@@ -1378,7 +1378,8 @@
       "content_type": "how-to",
       "angle": "Intention checks paired with a calm pause.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "healthy-relationship-with-phone"
     },
     {
       "keyword": "digital wellbeing",
@@ -1403,7 +1404,8 @@
       "content_type": "list",
       "angle": "Tips that do not involve shame or lockouts.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "healthy-relationship-with-phone"
     },
     {
       "keyword": "healthy relationship with phone",
@@ -1415,7 +1417,9 @@
       "content_type": "how-to",
       "angle": "A relationship, not a rehab: regulate the moments that make phone use feel bad.",
       "seasonality": [],
-      "status": "queued"
+      "status": "published",
+      "post": "healthy-relationship-with-phone",
+      "published": "2026-12-08"
     },
     {
       "keyword": "how to reduce screen time",
@@ -1564,7 +1568,8 @@
       "content_type": "list",
       "angle": "Habit swaps that start from the body.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "healthy-relationship-with-phone"
     },
     {
       "keyword": "mindful social media use",
@@ -1576,7 +1581,8 @@
       "content_type": "how-to",
       "angle": "A guide to using social apps on purpose, with a mid-session pause.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "healthy-relationship-with-phone"
     },
     {
       "keyword": "how to take breaks from social media without quitting",

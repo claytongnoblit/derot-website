@@ -1,0 +1,300 @@
+{
+  "title_options": [
+    "How to Have a Healthy Relationship With Your Phone (Without Quitting)",
+    "A Healthy Relationship With Your Phone Is About How You Feel After",
+    "Healthy Relationship With Your Phone: A Self-Check, 4 Habits and a 60-Second Reset"
+  ],
+  "search_intent": "Informational how-to. Adults want practical, non-judgmental ways to use their phone without feeling worse afterward. They want a clear definition of 'healthy', habits they can actually keep, and reassurance that quitting is not required.",
+  "serp_summary": "Most results are numbered-tip listicles from Samsung (copied across many regional sites), Time ('smartphone addiction solutions'), Real Simple/Yahoo (25 tips), Grazia, WEF, Mental Health First Aid, AmFam, Medium, Healthline, Calm and Freedom. Their strengths are setup changes (notifications, grayscale, charging outside the bedroom) and asking 'why am I reaching for it?'. Their weaknesses: they judge success by minutes, lean on addiction and dopamine language, cite almost nothing, say nothing about what to do mid-scroll once you already feel wired, and offer no body-based technique with real counts.",
+  "gaps": [
+    "State over quantity, backed by evidence: total tech use explains at most 0.4% of wellbeing variance, so minutes are a blunt measure",
+    "A research-based 'How do you feel right now?' self-check (from Kross 2013) that sorts sessions into better, neutral or wound up",
+    "Names the specific wind-up moments (mid-scroll, news, in bed) and is honest that the evidence is correlational",
+    "A mid-scroll regulation script with real counts (4-6 breathing, 6 cycles, 60 seconds)",
+    "Honest about mixed evidence on cutting back, and fair about friction tools: a pause works, and people rebound when it is removed",
+    "Relationship framing instead of rehab framing, with no minutes guilt"
+  ],
+  "outline": [
+    {
+      "h2": "What does a healthy relationship with your phone look like?",
+      "points": [
+        "Answer first in 40-60 words: you judge it by how you feel after using the phone, not by a minutes target",
+        "Orben & Przybylski: tech use explained at most 0.4% of adolescent wellbeing, so minutes alone are a blunt measure (adolescents, correlational)",
+        "Kross: more Facebook use at one prompt predicted worse mood at the next",
+        "Relationship, not rehab: the feed is built to be sticky, and the problem is the feed, not you"
+      ]
+    },
+    {
+      "h2": "Why minutes are the wrong scoreboard",
+      "points": [
+        "Hunt 2018: limiting use to about 10 minutes per platform reduced loneliness and depression, but the optimal amount is unknown",
+        "Review: van Wezel found little difference between 50% and 10% reductions, so the evidence is mixed",
+        "There is no agreed healthy number of hours for adults"
+      ]
+    },
+    {
+      "h2": "The self-check: how do you feel after?",
+      "points": [
+        "After a session, ask Kross's one question: 'How do you feel right now?'",
+        "Sort each session into left me better, neutral, or wound up, and do it for a week",
+        "Body cues to notice: clenched jaw, raised shoulders, the wired and scattered feeling",
+        "Look for patterns by app, time of day and content"
+      ]
+    },
+    {
+      "h2": "When does your phone wind you up most?",
+      "points": [
+        "Mid-scroll, when the feed has already wound you up",
+        "After the news: doomscrolling is associated with distress and lower life satisfaction (Satici, cross-sectional, and cause could run either way)",
+        "In bed: Kheirinejad found in-bed use was linked to longer sleep latency and higher heart rate, while use outside bed was not; Exelmans found the same pattern in 844 adults",
+        "Nuance: an NSF panel could not agree on bedtime screens for adults, and stimulating content may matter more than blue light"
+      ]
+    },
+    {
+      "h2": "How to reset mid-scroll: a 60-second 4-6 breathing script",
+      "points": [
+        "Numbered steps: notice, put your thumb down, inhale 4, exhale 6, 6 cycles",
+        "Why it fits: a 10-second cycle is 6 breaths per minute, close to resonance (Mindfulness meta-analysis)",
+        "Laborde: slow breathing increased vagally mediated HRV during, right after and across sessions",
+        "Balban: breathwork improved mood more than mindfulness, but HRV and anxiety did not change significantly. Say this honestly",
+        "Common mistakes: forcing the exhale, breathing too big. Shorten to 3-5 if needed",
+        "Link to the /tools/ calm 4-6 breathing timer and the physiological sigh"
+      ]
+    },
+    {
+      "h2": "Four intentional phone habits that change how it feels",
+      "points": [
+        "Curate or mute the accounts that leave you worse",
+        "Batch notifications",
+        "Scroll outside bed, not in it",
+        "Open with one purpose, then close"
+      ]
+    },
+    {
+      "h2": "Do you need to delete apps or lock yourself out?",
+      "points": [
+        "Friction works: one sec cut opens of target apps by 57%, and the option to dismiss mattered most",
+        "CHI 2024: people rebounded quickly when they took breaks from the friction",
+        "A pause helps, and it does not have to be a lockout. Blockers suit people who want hard limits",
+        "Forum pattern: deleting the app often just moves people to the mobile web version",
+        "One brief DeRot mention: it pauses your scroll while you reset with a few calming breaths"
+      ]
+    },
+    {
+      "h2": "When to get more support",
+      "points": [
+        "Persistent anxiety, low mood or sleep problems: talk to a professional",
+        "In crisis: contact local emergency services or call 988 in the US"
+      ]
+    }
+  ],
+  "questions": [
+    "What does a healthy relationship with your phone look like?",
+    "How much screen time is healthy for adults?",
+    "How do I stop feeling wired or anxious after scrolling?",
+    "Is it bad to scroll on my phone in bed?",
+    "Do I need to delete social media to feel better?",
+    "Why do I keep picking up my phone without thinking?",
+    "Is doomscrolling bad for your mental health?",
+    "Are app blockers better than mindful use?"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "publisher": "Cell Reports Medicine / PMC",
+      "year": "2023",
+      "key_findings": "Remote RCT, 108 enrolled, 5 minutes a day for 28 days. Breathwork raised positive affect more than mindfulness (1.91 vs 1.22), and cyclic sighing helped most. No significant group differences in anxiety, HRV or resting heart rate. About 10% reported negative experiences."
+    },
+    {
+      "id": "S2",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "title": "Cyclic sighing can help breathe away anxiety",
+      "publisher": "Stanford Medicine",
+      "year": "2023",
+      "key_findings": "Lay summary of the Balban study. Use the paper's n=108, not the summary's 111."
+    },
+    {
+      "id": "S3",
+      "url": "https://eprints.bournemouth.ac.uk/38169/",
+      "title": "Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis",
+      "publisher": "Neuroscience & Biobehavioral Reviews / Bournemouth University",
+      "year": "2022",
+      "key_findings": "223 studies. Slow breathing increased vagally mediated HRV during, immediately after and across multi-session interventions."
+    },
+    {
+      "id": "S4",
+      "url": "https://link.springer.com/article/10.1007/s12671-023-02294-2",
+      "title": "Meta-analysis of slow-paced breathing and heart rate variability",
+      "publisher": "Mindfulness (Springer)",
+      "year": "2023",
+      "key_findings": "Resonance at about 6 breaths per minute. Slow-paced breathing raised RMSSD (SMD 0.37) and SDNN (SMD 0.77) and lowered heart rate. Writer to confirm exact title and year on the page."
+    },
+    {
+      "id": "S5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23967061/",
+      "title": "Facebook use predicts declines in subjective well-being in young adults",
+      "publisher": "PLOS ONE / PubMed",
+      "year": "2013",
+      "key_findings": "82 young adults, texted 5 times a day for 14 days with 'How do you feel right now?'. More use predicted worse mood at the next prompt. Correlational."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.sciencedaily.com/releases/2018/11/181108164316.htm",
+      "title": "Social media use increases depression and loneliness",
+      "publisher": "ScienceDaily / University of Pennsylvania",
+      "year": "2018",
+      "key_findings": "143 undergraduates. Limiting use to about 10 minutes per platform per day reduced loneliness and depression. Participants were not asked to quit, and the optimal amount is unknown."
+    },
+    {
+      "id": "S7",
+      "url": "https://link.springer.com/article/10.1007/s41347-023-00304-7",
+      "title": "Review of social media reduction and abstinence studies",
+      "publisher": "Journal of Technology in Behavioral Science (Springer)",
+      "year": "2023",
+      "key_findings": "Mixed evidence. Van Wezel 2021 found little difference between 50% and 10% reductions. Writer to verify the exact title."
+    },
+    {
+      "id": "S8",
+      "url": "https://www.oii.ox.ac.uk/technology-use-explains-at-most-0-4-of-adolescent-wellbeing/",
+      "title": "Technology use explains at most 0.4% of adolescent wellbeing",
+      "publisher": "Oxford Internet Institute",
+      "year": "2019",
+      "key_findings": "355,358 adolescents. Tech use explained at most 0.4% of wellbeing variance, comparable to eating potatoes."
+    },
+    {
+      "id": "S9",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409",
+      "title": "Directing smartphone use through the self-nudge app one sec",
+      "publisher": "PNAS / PMC",
+      "year": "2023",
+      "key_findings": "280 participants over 6 weeks. Opens of target apps fell 57%, and 36% of attempts were dismissed. The option to dismiss had the strongest effect."
+    },
+    {
+      "id": "S10",
+      "url": "https://www.medien.ifi.lmu.de/pubdb/publications/pub/haliburton2024chi/haliburton2024chi.pdf",
+      "title": "A Longitudinal In-the-Wild Investigation of Design Frictions to Prevent Smartphone Overuse",
+      "publisher": "CHI 2024 / LMU Munich",
+      "year": "2024",
+      "key_findings": "1,039 users over an average of 13.4 weeks. Friction reduced open attempts, but users rebounded quickly after breaks from the intervention."
+    },
+    {
+      "id": "S11",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9643910/",
+      "title": "\"Leave your smartphone out of bed\": quantitative analysis of smartphone use effect on sleep quality",
+      "publisher": "Personal and Ubiquitous Computing / PMC",
+      "year": "2022",
+      "key_findings": "75 participants. In-bed use was linked to longer sleep latency, more awake time and higher heart rate. Use outside bed was not."
+    },
+    {
+      "id": "S12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26688552/",
+      "title": "Bedtime mobile phone use and sleep in adults",
+      "publisher": "Social Science & Medicine / PubMed",
+      "year": "2016",
+      "key_findings": "844 adults. Bedtime phone use was negatively related to sleep outcomes. Cross-sectional."
+    },
+    {
+      "id": "S13",
+      "url": "https://www.sleepfoundation.org/sleep-hygiene/why-electronics-may-stimulate-you-bed",
+      "title": "Why electronics may stimulate you in bed",
+      "publisher": "Sleep Foundation",
+      "year": "n.d.",
+      "key_findings": "Screens before bed can delay sleep and lower sleep quality. Suggests cutting screens in the hour before bed."
+    },
+    {
+      "id": "S14",
+      "url": "https://stayingsharp.aarp.org/articles/smartphone-use-bedtime-sleep",
+      "title": "Smartphone use at bedtime and sleep",
+      "publisher": "AARP Staying Sharp",
+      "year": "2024",
+      "key_findings": "A 2024 NSF panel could not agree on adult bedtime screen use. Blue light effects are modest, and content may matter more. Secondary coverage."
+    },
+    {
+      "id": "S15",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9580444",
+      "title": "Doomscrolling Scale: its Association with Personality Traits, Psychological Distress, Social Media Use, and Wellbeing",
+      "publisher": "Applied Research in Quality of Life / PMC",
+      "year": "2022",
+      "key_findings": "Three samples. Doomscrolling was linked to higher distress and lower life satisfaction. Cross-sectional."
+    },
+    {
+      "id": "S16",
+      "url": "https://bps.org.uk/research-digest/creeping-influence-doomscrolling",
+      "title": "The creeping influence of doomscrolling",
+      "publisher": "British Psychological Society Research Digest",
+      "year": "2024",
+      "key_findings": "Covers a study linking compulsive bad-news consumption to existential anxiety and pessimism. Use as context only."
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "Across 355,358 adolescents, digital tech use explained at most 0.4% of the variation in wellbeing.",
+      "source_id": "S8"
+    },
+    {
+      "fact": "In 82 young adults texted about 5 times a day for 14 days, more Facebook use at one prompt predicted worse mood at the next.",
+      "source_id": "S5"
+    },
+    {
+      "fact": "Limiting social media to about 10 minutes per platform per day for 3 weeks reduced loneliness and depression in 143 undergraduates. The optimal amount remains unknown.",
+      "source_id": "S6"
+    },
+    {
+      "fact": "Van Wezel 2021 found little wellbeing difference between 50% and 10% week-long reductions in social media use.",
+      "source_id": "S7"
+    },
+    {
+      "fact": "A meta-analysis of 223 studies found voluntary slow breathing increased vagally mediated HRV during, immediately after and across sessions.",
+      "source_id": "S3"
+    },
+    {
+      "fact": "Heart rate and breathing resonate at about 6 breaths per minute. Slow-paced breathing raised RMSSD (SMD 0.37) and SDNN (SMD 0.77).",
+      "source_id": "S4"
+    },
+    {
+      "fact": "In a 108-person RCT, 5 minutes a day of breathwork for 28 days raised positive affect more than mindfulness (1.91 vs 1.22), but did not significantly change HRV, resting heart rate or state anxiety relative to mindfulness.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "About 10% of participants in the Balban study reported negative experiences with the exercises.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "A brief pause from one sec cut opens of target apps by 57% over 6 weeks (n=280). The option to dismiss had the strongest effect.",
+      "source_id": "S9"
+    },
+    {
+      "fact": "Among 1,039 users followed for an average of 13.4 weeks, friction reduced open attempts, but users rebounded quickly during breaks from it.",
+      "source_id": "S10"
+    },
+    {
+      "fact": "Smartphone use in bed was linked to longer sleep latency, more awake time and higher average heart rate. Use outside bed did not reduce sleep quality (n=75).",
+      "source_id": "S11"
+    },
+    {
+      "fact": "In 844 adults, bedtime phone use was negatively related to sleep outcomes.",
+      "source_id": "S12"
+    },
+    {
+      "fact": "A 2024 National Sleep Foundation panel could not agree on bedtime screen use for adults because the evidence is lacking.",
+      "source_id": "S14"
+    },
+    {
+      "fact": "Doomscrolling was associated with higher psychological distress and lower life satisfaction across three samples (cross-sectional).",
+      "source_id": "S15"
+    }
+  ],
+  "safety_notes": [
+    "4-6 breathing has no holds. Stop and breathe normally if you feel dizzy, lightheaded or tingly. Do not force the exhale, and shorten to 3-5 if needed.",
+    "Breath holds and fast-breathing methods are not for everyone, including during pregnancy, with heart or lung conditions, or with a history of fainting or panic.",
+    "Breathing can help you feel calmer and is associated with higher HRV. It does not treat anxiety, insomnia or depression.",
+    "Screen-time research is mostly correlational and the effects are small. Avoid alarmist claims.",
+    "For persistent anxiety, low mood or sleep problems, see a professional. In a crisis, contact local emergency services or call 988 in the US.",
+    "No addiction framing, no lockouts presented as the goal, and be fair to blockers and friction tools."
+  ],
+  "word_count_target": 1900,
+  "dropped_sources": [],
+  "research_notes": "# Research notes: \"healthy relationship with phone\" (how-to)\n\nI used all 10 searches plus 2 page fetches, and ended up with 15 sources. Nine of them are peer-reviewed or institutional. Every URL below came up in my search results.\n\n## SERP ANALYSIS\n\n**What ranks.** Mostly listicles from lifestyle, tech and corporate sites:\n- Samsung's \"how to kick bad cell phone habits\", which appears in many regional copies\n- Time's \"smartphone addiction solutions\"\n- Yahoo/Real Simple's \"25 Little Ways to Have a Better Relationship With Your Phone\"\n- Grazia's \"9 Instant Things…\"\n- WEF's \"7 tips for a healthier relationship with your phone\"\n- Mental Health First Aid, AmFam, two Medium posts, Healthline's \"Does your phone give you anxiety\", the Calm blog, Freedom's blog (a blocker brand), and some Substack essays\n\n**Format.** Numbered tips, usually 5 to 25 of them, with little structure past the list. Few articles have FAQs, and almost none have tables or citations. The WEF piece does cite the \"phone nearby hurts performance\" research.\n\n**What they do well.**\n- Practical setup changes: turn off or batch notifications, use grayscale, clean up the home screen, charge the phone outside the bedroom, keep it off the table at meals.\n- Asking \"why am I reaching for it?\"\n- Defining what you want the relationship to be.\n- Saying you don't need to quit.\n- Some pieces suggest the after-check: \"how does it make me feel afterwards,\" or noticing irritation after using an app.\n\n**What they miss or get wrong.**\n- **Minutes framing.** Most pieces measure success by screen-time reports, app limits and \"cut down\" goals. One example is a 30-minute combined cap across Instagram, Twitter, Reddit and TikTok.\n- **Addiction framing.** Time's URL is literally \"smartphone addiction solutions\". Several pieces use slot-machine and dopamine language, which is overstated and goes against our brand.\n- **Nothing on the moment itself.** No article covers what to do mid-scroll once you already feel wired. Every tip is either preventive (before you open the app) or structural (settings, rooms).\n- **No body or physiology angle.** Jaw clenching, raised shoulders and the wired, scattered feeling don't come up. Nobody offers a regulation technique with real counts.\n- **Weak evidence handling.** There are almost no primary sources, and nobody admits that the screen-time research is mixed and the effects are small.\n- **Blocker-friendly advice.** \"Create physical distance\" and \"lock it away\" assume restriction is the goal.\n\n## GAPS AND ANGLE\n\n1. **State over quantity, with evidence behind it.**\n   - Orben & Przybylski (2019): across 355,358 adolescents, total tech use explained at most 0.4% of wellbeing variance. So \"minutes\" is a blunt measure.\n   - Kross 2013 measured how people felt after use, and found more Facebook use at one prompt predicted feeling worse at the next.\n   - Together these support \"judge it by how you feel after.\" That's a quotable framing nobody in the SERP has.\n2. **The self-check as a mini tool.**\n   - Kross's single experience-sampling item, \"How do you feel right now?\", is a ready-made, research-backed self-check. Suggest readers run it after a session for a week.\n   - Sort sessions into \"left me better / neutral / wound up\".\n   - Also note the typical wind-up moments: mid-scroll, after news, in bed.\n3. **Name the wind-up moments with evidence.**\n   - **News:** doomscrolling is associated with psychological distress and lower life satisfaction (Satici 2022). Be honest that this is cross-sectional and that anxious people may doomscroll more, rather than the other way round.\n   - **Bed:** Kheirinejad 2022 (n=75, wearable ring) linked smartphone use in bed to longer sleep latency, more awake time, higher average heart rate and changes in HRV. Use outside bed did not hurt sleep quality. That's a nice nuance: it's the in-bed scroll, not the phone in general. Also note the NSF expert panel could not agree on adult bedtime screen use (via AARP).\n4. **Regulate, don't restrict.**\n   - Hunt 2018 found benefits from cutting back to about 10 minutes per platform per day. The authors deliberately avoided asking people to quit, and they say the optimal amount is unknown.\n   - Later work is mixed: per the 2023 review, van Wezel 2021 found little wellbeing difference between 50% and 10% reductions.\n   - Friction research (one sec, PNAS 2023) shows a brief pause works. The strongest component was simply offering the option to dismiss the app. The CHI 2024 follow-up shows people rebound when the friction is removed.\n   - Takeaway: a pause helps, but it doesn't have to be a lockout. This supports a \"breathable pause\" framing without disparaging blockers.\n5. **A 60-second mid-scroll script using 4-6 breathing.**\n   - Slow breathing reliably raises vagally mediated HRV during, right after and across sessions (Laborde 2022, 223 studies).\n   - Resonance is around 6 breaths/min (2023/2024 Mindfulness meta-analysis). An inhale of 4 and exhale of 6 is a 10-second cycle, which is exactly 6 breaths/min, so 6 cycles take 60 seconds.\n   - Balban 2023 found 5 minutes a day of exhale-emphasized breathing improved positive affect more than mindfulness. But it did not significantly change HRV or resting heart rate, and it did not beat mindfulness on anxiety. Say this honestly.\n6. **Intentional phone habits.** Keep it to about 4, each tied to a feeling:\n   - Curate the accounts that leave you worse.\n   - Batch notifications.\n   - Scroll outside bed rather than in it.\n   - Do a \"one thing\" check-in: open the app with a purpose, then close it.\n7. **Tone.** Use a relationship metaphor, not a rehab one. No minutes guilt. Feeds are designed to be sticky, so the problem is the feed and not the reader.\n\n**Internal links:** /tools/ (calm 4-6 breathing timer, physiological sigh), plus glossary entries for heart rate variability or vagus nerve if they're in the inventory (2 at most).\n\n## QUESTIONS (PAA, forum and article themes)\n\n- What does a healthy relationship with your phone look like?\n- How much screen time is healthy for adults? Answer honestly: there's no agreed number, and Hunt says the optimal amount is unknown.\n- How do I stop feeling anxious or wired after scrolling?\n- Is it bad to scroll on my phone in bed?\n- Does turning my phone grayscale actually help?\n- Do I need to delete social media to feel better? (Hunt avoided quitting; reductions helped; the evidence is mixed.)\n- Why do I keep picking up my phone without thinking? (Habit and design. The one sec research shows a brief pause cuts automatic opens.)\n- Is doomscrolling bad for your mental health?\n- Is limiting screen time or blocking apps better than mindful use? (Friction works, but people rebound when it's removed.)\n- Reddit and forum pattern: people delete the app and then use the mobile web version, so willpower-only deletion backfires.\n\n## SOURCES\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9873947 | Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.) | Cell Reports Medicine / PMC | 2023 | Remote RCT, 108 enrolled (physiology analyzed n=100). 5 min/day for 28 days of cyclic sighing (30), box breathing (21), cyclic hyperventilation with retention (33) or mindfulness (24). Breathwork raised daily positive affect more than mindfulness (1.91 vs 1.22 points). Cyclic sighing gave the largest increase (p=0.025), and the benefit grew with consecutive days of practice. Breathwork lowered respiratory rate more than mindfulness (p<0.05). No significant group difference in state anxiety, and no significant changes in HRV, resting heart rate or sleep. About 10% reported negative experiences. Limitations: exploratory, mostly university-class recruits, only 4 weeks.\n\nhttps://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html | Cyclic sighing can help breathe away anxiety | Stanford Medicine | 2023 | Lay summary. All breathing groups reduced anxiety and negative mood, and cyclic sighing had the biggest daily gain in positive affect (PANAS). It says \"111 volunteers\", while the paper says 108 enrolled, so cite the paper's figure.\n\nhttps://eprints.bournemouth.ac.uk/38169/ | Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis (Laborde et al.) | Neuroscience & Biobehavioral Reviews (vol 138, 104711) / Bournemouth repository | 2022 | 223 studies included out of 1,842 abstracts (172 during-session, 16 immediately after, 49 after multi-session interventions). Voluntary slow breathing increased vagally mediated HRV at all three timepoints. The authors call it a low-cost technique for prevention and adjunct treatment, with few adverse effects expected.\n\nhttps://link.springer.com/article/10.1007/s12671-023-02294-2 | Meta-analysis of slow-paced breathing and HRV | Mindfulness (Springer) | 2023/2024 (DOI is 2023, the search summary called it 2024) | Heart rate and breathing synchronize (\"resonate\") at about 6 breaths/min (0.1 Hz). Slow-paced breathing raised RMSSD (SMD=0.37) and SDNN (SMD=0.77) and lowered heart rate. The writer should confirm the exact title and year on the page before citing.\n\nhttps://pubmed.ncbi.nlm.nih.gov/23967061/ | Facebook use predicts declines in subjective well-being in young adults (Kross et al.) | PLOS ONE / PubMed | 2013 | Experience sampling: 82 young adults in Ann Arbor, texted about 5 times a day for 14 days with \"How do you feel right now?\". More Facebook use at one prompt predicted worse mood at the next, and heavier use over two weeks predicted bigger drops in life satisfaction. In-person contact did not show this. Correlational and time-lagged, so not proof of cause.\n\nhttps://www.sciencedaily.com/releases/2018/11/181108164316.htm | Social media use increases depression and loneliness (Hunt et al., J Social & Clinical Psychology 37(10)) | ScienceDaily / University of Pennsylvania | 2018 | 143 undergraduates over 3 weeks. Limiting use to about 10 min per platform per day (about 30 min total) significantly reduced loneliness and depression, most strongly in those who started more depressed. The study design deliberately did not ask people to quit. The optimal amount of time remains unknown.\n\nhttps://link.springer.com/article/10.1007/s41347-023-00304-7 | Review of social media reduction/abstinence studies | Springer (Journal of Technology in Behavioral Science) | 2023 | Mixed evidence. Van Wezel et al. 2021 found little wellbeing difference between week-long reductions of 50% and 10%. Longer abstinence periods tend to show larger effects. Use this to show the evidence is mixed. The writer should check the exact title on the page.\n\nhttps://www.oii.ox.ac.uk/technology-use-explains-at-most-0-4-of-adolescent-wellbeing/ | Technology use explains at most 0.4% of adolescent wellbeing | Oxford Internet Institute (on Orben & Przybylski, Nature Human Behaviour 3:173-182) | 2019 | Specification curve analysis of 3 datasets, 355,358 adolescents. Digital tech use was negatively but only slightly associated with wellbeing, explaining at most 0.4% of the variance (comparable to eating potatoes; wearing glasses was more negative). Adolescents only and correlational. It supports \"minutes alone is a blunt measure.\"\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9974409 | Directing smartphone use through the self-nudge app one sec (Grüning, Riedel, Lorenz-Spreen) | PNAS / PMC | 2023 | Field study, 280 participants over 6 weeks. Opens of the apps people chose to target fell 57%. 36% of attempted opens were closed after the pause. Attempts fell 37% versus week 1. Participants reported more satisfaction with their app use. A separate experiment (n=500) found the option to dismiss had the strongest effect, the time delay also helped, and the deliberation message did not help. One sec's lead scientist is an author.\n\nhttps://www.medien.ifi.lmu.de/pubdb/publications/pub/haliburton2024chi/haliburton2024chi.pdf | A Longitudinal In-the-Wild Investigation of Design Frictions to Prevent Smartphone Overuse (Haliburton, Grüning et al.) | CHI 2024 / LMU Munich | 2024 | 1,039 one sec users over an average of 13.4 weeks. Short frictions reduced attempts to open apps and led to more intentional opens over time, but users who took breaks from the intervention quickly rebounded. Supports \"pause and regulate\" rather than relying on lockouts.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9643910/ | \"Leave your smartphone out of bed\": quantitative analysis of smartphone use effect on sleep quality (Kheirinejad et al.) | Personal and Ubiquitous Computing / PMC | 2022 | 75 participants, app logs plus a wearable ring. Smartphone use in bed was linked to longer sleep latency, more awake time, higher average heart rate and changes in HRV. Use outside bed did not reduce sleep quality. Small and observational.\n\nhttps://pubmed.ncbi.nlm.nih.gov/26688552/ | Bedtime mobile phone use and sleep in adults (Exelmans & Van den Bulck) | Social Science & Medicine / PubMed | 2016 | 844 Flemish adults, Pittsburgh Sleep Quality Index. Bedtime phone use was negatively related to sleep outcomes. Cross-sectional.\n\nhttps://www.sleepfoundation.org/sleep-hygiene/why-electronics-may-stimulate-you-bed | Why electronics may stimulate you in bed | Sleep Foundation | n.d. | Electronics before bed can make it harder to fall asleep and lower sleep quality. Suggests cutting screens in the hour before bed.\n\nhttps://stayingsharp.aarp.org/articles/smartphone-use-bedtime-sleep | Smartphone use at bedtime and sleep | AARP Staying Sharp | 2024/2025 | Reports that a 2024 National Sleep Foundation expert panel found screen use impairs sleep in ages 5-19 but could not agree on bedtime screen use for adults because evidence is lacking. Blue light from phones is modest, and stimulating content may matter more. It also cites a 2025 survey of 4,000 adults in the Journal of Clinical Neurology. This is secondary coverage, so use it for nuance only.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9580444 | Doomscrolling Scale: its Association with Personality Traits, Psychological Distress, Social Media Use, and Wellbeing (Satici et al.) | Applied Research in Quality of Life / PMC | 2022 (issue 2023) | Three samples (378, 419, 460). Doomscrolling was positively linked to psychological distress and negatively linked to life satisfaction, mental wellbeing and harmony in life, with distress mediating. Cross-sectional and self-report, so no causal claims.\n\nhttps://bps.org.uk/research-digest/creeping-influence-doomscrolling | The creeping influence of doomscrolling | British Psychological Society Research Digest | 2024 | Covers an August 2024 study linking compulsive bad-news consumption to existential anxiety and pessimism. I could not retrieve the sample or methods, so use it only as context.\n\n**Not listed:** the \"1,100 US adults, 16.5% severely problematic news consumption\" figure only appeared in Yahoo news coverage. I couldn't confirm the original paper's URL or year, so leave it out unless the writer verifies it.\n\n## SAFETY\n\n- **4-6 breathing is gentle**, with no holds and no fast breathing. Still, tell readers to stop and breathe normally if they feel dizzy, lightheaded or tingly. Don't force a long exhale, and shorten it to 3-5 if 4-6 feels effortful.\n- **Breath holds and fast-breathing methods** (box holds, 4-7-8 holds, cyclic hyperventilation) are not for everyone. That includes pregnancy, heart or lung conditions, and a history of fainting or panic. About 10% of Balban participants reported negative experiences with the exercises.\n- **Proportional claims.** Slow breathing \"can help you feel calmer\" and \"is associated with\" higher HRV. It does not treat anxiety, insomnia or depression. In Balban, breathwork did not beat mindfulness on anxiety and did not significantly change HRV or resting heart rate over 4 weeks.\n- **Screen-time evidence is mixed and mostly correlational.** Effects are small at the population level, and the direction of cause is unclear (anxious or poor sleepers may scroll more). Don't scare readers.\n- **Getting help.** If phone use or feeds are linked to persistent anxiety, low mood, sleep problems or distress, suggest talking to a professional. If someone may be in crisis, point to local emergency services or 988 in the US.\n- **Brand rules to respect.** Don't use the \"addiction\" framing that the Time and Samsung pages use, and don't present lockouts as the goal. Be fair to friction and blocker tools: the one sec research is good evidence that a pause works."
+}
