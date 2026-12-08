@@ -197,7 +197,6 @@ def clients(fake, cfg):
     }
 
 
-AFTER_ALL = dt.datetime(2026, 12, 1, tzinfo=UTC)
 
 
 def run_post(cfg, fake, now, **kw):
@@ -208,6 +207,11 @@ def run_post(cfg, fake, now, **kw):
 def due_now(pkg):
     """A time just after the latest slot (always within max_late_hours)."""
     return max(dt.datetime.fromisoformat(p["scheduled_at"]) for p in pkg["platforms"].values()) + dt.timedelta(minutes=5)
+
+
+def after_all(pkg):
+    """A time well past every slot's max_late_hours window (so all are stale)."""
+    return due_now(pkg) + dt.timedelta(days=30)
 
 
 def test_posts_everything_due_once(published):
@@ -317,7 +321,7 @@ def test_held_unpublished_stale_and_waiting(published):
     res = social.post_due(cfg, now=due_now(pkg), clients={}, log=lambda s: None, check_images=lambda ims: None)
     assert all("no credentials" in w for w in res["waiting"])
 
-    res = run_post(cfg, fake, AFTER_ALL)
+    res = run_post(cfg, fake, after_all(pkg))
     assert len(res["skipped"]) == 3 and fake.calls == []
 
 
