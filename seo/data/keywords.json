@@ -4107,6 +4107,76 @@
       "status": "covered",
       "source": "planner",
       "covered_by": "why-do-i-feel-wired-but-tired"
+    },
+    {
+      "keyword": "how to calm nerves fast before interview",
+      "cluster": "workday-stress-breaks",
+      "intent": "informational",
+      "volume_tier": 3,
+      "difficulty_tier": 3,
+      "business_fit": 3,
+      "content_type": "how-to",
+      "angle": "A 60-second extended-exhale script for the waiting room, including the pre-interview scroll that winds you up further.",
+      "seasonality": [],
+      "status": "queued",
+      "source": "expansion",
+      "added": "2026-12-14"
+    },
+    {
+      "keyword": "4-7-8 breathing vs box breathing",
+      "cluster": "breathing-techniques",
+      "intent": "informational",
+      "volume_tier": 3,
+      "difficulty_tier": 2,
+      "business_fit": 4,
+      "content_type": "comparison",
+      "angle": "An honest side-by-side of both patterns: what each feels like, how strong the evidence is, and which suits a mid-scroll reset versus bedtime.",
+      "seasonality": [],
+      "status": "queued",
+      "source": "expansion",
+      "added": "2026-12-14"
+    },
+    {
+      "keyword": "what is 4 8 breathing",
+      "cluster": "breathing-techniques",
+      "intent": "informational",
+      "volume_tier": 2,
+      "difficulty_tier": 1,
+      "business_fit": 4,
+      "content_type": "explainer",
+      "angle": "Explain 4-8 breathing as an extended-exhale pattern, compare it with our gentler Calm 4-6 default, and link to the custom timer.",
+      "seasonality": [],
+      "status": "queued",
+      "source": "expansion",
+      "added": "2026-12-14"
+    },
+    {
+      "keyword": "5 6 7 breathing technique",
+      "cluster": "breathing-techniques",
+      "intent": "informational",
+      "volume_tier": 1,
+      "difficulty_tier": 1,
+      "business_fit": 3,
+      "content_type": "how-to",
+      "angle": "Walk through the 5-6-7 hold-and-exhale pattern with safety notes, then show readers how to set it up in the custom breathing timer.",
+      "seasonality": [],
+      "status": "queued",
+      "source": "expansion",
+      "added": "2026-12-14"
+    },
+    {
+      "keyword": "jomo alternative",
+      "cluster": "comparisons-and-alternatives",
+      "intent": "commercial",
+      "volume_tier": 1,
+      "difficulty_tier": 1,
+      "business_fit": 4,
+      "content_type": "comparison",
+      "angle": "A neutral look at Jomo-style screen time tools, with a short labeled note on a non-blocking option that meets you mid-scroll.",
+      "seasonality": [],
+      "status": "queued",
+      "source": "expansion",
+      "added": "2026-12-14"
     }
   ]
 }
