@@ -4,6 +4,7 @@ import copy as copylib
 import datetime as dt
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -87,6 +88,12 @@ def site(tmp_path):
         (dst / d).mkdir(parents=True)
     for f in ("seo/data/runs.jsonl", "seo/data/generated_files.json"):
         (dst / f).unlink(missing_ok=True)
+    # These tests cover the social pipeline, so turn it on in the copy even when
+    # the live config has social posting switched off.
+    cfg_file = dst / "seo/config.yaml"
+    text = cfg_file.read_text()
+    text = re.sub(r"(?m)^(social:\n(?:\s*#.*\n)*\s*enabled:) false", r"\1 true", text)
+    cfg_file.write_text(text)
     return dst
 
 

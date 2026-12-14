@@ -5,10 +5,11 @@ name: SEO social
 # Hourly: a cheap check exits in seconds when nothing is due.
 # Sundays: refreshes the Threads and Instagram Login tokens (60-day lifetime) and checks every login.
 
+# Schedule turned off 2026-12-14 (social retired). Manual runs still work.
 on:
-  schedule:
-    - cron: "40 * * * *"
-    - cron: "10 15 * * 0"
+  # schedule:
+  #   - cron: "40 * * * *"
+  #   - cron: "10 15 * * 0"
   workflow_dispatch:
     inputs:
       action:

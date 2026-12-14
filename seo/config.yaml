@@ -169,7 +169,8 @@ tool_links:
 # Instagram, Threads, and Facebook posts for every article (see seo/SOCIAL.md).
 # Times are UTC. Each platform needs its secrets; without them its posts wait.
 social:
-  enabled: true
+  # Off since 2026-12-14: social wasn't driving results. Articles no longer queue posts.
+  enabled: false
   # true = packages are queued with "approved": false; flip it in the JSON to release.
   require_approval: false
   graph_version: v26.0
