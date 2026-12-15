@@ -1737,7 +1737,8 @@
       "content_type": "tool",
       "angle": "One-minute guided breath, the native DeRot session length.",
       "seasonality": [],
-      "status": "tool"
+      "status": "covered",
+      "covered_by": "how-long-breathing-exercises-work"
     },
     {
       "keyword": "grounding techniques",
@@ -3071,9 +3072,10 @@
       "content_type": "pillar",
       "angle": "Explain why 'deep' should mean slow, low and exhale-led rather than big gulps, and link to each breathing timer.",
       "seasonality": [],
-      "status": "queued",
+      "status": "covered",
       "source": "expansion",
-      "added": "2026-10-11"
+      "added": "2026-10-11",
+      "covered_by": "how-long-breathing-exercises-work"
     },
     {
       "keyword": "how do breathing exercises help with anxiety",
@@ -3561,9 +3563,11 @@
       "content_type": "faq",
       "angle": "What the evidence says about effects within a few breaths versus over weeks of practice, and why even a 30-second reset mid-scroll is worth doing.",
       "seasonality": [],
-      "status": "queued",
+      "status": "published",
       "source": "expansion",
-      "added": "2026-10-25"
+      "added": "2026-10-25",
+      "post": "how-long-breathing-exercises-work",
+      "published": "2026-12-15"
     },
     {
       "keyword": "box breathing for sleep",
@@ -4055,9 +4059,10 @@
       "content_type": "how-to",
       "angle": "A plain starter guide to posture, pace and longer exhales, with a 30-second Calm 4-6 script and a link to the free timer.",
       "seasonality": [],
-      "status": "queued",
+      "status": "covered",
       "source": "expansion",
-      "added": "2026-11-22"
+      "added": "2026-11-22",
+      "covered_by": "how-long-breathing-exercises-work"
     },
     {
       "keyword": "can you do breathing exercises lying down",

@@ -1,0 +1,288 @@
+{
+  "title_options": [
+    "How long do breathing exercises take to work? The two timelines",
+    "How long do breathing exercises take to work: seconds, minutes, or weeks?",
+    "How long do breathing exercises take to work (and what you should feel)"
+  ],
+  "search_intent": "Informational and reassurance-seeking. The searcher has tried, or is about to try, a breathing exercise and wants a realistic timeline: how fast it calms them in the moment, how long each session should last, and how many days or weeks it takes before regular practice shows benefits. Many also want to know what 'working' feels like and what to do if it doesn't.",
+  "serp_summary": "Results mix lung-rehab pages (American Lung Association, Kaiser) with stress how-tos (NHS, NHS Inform) and commercial or wellness listicles (Cymbiotika, Intake Breathing, Welltory, BetterHelp, WebMD, Time, Psychology Today). The common message is 'at least 5 minutes, practise daily, it takes time,' with no numbers and no citations. None of them separates the in-the-moment effect from the practice effect, says what working should feel like, notes that the in-session heart effect fades afterward, or looks honestly at very short (30 to 60 second) resets. The AI summary repeats an unsourced claim that muscles 'may take 15 to 20 minutes' to relax.",
+  "gaps": [
+    "No ranking page separates Clock 1 (acute: seconds to minutes) from Clock 2 (practice: days to weeks).",
+    "No ranking page cites numbers. Use Balban 2023 (28 days, mood gains grew with days practised), You 2021 (5 min raised HRV as much as 20 min), Luo 2025 (30-second bouts), and Fincham 2023 (g = -0.35 for stress).",
+    "Nobody covers the point that the HRV boost fades back to baseline after a session, which supports 'short and often.'",
+    "No page describes what working feels like (shoulders drop, jaw unclenches, breathing slows) or gives a troubleshooting list.",
+    "Lung-disease intent and stress intent are mixed together. Say clearly that this article is about stress and feeling wired.",
+    "Evidence gap to state honestly: no study found compares a 1-minute session with a neutral control. The 30-second evidence compares slow breathing only with fast breathing.",
+    "Iwabe et al. 2025 (5 min at 4 in / 6 out lowered state anxiety, n=17) was excluded because the URL in the notes (pmc.ncbi.nlm.nih.gov/articles/PMC12301348/) does not match the verified list. Re-verify before citing it.",
+    "The Twente just-in-time breathing RCT and the 2024 Mindfulness meta-analysis could not be verified. Do not cite them."
+  ],
+  "outline": [
+    {
+      "h2": "How long do breathing exercises take to work? The quick answer",
+      "points": [
+        "Answer first in 40-60 words. Two timelines: in the moment, a slow breath with a long exhale starts acting on heart rate within the breath, and most people feel a shift over 1 to 5 minutes. As a habit, research suggests benefits to mood and stress build over days to weeks of short daily practice.",
+        "Define slow breathing as under 10 breaths per minute (S8).",
+        "The primary keyword goes in the first 100 words."
+      ]
+    },
+    {
+      "h2": "Clock 1: how fast breathing exercises work in the moment",
+      "points": [
+        "Respiratory sinus arrhythmia: heart rate rises on the inhale and falls on the exhale (S9), and the swing is larger at slow rates (S10). That is why the exhale is the lever.",
+        "5 minutes at 6 breaths per minute (4 in, 6 out) raised vagally mediated HRV as much as 20 minutes did (S4).",
+        "30-second slow-breathing bouts lowered self-rated arousal compared with fast breathing, but did not significantly move HRV (S5).",
+        "Stanford: 'After one or two of these deep sighs, you may already feel calmer'; about five minutes for the full effect (S2).",
+        "Honest framing: 30 seconds can take the edge off, and a few minutes gives a fuller shift."
+      ]
+    },
+    {
+      "h2": "Does the calm last after you stop?",
+      "points": [
+        "In You et al., HRV returned toward baseline after the session ended. Longer sessions left a lower resting breathing rate afterward (about 14.2 per minute after 5 min vs about 11.1 after 20 min; control about 17) (S4).",
+        "Laborde's meta-analysis: HRV rose during breathing, immediately after a session, and after multi-session programmes, but the evidence for 'right after one session' rests on only 16 studies (S7).",
+        "Takeaway: treat it as a reset you repeat, not a one-off fix."
+      ]
+    },
+    {
+      "h2": "Clock 2: how many days or weeks until regular practice helps?",
+      "points": [
+        "Balban 2023: 5 min a day for 28 days, about 110 people. Positive affect rose more with breathwork, and the gain grew with more days practised. Resting breathing rate fell (S1).",
+        "Same trial: no change in HRV, resting heart rate, sleep, or trait anxiety. State anxiety fell in every group, mindfulness included (S1).",
+        "Fincham meta-analysis: small-to-medium effect on stress (g = -0.35, 12 RCTs, 785 adults). Moderate risk of bias; the authors say to interpret it 'very cautiously' (S3).",
+        "NHS: at least 5 minutes, most benefit when it's part of a daily routine (S11). NHS Inform: it 'can take time and practice' (S12).",
+        "No study pins down an exact number of weeks. Say so."
+      ]
+    },
+    {
+      "h2": "How long should each session be? 30 seconds, 1 minute, or 5 minutes",
+      "points": [
+        "Table: duration | what the evidence suggests | when to use it (30 s, 1-2 min, 5 min, 5-10 min daily).",
+        "Short and often beats long and rare for the acute effect (S4).",
+        "Practise when you're calm so the skill is there when you need it. The ALA says to learn techniques while breathing comfortably (S13).",
+        "Link the calm 4-6 breathing and physiological sigh tools."
+      ]
+    },
+    {
+      "h2": "What should you feel when a breathing exercise is working?",
+      "points": [
+        "Breathing slows on its own, the exhale gets longer, shoulders drop, the jaw unclenches, hands soften, the wired feeling fades.",
+        "Psychological correlates reported in reviews: more relaxation and comfort, less arousal and anxiety (S8).",
+        "It's subtle. Expect 'a notch calmer,' not a switch."
+      ]
+    },
+    {
+      "h2": "Using a 30-second reset mid-scroll",
+      "points": [
+        "The feed is what winds you up, so the reset belongs at that moment, not before you open the app.",
+        "Script: put the phone face down, inhale 4 through the nose, exhale 6 slowly, 3 to 5 rounds. Or 2 or 3 physiological sighs.",
+        "One light product mention: DeRot pauses your apps while you reset with a few calming breaths (pre-launch).",
+        "Check in with your body: shoulders, jaw, the urge to keep thumbing."
+      ]
+    },
+    {
+      "h2": "Why isn't my breathing exercise working? What to try",
+      "points": [
+        "Make the exhale longer than the inhale. Slower matters more than deeper.",
+        "Don't over-breathe: big gulps can make you lightheaded.",
+        "Switch to a physiological sigh or give it 2 to 5 minutes.",
+        "If focusing on the breath raises anxiety, open your eyes and keep the exhale gentle.",
+        "Practise daily when calm, and expect weeks rather than days (S1).",
+        "Talk to a professional if anxiety, low mood, or sleep problems persist."
+      ]
+    },
+    {
+      "h2": "Safety: dizziness and when to skip breath holds",
+      "points": [
+        "If you feel lightheaded, slow down, take smaller breaths, and get up slowly (S14, S12).",
+        "Stop if you feel discomfort or pain. With breathing problems, see a GP first (S12).",
+        "Holds and fast breathing are not for everyone: pregnancy, heart or lung conditions, a history of fainting or panic.",
+        "Breathing is not a treatment for anxiety disorders. In crisis, call or text 988 (US) or contact local emergency services."
+      ]
+    }
+  ],
+  "questions": [
+    "Is 1 minute of breathing exercise enough to do anything?",
+    "How quickly does slow breathing lower heart rate?",
+    "How often should you do breathing exercises each day?",
+    "How many weeks until breathing exercises reduce stress?",
+    "Is deep breathing the same as slow breathing?",
+    "Why do breathing exercises make me dizzy or more anxious?",
+    "What is the fastest breathing technique to calm down?",
+    "Does the calm last after I stop breathing slowly?"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.)",
+      "publisher": "Cell Reports Medicine",
+      "year": "2023",
+      "key_findings": "Remote RCT, 5 min a day for 28 days, 108 enrolled. Breathwork raised daily positive affect more than mindfulness (+1.91 vs +1.22), and cyclic sighing was strongest. The gain grew with days practised, and respiratory rate fell. No change in HRV, resting heart rate, sleep, or trait anxiety. Exploratory, mostly student sample; senior author later a WHOOP advisor."
+    },
+    {
+      "id": "S2",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "title": "Cyclic sighing can help breathe away anxiety",
+      "publisher": "Stanford Medicine",
+      "year": "2023",
+      "key_findings": "'After one or two of these deep sighs, you may already feel calmer'; repeat for about five minutes for the full effect; more consecutive days helped mood more. Use the paper's sample size (108), not the article's 111."
+    },
+    {
+      "id": "S3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/",
+      "title": "Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials (Fincham et al.)",
+      "publisher": "Scientific Reports",
+      "year": "2023",
+      "key_findings": "12 RCTs, 785 adults. Stress g = -0.35 (95% CI -0.55 to -0.14). Moderate risk of bias; the authors advise interpreting it 'very cautiously.'"
+    },
+    {
+      "id": "S4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8656666",
+      "title": "Single Slow-Paced Breathing Session at Six Cycles per Minute: Dose-Response on Cardiac Vagal Activity (You, Laborde et al.)",
+      "publisher": "Int J Environ Res Public Health",
+      "year": "2021",
+      "key_findings": "59 adults. RMSSD rose equally at 5, 10, 15, and 20 min and returned toward baseline afterward. Resting breathing rate afterward was about 14.2 per minute after 5 min and about 11.1 after 20 min (control about 17). Durations under 5 min were not tested."
+    },
+    {
+      "id": "S5",
+      "url": "https://www.nature.com/articles/s41598-025-92017-5",
+      "title": "The effect of slow breathing in regulating anxiety (Luo, Li et al.)",
+      "publisher": "Scientific Reports",
+      "year": "2025",
+      "key_findings": "25 women. 30-second slow breathing (6 in, 6 out) lowered self-rated arousal compared with fast breathing (p = 0.028). No significant HRV effect, which the authors attribute to the short duration. No neutral control."
+    },
+    {
+      "id": "S7",
+      "url": "https://pure.solent.ac.uk/en/publications/effects-of-voluntary-slow-breathing-on-heart-rate-and-heart-rate-/",
+      "title": "Effects of voluntary slow breathing on heart rate and heart rate variability: a systematic review and meta-analysis (Laborde et al.)",
+      "publisher": "Neuroscience & Biobehavioral Reviews",
+      "year": "2022",
+      "key_findings": "223 studies. Vagally mediated HRV increased during breathing (172 studies), right after one session (16), and after multi-session programmes (49). No effect sizes retrieved."
+    },
+    {
+      "id": "S8",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6137615",
+      "title": "How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing (Zaccaro et al.)",
+      "publisher": "Frontiers in Human Neuroscience",
+      "year": "2018",
+      "key_findings": "Defines slow breathing as under 10 breaths per minute; 15 studies. Increases HRV and RSA; associated with relaxation and comfort and with reduced arousal, anxiety, and anger. Mechanisms are debated."
+    },
+    {
+      "id": "S9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14769752/",
+      "title": "Respiratory sinus arrhythmia: why does the heartbeat synchronize with respiratory rhythm?",
+      "publisher": "Chest",
+      "year": "2004",
+      "key_findings": "Heart rate rises during inspiration and falls during expiration."
+    },
+    {
+      "id": "S10",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2342859",
+      "title": "Physiology review on respiratory sinus arrhythmia",
+      "publisher": "PMC",
+      "year": "not retrieved",
+      "key_findings": "RSA is small at rapid breathing rates and large at slow ones."
+    },
+    {
+      "id": "S11",
+      "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+      "title": "Breathing exercises for stress",
+      "publisher": "NHS",
+      "year": "current",
+      "key_findings": "Count 1 to 5 in and out; repeat for at least 5 minutes; most benefit when done regularly as part of a daily routine."
+    },
+    {
+      "id": "S12",
+      "url": "https://www.nhsinform.scot/healthy-living/mental-wellbeing/breathing-and-relaxation-exercises/tips-for-doing-breathing-and-relaxation-exercises",
+      "title": "Tips for doing breathing and relaxation exercises",
+      "publisher": "NHS Inform",
+      "year": "current",
+      "key_findings": "'It can take time and practice to feel the benefit'; stop if you feel discomfort or pain; see a GP first if you have breathing problems; rest a few minutes afterward to avoid dizziness. Wording comes from the search summary (page returned 403)."
+    },
+    {
+      "id": "S13",
+      "url": "https://www.lung.org/lung-health-diseases/lung-health-wellness/breathing-exercises",
+      "title": "Breathing exercises",
+      "publisher": "American Lung Association",
+      "year": "current",
+      "key_findings": "Exercises take time to master; 5 to 10 minutes a day; learn them when breathing is OK. Lung-disease context."
+    },
+    {
+      "id": "S14",
+      "url": "https://myhealth.alberta.ca/Health/pages/conditions.aspx?Hwid=uz2255",
+      "title": "Stress Management: Doing Breathing Exercises",
+      "publisher": "Alberta Health Services",
+      "year": "current",
+      "key_findings": "If breathing gets fast or you feel light-headed, slow your breathing and get up slowly. From the search summary; page not fetched."
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "Heart rate naturally rises on the inhale and falls on the exhale (respiratory sinus arrhythmia).",
+      "source_id": "S9"
+    },
+    {
+      "fact": "The heart-rate swing with breathing is larger at slow breathing rates.",
+      "source_id": "S10"
+    },
+    {
+      "fact": "5 minutes of breathing at 6 breaths per minute raised RMSSD as much as 20 minutes did, in 59 young adults.",
+      "source_id": "S4"
+    },
+    {
+      "fact": "The RMSSD increase returned toward baseline once the breathing session ended.",
+      "source_id": "S4"
+    },
+    {
+      "fact": "Resting breathing rate after the session was about 14.2 per minute after 5 minutes and about 11.1 after 20 minutes, vs about 17 for the control.",
+      "source_id": "S4"
+    },
+    {
+      "fact": "30-second bouts of slow breathing lowered self-rated arousal compared with fast breathing in 25 women, but did not significantly change HRV.",
+      "source_id": "S5"
+    },
+    {
+      "fact": "In a 28-day trial of 5 minutes a day (108 enrolled), mood gains from breathwork grew with more days practised.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "The same 28-day trial found no significant change in HRV, resting heart rate, sleep, or trait anxiety.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "Participants averaged 5.76 minutes a day and about 19.6 of 28 days of practice.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "A meta-analysis of 12 RCTs (785 adults) found a small-to-medium effect of breathwork on self-reported stress (g = -0.35), with moderate risk of bias.",
+      "source_id": "S3"
+    },
+    {
+      "fact": "Laborde's review of 223 studies found HRV increases during, immediately after, and after multi-session slow breathing, with only 16 studies for the immediate post-session effect.",
+      "source_id": "S7"
+    },
+    {
+      "fact": "Slow breathing is defined as fewer than 10 breaths per minute.",
+      "source_id": "S8"
+    },
+    {
+      "fact": "The NHS suggests breathing exercises for at least 5 minutes, done regularly as part of a daily routine.",
+      "source_id": "S11"
+    },
+    {
+      "fact": "Stanford Medicine: after one or two deep sighs you may already feel calmer; about five minutes for the full effect.",
+      "source_id": "S2"
+    }
+  ],
+  "safety_notes": [
+    "If you feel dizzy or lightheaded, stop, return to gentle normal breathing, sit, and get up slowly. Use smaller, slower breaths, not bigger ones.",
+    "Stop if you feel any discomfort or pain. People with lung or heart conditions should check with a clinician and should not learn a technique for the first time while short of breath.",
+    "Breath holds (4-7-8, box) and fast or cyclic hyperventilation are not for everyone: pregnancy, heart or lung conditions, a history of fainting or panic. Cyclic sighing and 4 in / 6 out need no holds.",
+    "Breathing can help you feel calmer and may reduce stress. It does not treat anxiety disorders, panic, depression, or insomnia. Talk to a professional if symptoms persist. In crisis, call or text 988 (US) or contact local emergency services.",
+    "Some people find that focusing on the breath raises anxiety at first. Open your eyes, keep the exhale gentle, or switch techniques.",
+    "Do not quote the unsourced '15 to 20 minutes for muscles to relax' claim or the British Heart Foundation advice, which has no verified citation."
+  ],
+  "word_count_target": 1700,
+  "dropped_sources": [],
+  "research_notes": "# Research notes: \"how long do breathing exercises take to work\"\n\n## SERP ANALYSIS\n\n**What ranks now** (standard search, December 2026):\n- **American Lung Association** ([lung.org breathing exercises](https://www.lung.org/lung-health-diseases/lung-health-wellness/breathing-exercises)): written for lung disease (pursed-lip and belly breathing). It says the exercises \"take some time to master,\" suggests 5 to 10 minutes a day, and warns against trying them for the first time while short of breath. It's about lung rehab, not stress, and Google still ranks it high.\n- **NHS / NHS Inform** ([NHS breathing exercises for stress](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/), [NHS Inform tips](https://www.nhsinform.scot/healthy-living/mental-wellbeing/breathing-and-relaxation-exercises/tips-for-doing-breathing-and-relaxation-exercises)): a simple how-to that says to do it for at least 5 minutes, as part of a daily routine. NHS Inform says \"it can take time and practice to feel the benefit.\" Neither gives a timeline.\n- **Commercial or wellness blogs**: Cymbiotika (two \"how long should you do breathing exercises\" posts, supplement brand), Intake Breathing (help page for a nasal-strip product), Welltory, Well+Good, BetterHelp, therapist.com, WebMD, Northwestern Medicine, Orlando Health, Time, National Geographic, Psychology Today.\n- **Format**: mostly listicles of techniques, with a vague line on duration. The search summary picked up an unsourced claim that tense muscles \"may take 15 to 20 minutes\" to relax. BetterHelp-style pages say one breath won't help but \"a full exercise\" will.\n\n**What they do well**: simple instructions, a \"practice regularly\" message, basic medical caveats.\n\n**What they miss or get wrong**:\n1. None separates the **acute effect** (during and right after a session) from the **practice effect** (weeks of a daily habit). This is the core confusion behind the query.\n2. Almost none cite numbers. No source in the SERP says how many weeks it takes. The search summary noted: \"None of the sources I found specified how many weeks of practice produce these changes.\"\n3. The top results mix lung-disease intent (ALA, Kaiser) with stress intent.\n4. Nobody says what \"working\" should feel like, or what to do if it doesn't seem to.\n5. Nobody covers the honest point that the in-session HRV boost fades once you stop ([You et al. 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8656666/)). That's the strongest reason to treat it as a reset you repeat, not a one-off fix.\n6. There's no evidence-based take on very short (30 to 60 second) resets.\n\n## GAPS AND ANGLE\n\n**Two clocks, stated plainly:**\n- **Clock 1, in the moment (seconds to minutes).** Heart rate naturally rises on the inhale and falls on the exhale ([respiratory sinus arrhythmia, Chest review](https://pubmed.ncbi.nlm.nih.gov/14769752/)), and the swing is larger at slow breathing rates ([PMC2342859](https://pmc.ncbi.nlm.nih.gov/articles/PMC2342859)). So a long, slow exhale starts to act on heart rate within the first breath.\n  - Five minutes at 4 in / 6 out lowered state anxiety compared with normal breathing in a small 2025 study ([Iwabe et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12301348/)).\n  - Even 30-second slow-breathing bouts lowered self-rated arousal and heart rate compared with fast breathing, but did not significantly move HRV ([Luo et al. 2025](https://www.nature.com/articles/s41598-025-92017-5)).\n  - Honest framing: 30 seconds can take the edge off. A few minutes gives a fuller shift.\n- **Clock 2, the practice effect (days to weeks).** In the Stanford trial (5 minutes a day for 28 days), mood gains grew with more days of practice and resting breathing rate fell ([Balban et al. 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947)). The same trial found no change in HRV, resting heart rate, sleep, or trait anxiety. The meta-analysis evidence shows a small-to-medium effect on stress, from a thin, moderately biased evidence base ([Fincham et al. 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/)).\n\n**Key nuance (information gain):** session length matters less than people think for the acute effect. In You et al. 2021, 5 minutes raised RMSSD as much as 20 minutes did. The boost faded back to baseline after the session ended, though longer sessions left a lower resting breathing rate afterward. That supports \"short and often\" and makes the mid-scroll reset logical: you apply it at the moment the wired feeling is there.\n\n**Mid-scroll application (the DeRot point of view):**\n- The feed winds you up, and that's when a reset is useful.\n- What to notice in 30 seconds: a longer exhale, shoulders drop, jaw unclenches, breathing slows, the urge to keep thumbing softens.\n- If nothing shifts:\n  - make the exhale longer than the inhale rather than just breathing deeper;\n  - don't over-breathe (big gulps can make you lightheaded);\n  - try a physiological sigh (double inhale, long exhale);\n  - give it 2 to 5 minutes;\n  - put the phone face down;\n  - practise when you're calm so the skill is there when you need it (ALA's \"learn it when you're breathing OK\" logic).\n- Tool links: /tools/ calm 4-6, physiological sigh, box breathing timer.\n\n**Honesty points:**\n- Most studies have small samples of healthy students.\n- Balban was remote and exploratory, recruited mostly from one psychology class, used a WHOOP wearable, and the senior author disclosed later becoming an advisor to WHOOP.\n- Fincham's own team said to interpret the results \"very cautiously.\"\n- Laborde 2022's evidence on single sessions rests on only 16 studies.\n\n## QUESTIONS (People Also Ask, forums, related)\n- How long should you do breathing exercises for? Is 1 minute enough? Is 5 minutes enough?\n- Does a 1-minute breathing exercise actually do anything?\n- How quickly does slow breathing lower heart rate?\n- How do I know if a breathing exercise is working? What should I feel?\n- Why don't breathing exercises work for me, or why do they make me feel worse or more anxious?\n- Why do I feel dizzy or lightheaded doing deep breathing?\n- How often should you do breathing exercises: daily, several times a day?\n- How long until breathing exercises reduce stress or anxiety long term? Weeks?\n- Is deep breathing the same as slow breathing? Do I need to breathe deeper or slower?\n- Does the calm last after I stop?\n- What's the fastest breathing technique to calm down (physiological sigh, 4-7-8, box)?\n- Forum pattern (Mayo Clinic Connect threads): experiences vary widely. Some feel a difference in days, some say it helps \"on occasion\" but not at their worst. These are patient anecdotes, not evidence.\n\n## SOURCES\n- https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947 | Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.) | Cell Reports Medicine 4(1):100895 | 2023\n  - Design: remote RCT, 5 min/day for 28 days. Methods report 108 enrolled: 30 cyclic sighing, 21 box breathing, 33 cyclic hyperventilation with retention, 24 mindfulness control.\n  - Adherence: breathwork participants averaged 5.76 min/day and 19.61 of 28 days.\n  - Daily pre-to-post positive affect: +1.91 for breathwork combined vs +1.22 for mindfulness. Cyclic sighing +1.89, significantly above mindfulness (p<0.05). The gain grew with more days practised.\n  - State anxiety fell in every group (cyclic sighing −3.85, mindfulness −3.95). No difference between breathwork and mindfulness on anxiety or negative affect.\n  - Respiratory rate fell more with breathwork, significant for cyclic sighing. Respiratory-rate change correlated with positive-affect change (r = −0.24).\n  - No significant change in HRV, resting heart rate, sleep, or trait anxiety.\n  - Limitations: exploratory and retrospectively registered; 4 weeks only; mostly from one undergraduate class; WHOOP wearable; senior author later a WHOOP advisor.\n- https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html | Cyclic sighing can help breathe away anxiety | Stanford Medicine | 2023\n  - Quotes: \"it can take as little as five minutes to experience less anxiety, a better mood and even decreased rates of breathing at rest\"; \"After one or two of these deep sighs, you may already feel calmer\"; \"to get the full effect, Spiegel recommends repeating these deep sighs for about five minutes\"; \"the more consecutive days they practiced cyclic sighing, the more it helped their mood.\"\n  - Reports 111 volunteers (the paper's Methods say 108; cite the paper for numbers).\n- https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/ | Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials (Fincham et al.) | Scientific Reports 13:432 | 2023\n  - Stress outcome from 12 RCTs; total sample 785 adults.\n  - Pooled effect on self-reported stress g = −0.35 (95% CI −0.55 to −0.14), small to medium. Small-to-medium effects on anxiety and depression too.\n  - Most studies at moderate risk of bias; moderate, significant heterogeneity.\n  - Type of breathwork (slow vs fast), delivery, and population did not moderate the effect.\n  - The authors advise interpreting it \"very cautiously.\"\n- https://pmc.ncbi.nlm.nih.gov/articles/PMC8656666/ | Single Slow-Paced Breathing Session at Six Cycles per Minute: Investigation of Dose-Response Relationship on Cardiac Vagal Activity (You, Laborde et al.) | Int J Environ Res Public Health 18(23):12478 | 2021\n  - 59 adults aged 18 to 26, within-subject design: 5, 10, 15, 20 min at 6 breaths/min (4 s in, 6 s out) vs a documentary control.\n  - RMSSD rose during all durations (Cohen's d about 1.1 to 1.3) with no difference between 5 and 20 min.\n  - RMSSD returned toward baseline after the session ended.\n  - Resting breathing rate afterward fell with longer sessions: about 14.2/min after 5 min, about 11.1/min after 20 min, control about 17.\n  - Durations under 5 min were not tested.\n- https://pmc.ncbi.nlm.nih.gov/articles/PMC12301348/ | Slow-paced breathing reduces anxiety and enhances midfrontal alpha asymmetry, buffering responses to aversive visual stimuli (Iwabe et al.) | Frontiers in Human Neuroscience | 2025\n  - 17 healthy students; 5 min at 4 s in / 6 s out vs resting breathing, same day, counterbalanced.\n  - STAI-S state anxiety after the task: 36.3 vs 40.9 (p<0.001, d = −1.46).\n  - Still lower after aversive images: 43.2 vs 47.1 (d = −1.25).\n  - Small, homogeneous sample; not pre-registered.\n- https://www.nature.com/articles/s41598-025-92017-5 | The effect of slow breathing in regulating anxiety (Luo, Li et al.) | Scientific Reports 15:8417 | 2025\n  - 25 women aged 18 to 26.\n  - 30-second bouts of slow breathing (6 s in, 6 s out) vs fast breathing (2 s in, 2 s out).\n  - Slow breathing lowered self-rated arousal (p = 0.028) and valence. Heart rate was higher during fast breathing.\n  - No significant RMSSD/HF effect, which the authors attribute to \"the short duration of the breathing exercises.\"\n  - No neutral control; women only. Supports \"30 seconds can take the edge off\" with caveats.\n- https://pure.solent.ac.uk/en/publications/effects-of-voluntary-slow-breathing-on-heart-rate-and-heart-rate-/ | Effects of voluntary slow breathing on heart rate and heart rate variability: a systematic review and meta-analysis (Laborde et al.) | Neuroscience & Biobehavioral Reviews 138:104711 | 2022\n  - 223 studies included: 172 measured during breathing, 16 immediately after one session, 49 after a multi-session intervention.\n  - Vagally mediated HRV increased at all three time points.\n  - Evidence for \"right after a single session\" is much thinner (16 studies). Pooled effect sizes were not retrieved; don't quote numbers.\n- https://pmc.ncbi.nlm.nih.gov/articles/PMC6137615 | How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing (Zaccaro et al.) | Frontiers in Human Neuroscience | 2018\n  - Slow breathing defined as under 10 breaths/min, in healthy adults. 15 articles eligible from 2,461 abstracts.\n  - Slow breathing increased HRV and RSA. Psychological outcomes included increased comfort, relaxation, and alertness, and reduced arousal, anxiety, and anger.\n  - Mechanisms are still debated.\n- https://pubmed.ncbi.nlm.nih.gov/14769752/ | Respiratory sinus arrhythmia: why does the heartbeat synchronize with respiratory rhythm? | Chest (review) | 2004\n  - The R-R interval shortens during inspiration and lengthens during expiration, so heart rate rises on the inhale and falls on the exhale.\n  - Physiological basis for \"long exhales slow the heart within the breath.\"\n- https://pmc.ncbi.nlm.nih.gov/articles/PMC2342859 | Physiology review on respiratory sinus arrhythmia | PMC | year not retrieved\n  - RSA is small at rapid breathing rates and large at slow ones.\n- https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/ | Breathing exercises for stress | NHS | current page\n  - Breathe in through the nose and out through the mouth, counting 1 to 5 each way (\"you may not reach 5 at first\").\n  - Repeat for at least 5 minutes; most benefit when done \"regularly, as part of your daily routine.\"\n- https://www.nhsinform.scot/healthy-living/mental-wellbeing/breathing-and-relaxation-exercises/tips-for-doing-breathing-and-relaxation-exercises | Tips for doing breathing and relaxation exercises | NHS Inform (Scotland) | current page\n  - \"It can take time and practice to feel the benefit,\" so practise regularly.\n  - Stop if you feel discomfort or pain. Speak to a GP first if you have breathing problems.\n  - Sit or lie with eyes closed for a few minutes afterward to avoid dizziness.\n  - Page returned 403 on fetch; wording taken from the search summary.\n- https://www.lung.org/lung-health-diseases/lung-health-wellness/breathing-exercises | Breathing exercises | American Lung Association | current page\n  - Exercises \"take some time to master\"; practise 5 to 10 minutes a day.\n  - Learn them when breathing is OK, not for the first time while short of breath.\n  - Lung-disease context.\n- https://myhealth.alberta.ca/Health/pages/conditions.aspx?Hwid=uz2255 | Stress Management: Doing Breathing Exercises | Alberta Health (MyHealth.Alberta.ca) | current page\n  - If you start breathing very fast or become light-headed, slow your breathing, then get up slowly.\n  - From the search summary; not fetched.\n\nOptional, lower confidence (snippet only, don't quote numbers unless verified): https://link.springer.com/article/10.1007/s12671-023-02294-2 is a 2024 Mindfulness meta-analysis of slow-paced breathing in nonclinical populations (31 studies, n = 1133, per the search summary). The full text was paywalled and its effect sizes were not retrieved.\n\n## SAFETY\n- **Lightheadedness or dizziness**: usually from breathing too deep or too fast. Stop, return to normal gentle breathing, sit down, and get up slowly (Alberta, NHS Inform). The fix is slower and smaller breaths, not bigger ones.\n- **Stop** with any discomfort or pain (NHS Inform). A pounding heart together with dizziness or breathlessness is a reason to see a doctor (British Heart Foundation, from the search summary; no URL verified for citation).\n- **Breath holds and fast breathing** (the 4-7-8 hold, box holds, cyclic hyperventilation like Balban's third arm) are not for everyone: pregnancy, heart or lung conditions, a history of fainting, or panic. Cyclic sighing and 4 in / 6 out need no holds and suit a mid-scroll reset best.\n- **Lung conditions**: check with a clinician first, and don't learn a technique for the first time while short of breath (ALA, NHS Inform).\n- **Not a treatment**: breathing can help you feel calmer and may reduce stress. It doesn't treat anxiety disorders, panic, or insomnia. If anxiety, low mood, or sleep problems persist, talk to a professional. In crisis, contact local emergency services or call or text 988 (US).\n- **Expectations**: if a reset doesn't shift much, that isn't failure. Evidence for sub-minute sessions is early, and benefits from regular practice build over days to weeks (Balban). Some people find focusing on the breath raises anxiety at first. Opening the eyes, lengthening the exhale gently, or switching to a sigh can help.\n\n## Notes for the writer\n- **Not cited**: no Reddit thread came up in search. The forum observations are from Mayo Clinic Connect threads and are anecdotes only. The University of Twente \"just-in-time slow-paced breathing\" RCT appeared in results, but the page returned 403. Its findings are unverified, so it's not in SOURCES.\n- **Gaps in the evidence**: no study found isolates a 1-minute session against a neutral control. The 30-second evidence (Luo 2025) compares slow breathing only against fast breathing.\n- **Balban sample size**: the paper says 108 enrolled and Stanford's news piece says 111. Cite the paper's figure, or say \"about 110.\""
+}
