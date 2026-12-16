@@ -2304,7 +2304,7 @@
       "angle": "Screen Time limits get ignored; a calming interruption sticks.",
       "seasonality": [],
       "status": "covered",
-      "covered_by": "opal-alternative"
+      "covered_by": "jomo-alternative"
     },
     {
       "keyword": "google pause point iphone",
@@ -2346,7 +2346,7 @@
       "seasonality": [],
       "status": "covered",
       "notes": "Chrome extension 'Mindful Scroll' competes.",
-      "covered_by": "opal-alternative"
+      "covered_by": "jomo-alternative"
     },
     {
       "keyword": "best app to stop doomscrolling",
@@ -4179,9 +4179,11 @@
       "content_type": "comparison",
       "angle": "A neutral look at Jomo-style screen time tools, with a short labeled note on a non-blocking option that meets you mid-scroll.",
       "seasonality": [],
-      "status": "queued",
+      "status": "published",
       "source": "expansion",
-      "added": "2026-12-14"
+      "added": "2026-12-14",
+      "post": "jomo-alternative",
+      "published": "2026-12-16"
     }
   ]
 }

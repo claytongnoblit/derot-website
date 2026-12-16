@@ -1,5 +1,207 @@
 # DeRot blog: full text
 
+# Jomo Alternatives for iPhone: Stricter, Gentler, or Free
+
+URL: https://derot.org/blog/jomo-alternative/
+Updated: 2026-12-16
+
+Key takeaways:
+- The best Jomo alternative depends on why you're leaving: Opal for a harder stop, one sec for a light pause, ScreenZen for free, and Apple Screen Time if you don't want a new app.
+- Opal's Deep Focus mode is listed as one you can't cancel or bypass, which makes it stricter than most setups, so put maps, messaging and two-factor apps on the allowlist first.
+- In a peer-reviewed study of the friction app one sec, the option to dismiss the app was the most effective part of the intervention, which suggests a gentle exit ramp can work better than a wall.
+- People often take breaks from friction apps and quickly slide back to their old habits, so the best tool is one you'll actually keep using.
+- If blocking makes the scroll feel worse, a few slow breaths with longer exhales mid-scroll may help you come back down before you decide what to do next.
+
+The best Jomo alternative depends on why you're leaving. If you want a harder stop, Opal's Deep Focus mode can't be cancelled once it starts. If you want a light pause, one sec delays apps instead of blocking them. ScreenZen is free with no subscription, and Apple's built-in Screen Time needs no new app at all.
+
+DeRot makes an app in this category. We do not rank our own app, and no app paid to be included. Every price and feature below comes from the app's own US App Store listing or website, checked December 2026.
+
+| App | Best for | How it works | Free option | Price (as listed, checked Dec 2026) | Platforms (as listed) |
+|---|---|---|---|---|---|
+| Jomo (reference) | Rule-setters on Apple devices | "Locks", Routines, Strict Mode, website blocking | Not stated | Plus $5.99/month or $29.99/year; lifetime $99.99 | iPhone, iPad, Mac, Vision |
+| Opal | A harder stop | Blocking sessions; Deep Focus can't be cancelled | Not stated | $4.99/week to $99.99/year (tiers not labeled) | iPhone only, iOS 18+ |
+| one sec | A light pause | Delays opening with a breathing animation | One app free | Pro $6.99/month, $19.99/year, $99.99 lifetime | iOS 15+, macOS 14+ |
+| ScreenZen | Free, no subscription | Delay that can grow with each open, limits, strict blocks | "Completely free" (website) | Optional tips, $5 to $40 | iPhone, iPad, Mac, Vision; website also lists Windows and Android |
+| Apple Screen Time | No new app, no setup cost | Downtime, App Limits, Always Allowed | Built in | No extra cost | Built into iPhone Settings |
+
+Jomo is in the table as the reference point, not as a pick.
+
+## What does Jomo do, and why do people look for alternatives?
+
+Jomo is a rules-based app blocker for Apple devices: you choose which apps to restrict, when, and how firmly. Its current listing centers on a feature called "Locks", plus Routines, Strict Mode and website blocking.
+
+Some comparison pages still describe Jomo with older feature names, so here is the current version, laid out in the same fields we use for every app below.
+
+### Jomo (the reference point)
+
+- **Best for:** People who enjoy setting up rules and want them to apply across iPhone, iPad and Mac.
+- **How it works:** According to [Jomo's App Store listing](https://apps.apple.com/us/app/id1609960918?l=en-us), "Locks" can block an app continuously, cap how many times you open it per day, and optionally ask you to complete an exercise before it opens. Strict Mode fixes your rules in place for a set number of days.
+- **What stands out:** Website blocking, Routines, an Emergency Mode, and [support for iPhone (iOS 16+), iPad, Mac (macOS 13+) and Apple Vision](https://apps.apple.com/us/app/id1609960918?l=en-us).
+- **Drawbacks:** Android is not on the listing. Getting the most out of it means building and maintaining rules.
+- **Price:** [Jomo Plus is $5.99/month or $29.99/year, and lifetime is $99.99](https://apps.apple.com/us/app/id1609960918?l=en-us), with an $84.99 lifetime item also listed (US App Store, checked December 2026).
+
+### Why people switch
+
+The reasons tend to land in four places:
+
+- **Too much setup.** Rules, schedules and exceptions take time, and they need adjusting as life changes.
+- **The wrong strictness.** Some people want a wall they truly can't climb. Others find Strict Mode more policing than they signed up for.
+- **The subscription.** Not everyone wants another yearly charge for something they hope to use less.
+- **Blocking makes it feel worse.** For some people, hitting a wall mid-scroll leaves them more wound up, not less. They pick up the phone for one thing, get stopped, feel thwarted, and the jaw-clenched feeling stays put.
+
+Each of those points to a different kind of tool, which is how the rest of this page is organized.
+
+## How we compared Jomo alternatives
+
+We compared each app on five criteria:
+
+1. **How it steps in:** a hard block, a delay, a built-in limit, or something aimed at how you feel.
+2. **How strict it is:** whether you can get past it in the moment.
+3. **Cost and billing:** price, currency, billing period, and whether a free option is stated.
+4. **Setup effort:** how much configuring it asks of you before it helps.
+5. **Platforms:** what the listing or website says it runs on.
+
+Every fact about an app comes from that app's own App Store listing or website, checked on 16 December 2026 using the US storefront in US dollars. If something isn't stated there, we say "not stated" rather than guess. We didn't run our own usage tests. This is a comparison of what each app says it does, plus independent research on how these approaches work.
+
+We left out Freedom, which often appears in other roundups, because we couldn't verify its current features and pricing from its own pages when we checked. We'd rather leave it out than repeat numbers we can't source.
+
+## Hard blockers and scheduled lockouts: stricter than Jomo
+
+A hard blocker puts a wall between you and an app, and the decision is made in advance so you don't have to make it mid-scroll. If Jomo felt too easy to talk your way around, this is the category to look at.
+
+### Opal
+
+- **Best for:** People who want a session they genuinely can't back out of.
+- **How it works:** You set blocking sessions for chosen apps. Opal's listing says its [Deep Focus mode "won't let you cancel or bypass at all"](https://apps.apple.com/us/app/1497465230).
+- **What stands out:** That no-exit option is firmer than most setups. If your problem with Jomo was that you kept finding the escape hatch, this removes it.
+- **Drawbacks:** The listing says it is [iPhone only and requires iOS 18 or later](https://apps.apple.com/us/app/1497465230), so there's no Mac, iPad or Android version listed. Because Deep Focus can't be cancelled, a badly planned session can get in the way of something you actually need.
+- **Price:** [Listed in-app purchases range from $4.99/week to $99.99/year](https://apps.apple.com/us/app/1497465230), but the listing doesn't label which tier is which, and a free tier is not stated (US App Store, checked December 2026). Some other pages quote a lifetime price or a free plan with a set number of rules; neither appears on the current US listing.
+
+If you're already on Opal and weighing the reverse move, our [Opal alternatives comparison](/blog/opal-alternative/) covers that.
+
+### A safety note before any hard block
+
+Before you start a session you can't cancel, whether that's Opal's Deep Focus or Jomo's Strict Mode, put your essentials on the allowlist or "always allowed" list: maps, phone, messaging, and any two-factor authentication or banking app you use to sign in. Being stuck at a checkout because your own app blocker is guarding your bank's verification code is a very modern kind of stranded. Jomo also lists an Emergency Mode, which is worth finding before you need it.
+
+## Friction and delay apps: a pause instead of a wall
+
+Friction apps add a short pause before a chosen app opens, then let you decide whether to go in. This kind of [friction](/glossary/#friction) is gentler than blocking: you can always get through, but you get a beat to notice what you're doing first.
+
+### one sec
+
+- **Best for:** People who want a light nudge with almost no setup.
+- **How it works:** The listing says one sec ["DELAYS access to distracting apps instead of blocking apps completely"](https://apps.apple.com/us/app/id1532875441), with a breathing animation during the pause.
+- **What stands out:** It's the most studied app in this roundup (see the research below), and it includes a feature the listing calls Re-Intervention.
+- **Drawbacks:** The free version covers one app, so you'll need Pro for more. Because you can always go through, it won't suit anyone who wants a hard stop.
+- **Price:** [One app is free; Pro is $6.99/month, $19.99/year, or $99.99 lifetime](https://apps.apple.com/us/app/id1532875441) (US App Store, checked December 2026). It's listed for iOS 15+ and macOS 14+.
+
+### ScreenZen
+
+- **Best for:** People who want a capable tool with no subscription.
+- **How it works:** ScreenZen adds [a delay before an app opens that can grow with each open](https://apps.apple.com/app/screenzen-screen-time-control/id1541027222), along with prompts, time and open limits, strict blocks, and a way to make your own settings harder to change on impulse.
+- **What stands out:** It spans both categories. You can run it as a gentle delay app or turn on strict blocks for a firmer stop.
+- **Drawbacks:** All those options mean some setup. We checked the iPhone version only.
+- **Price:** The company's website says ["ScreenZen is completely free"](https://www.screenzen.co/), supported by donations, and the [App Store lists optional tips from $5 to $40](https://apps.apple.com/app/screenzen-screen-time-control/id1541027222) (checked December 2026). The listing covers iPhone, iPad (16.4+), Mac (13+) and Vision, and [the website also lists Windows and Android](https://www.screenzen.co/).
+
+### Do friction apps actually work?
+
+There's some peer-reviewed evidence that friction apps reduce how often people open the apps they target. The best-known studies are of one sec, and they come with caveats worth knowing.
+
+In a [2023 study published in PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409), researchers analyzed 280 one sec users over six weeks. When the pause interrupted them, people closed the target app 36% of the time, and openings fell 57%. In a separate online experiment with 500 people, the most effective part of the intervention was the option to dismiss the app. The message asking people to think about their choice, on its own, had no effect.
+
+That second finding matters for anyone choosing between Jomo and something gentler. The part that worked was an easy, honest exit, not a lecture and not a wall.
+
+A [2024 CHI study of 1,039 users followed for an average of 13.4 weeks](https://anguilla.dbs.ifi.lmu.de/publications/hgr+24/) found that friction reduced how often people tried to open the apps they had targeted. It also found that people took breaks from the interventions and quickly rebounded to overuse.
+
+The caveats: the users chose to install the app themselves, the PNAS field data had no control group, and one sec's creator co-authored both papers. So read this as promising, not settled. It also suggests that the best tool is the one you don't switch off after a week.
+
+## Is Apple Screen Time a good enough free Jomo alternative?
+
+For many people, yes. Apple Screen Time is built into iPhone Settings at no extra cost and covers the basics: scheduled downtime, per-app limits, and a list of apps that always stay available. If you first tried Jomo as an Apple Screen Time alternative, it's worth checking whether the built-in version now does enough.
+
+### Apple Screen Time
+
+- **Best for:** People who don't want to install, pay for, or learn a new app.
+- **How it works:** According to Apple's guide, [Downtime blocks apps and notifications during periods you set, and App Limits can be set for a category or a single app](https://support.apple.com/en-lk/guide/iphone/set-up-screen-time-for-yourself-iphbfa595995/14.0). Always Allowed keeps chosen apps available, and you can add a Screen Time passcode and share settings across devices.
+- **What stands out:** It's already on your phone, and Always Allowed makes it easy to keep maps and messaging open during Downtime.
+- **Drawbacks:** If you set the passcode yourself, you know it, so it's only as firm as your resolve at 11pm. It's a time-based tool and doesn't offer a delay or a breathing pause.
+- **Price:** No extra cost; it comes with iOS.
+
+One honest limit on our sourcing: the Apple guide we used was written for iOS 14, so menu names on your phone may differ slightly.
+
+## What if blocking makes scrolling feel worse? Mindful-scroll tools
+
+If blocking makes you feel worse, the minutes may not be the real problem. What lingers is how the feed leaves you: wired, tense, a bit worse than when you picked up the phone. A mindful scroll app works on that state rather than only counting time.
+
+There's reason to take the feeling seriously. In a [University of Pennsylvania study of 143 undergraduates](https://penntoday.upenn.edu/news/social-media-use-increases-depression-and-loneliness), capping social media at 10 minutes per platform per day for three weeks significantly reduced depression and loneliness. It was a small study of students, so treat it as a signal rather than a rule for everyone. Harvard Health links [doomscrolling to the body's stress response, and to physical complaints like headaches, muscle tension, neck and shoulder pain, and trouble sleeping](https://www.health.harvard.edu/mind-and-mood/doomscrolling-dangers). If you've ever surfaced from a feed with your shoulders up near your ears, that tracks.
+
+This is where the mid-scroll moment matters. Most blockers step in before you open an app or once a time limit runs out. The wound-up feeling, though, usually builds during the scroll, and a wall at that point can feel like being told off. Remember the PNAS finding that the dismiss option did the heavy lifting: a gentle exit ramp may do more than a barrier. We go further into this in [why app blockers don't work for some people](/blog/why-app-blockers-dont-work/).
+
+Breathing is one way to build that exit ramp. In a [2023 Stanford study, 108 people were asked to do 5 minutes a day of breathwork or mindfulness for 28 days](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947), and exhale-focused cyclic sighing produced the largest gain in positive mood and lowered breathing rate more than mindfulness meditation did. It was an exploratory study, and it found no significant change in heart rate variability, so keep expectations proportional. Still, a longer exhale is a reasonable, low-cost thing to try when you notice you're wired.
+
+### A 30-second reset you can do mid-scroll
+
+1. When you notice the tight jaw or the wired feeling, stop scrolling and rest the phone in your lap.
+2. Breathe in through your nose for a count of 4.
+3. Breathe out slowly through your nose or pursed lips for a count of 6.
+4. Repeat for three breaths, about 30 seconds.
+5. Check your shoulders and jaw, let them drop, then decide whether to keep scrolling.
+
+You can follow along with our free [Calm 4-6 breathing timer](/tools/calm-breathing-4-6/), or try the [physiological sigh timer](/tools/physiological-sigh/) (two inhales through the nose, one long exhale).
+
+Stop if you feel dizzy or lightheaded, and go back to normal breathing. Breath holds and fast breathing aren't for everyone, especially during pregnancy or with heart or lung conditions or a history of fainting or panic. Breathing may help you feel calmer, but it isn't a treatment for anxiety, low mood or sleep problems. If those persist, talk to a doctor or mental health professional. If you're in crisis, contact local emergency services, or call or text 988 in the US.
+
+## Which Jomo alternative should you pick?
+
+Match the tool to the reason you're leaving Jomo:
+
+- **If you want a harder stop,** pick Opal and use Deep Focus, or turn on ScreenZen's strict blocks.
+- **If you want less setup,** pick one sec (one app is free) or use Apple Screen Time, which is already on your phone.
+- **If you don't want a subscription,** pick ScreenZen, which says it's completely free. If you'd rather pay once, one sec and Jomo both list a $99.99 lifetime option.
+- **If you need Android or Windows,** ScreenZen's website lists both. Jomo's and Opal's listings don't include Android.
+- **If you just want the free baseline,** start with Apple Screen Time's Downtime and App Limits before paying for anything.
+- **If blocking makes the scroll feel worse,** try a friction app like one sec or ScreenZen's delay, or a mindful-scroll tool that helps you come back down mid-scroll.
+
+## Where DeRot fits (our app)
+
+DeRot isn't a hard blocker. It meets you mid-scroll, once the feed has already wound you up, and pauses your apps while you reset with a few calming breaths: Calm (in 4, out 6) by default, plus Box and 4-7-8. The aim is the comedown. Your shoulders drop, the wired feeling fades, and then you choose what to do next. The pause always ends when you finish breathing. Feeling calmer is the point; if you end up opening the apps less, that's a side effect, not the goal.
+
+It's pre-launch and coming soon to iOS, so it isn't available to download yet. It isn't for people who want a hard lockout. If that's you, Opal's Deep Focus or Jomo's Strict Mode will serve you better.
+
+## FAQ
+**Is there a free alternative to Jomo?**
+Yes. ScreenZen's website says it is completely free and supported by donations, with optional App Store tips from $5 to $40. Apple Screen Time is built into iPhone Settings at no extra cost and offers Downtime and App Limits. one sec is free for one app, with Pro needed for more. Prices were checked on the US App Store in December 2026.
+
+**Is Jomo available on Android?**
+Not according to its App Store listing, which covers iPhone (iOS 16+), iPad, Mac (macOS 13+) and Apple Vision. If you need Android, ScreenZen's website lists Android and Windows alongside iOS and macOS. Opal's listing says it is iPhone only, so it isn't a fit for Android either.
+
+**Jomo vs Opal: which is stricter or cheaper?**
+Opal's Deep Focus mode is listed as one you can't cancel or bypass at all, which makes it the stricter option. Jomo's Strict Mode fixes your rules for a set number of days. On price, Jomo Plus lists at $29.99/year or $5.99/month, while Opal's listed purchases run from $4.99/week to $99.99/year with tiers not labeled (US App Store, checked December 2026).
+
+**Do app blockers or friction apps actually work?**
+There's some evidence for friction apps. A 2023 PNAS study of 280 one sec users found people closed the target app 36% of the time when interrupted and openings fell 57%. The option to dismiss was the most effective part. The users chose the app themselves, there was no control group, and the app's creator co-authored the study, so treat it as promising, not proof.
+
+**Why do I go back to apps right after a break from blocking?**
+It's common. A 2024 CHI study followed 1,039 friction app users for an average of 13.4 weeks and found people took breaks from the interventions and quickly rebounded to overuse. That suggests the most useful tool is one you'll keep running, which for many people means something that feels supportive rather than punishing.
+
+**Is there an app that helps me feel calmer while scrolling instead of blocking apps?**
+That's the idea behind mindful-scroll tools, which act on how you feel rather than how many minutes you spend. DeRot, our app, pauses your scroll mid-session for a few calming breaths; it's pre-launch and coming soon to iOS. Until then, you can use free browser timers for Calm 4-6 breathing or the physiological sigh whenever you notice you're wound up.
+
+## Sources
+- Jomo - App Blocker & Focus: https://apps.apple.com/us/app/id1609960918?l=en-us
+- one sec | screen time + focus: https://apps.apple.com/us/app/id1532875441
+- Opal: Screen Time Control: https://apps.apple.com/us/app/1497465230
+- ScreenZen- Screen Time Control: https://apps.apple.com/app/screenzen-screen-time-control/id1541027222
+- ScreenZen: https://www.screenzen.co/
+- Set up Screen Time for yourself on iPhone: https://support.apple.com/en-lk/guide/iphone/set-up-screen-time-for-yourself-iphbfa595995/14.0
+- Directing smartphone use through the self-nudge app one sec: https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409
+- A Longitudinal In-the-Wild Investigation of Design Frictions to Prevent Smartphone Overuse: https://anguilla.dbs.ifi.lmu.de/publications/hgr+24/
+- Social media use increases depression and loneliness: https://penntoday.upenn.edu/news/social-media-use-increases-depression-and-loneliness
+- Doomscrolling dangers: https://www.health.harvard.edu/mind-and-mood/doomscrolling-dangers
+- Brief structured respiration practices enhance mood and reduce physiological arousal: https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947
+
+---
+
 # How Long Do Breathing Exercises Take to Work? Breaths vs Weeks
 
 URL: https://derot.org/blog/how-long-breathing-exercises-work/
