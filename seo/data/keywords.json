@@ -2795,7 +2795,8 @@
       "content_type": "explainer",
       "angle": "Evidence on micro-breaks and why scrolling is a bad break.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "is-scrolling-a-break"
     },
     {
       "keyword": "is scrolling a break",
@@ -2807,7 +2808,9 @@
       "content_type": "faq",
       "angle": "Why a phone break often isn't restful, and what to do in the same 60 seconds.",
       "seasonality": [],
-      "status": "queued"
+      "status": "published",
+      "post": "is-scrolling-a-break",
+      "published": "2026-12-16"
     },
     {
       "keyword": "stress relief at work quick",
@@ -2819,7 +2822,8 @@
       "content_type": "list",
       "angle": "Quick stress resets between meetings.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "is-scrolling-a-break"
     },
     {
       "keyword": "how to calm down before a meeting",

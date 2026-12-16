@@ -1,0 +1,292 @@
+{
+  "title_options": [
+    "Is scrolling a break? An honest answer (and a 60-second alternative)",
+    "Is scrolling a break, or does it just feel like one?",
+    "Is scrolling a break? What the research says about phone breaks and rest"
+  ],
+  "search_intent": "Informational and FAQ. Adults who reach for their phone on work or study breaks want to know whether scrolling counts as real rest, why they sometimes return more tired or wired, and what to do instead in the same short slot. The literal query also pulls developer results (CSS scroll breakpoints, browser bugs), so the human-intent version is the one to win: a clear yes/no-with-nuance answer up front, the evidence, and a practical alternative.",
+  "serp_summary": "The literal phrase returns mostly developer pages. For the human intent, a syndicated Yahoo Lifestyle psychology piece is the deepest competitor: it covers detachment, Rutgers, Rhee & Kim, and a micro-break meta-analysis, but overclaims in its headline, treats \"phone\" and \"feed\" as the same thing, and offers no technique or self-check. App blogs (pause-moment.com, Freedom, lock-app.fr, ahead-app, usefella) frame the answer as restriction (lock windows, blockers) and mostly make unsourced \"dopamine\" claims. University study-skills pages (UW, UNC, NIU) give sound short advice: pick breaks that are restful but easy to end, avoid engineered-to-engage activities, and track how breaks make you feel. Typical format is a 1,200-2,000 word explainer opening with a relatable scenario, then research, then advice, sometimes with an FAQ.",
+  "gaps": [
+    "No ranking page separates 'phone' from 'feed': the Rutgers phone break was a shopping task, and Rhee & Kim was a one-day correlational survey. Feed-specific evidence (Essex/Buchanan, Grobelny 2024) says content and how you feel matter more than the device.",
+    "No page offers a breathing reset sized to the same 60 seconds you'd spend scrolling (about 5 rounds of 4-6 breathing, or 2-3 physiological sighs) with a link to free tools.",
+    "No page offers a self-check for whether a scroll helped or cost you (jaw, shoulders, breath, urge to keep checking, how easy it is to restart work).",
+    "Competitors use restriction and guilt framing; nobody says plainly that scrolling on a break is fine when it actually feels restful.",
+    "Nobody states evidence limits: micro-break effects are small (d about .35), mostly self-report, few low-risk-of-bias studies; Balban tested 5 minutes daily for 28 days, not a single 60-second reset.",
+    "Brief-internal gaps: the Buchanan 2021 PMC URL and the BPS Research Digest URL in the notes do not exactly match the verified list (different host prefix), and the Lee 2015 green-roof PDF differs in hostname case, so they are excluded. Use the Essex press release for the doom-scrolling finding and APS for Rhee & Kim. Exact effect sizes from Buchanan (d about 0.4) should not be cited numerically unless the writer can tie them to an allowed URL.",
+    "Grobelny 2024 break duration and effect sizes are unverified (paywalled); describe the finding qualitatively only.",
+    "Kim, Park & Niu 2017 sample size not retrieved; do not state one."
+  ],
+  "outline": [
+    {
+      "h2": "Is scrolling a break? The quick answer",
+      "points": [
+        "Answer first (40-60 words): scrolling can feel like a break because it swaps the task, but it often doesn't leave you rested; the feed keeps attention and arousal switched on (novelty, comparison, news, a small decision every swipe).",
+        "State over quantity: the real test of a break is how you feel when it ends, not how long it lasted or whether a phone was involved.",
+        "No guilt: if a scroll genuinely leaves you lighter, it did its job.",
+        "Use the exact phrase 'is scrolling a break' in the first 100 words."
+      ]
+    },
+    {
+      "h2": "Why scrolling can leave you more wired than rested",
+      "points": [
+        "Open with the familiar scene: check one thing, surface later jaw-clenched and wired.",
+        "Detachment vs recovery: social-media microbreaks support switching off from work but fall short on fatigue (Grobelny 2024, S7).",
+        "Brief nature exposure was more restorative in the same study.",
+        "Content matters: two minutes of doom-and-gloom news on social media lowered mood, kindness content did not (Essex, S5). The lead author frames the problem as bad news, not simply time on social media.",
+        "Kim et al. 2017: cognitive micro-breaks like checking news or email made end-of-day negative affect worse; relaxation and social breaks helped (S8)."
+      ]
+    },
+    {
+      "h2": "What the research on phone breaks actually shows (and doesn't)",
+      "points": [
+        "Rutgers 2019: 414 students; phone-break group took 19% longer and solved 22% fewer puzzles than other break conditions (S2, S3). Caveat: shopping task on a phone, student lab sample, not feed scrolling.",
+        "Rhee & Kim (via APS, S4): over 400 workers; smartphone users did not get a mood bump after lunch breaks. Caveat: one-day, correlational, reverse causation possible.",
+        "Honest takeaway: evidence points at what the feed does to your state, not at phones being bad.",
+        "Avoid the competitor overclaim that 'five minutes beats thirty of the feed'; that hasn't been tested."
+      ]
+    },
+    {
+      "h2": "Do short micro-breaks really help?",
+      "points": [
+        "Definition: micro-breaks are short pauses of no longer than 10 minutes (Albulescu 2022, S1).",
+        "Meta-analysis of 22 samples, N=2,335: small boosts to vigor (d=.36) and reductions in fatigue (d=.35).",
+        "Break length did not change the vigor or fatigue benefit; performance effects were not significant overall.",
+        "Limits: only 4 of 22 studies low risk of bias, self-report outcomes, phone use not studied.",
+        "UW advice: choose breaks that are restful but easy to end; avoid activities engineered to keep you engaged (S13)."
+      ]
+    },
+    {
+      "h2": "A 60-second reset that fits the same slot as a scroll",
+      "points": [
+        "Step 1 (10 seconds): notice jaw, shoulders, and breath; let the jaw unclench and shoulders drop.",
+        "Step 2, option A: about 5 rounds of calm breathing, inhale 4, exhale 6 (10 seconds per breath, roughly 6 breaths per minute). Link /tools/ calm 4-6 breathing.",
+        "Step 2, option B: 2-3 physiological sighs: inhale through the nose, a second short top-up inhale, then a long slow exhale through the mouth. Link /tools/ physiological sigh.",
+        "Evidence: slow breathing raised vagally mediated HRV during, right after a single session, and after training (Laborde 2022, S12). Cyclic sighing for 5 minutes a day over 28 days improved positive mood more than mindfulness in a small study (Balban 2023, S10, S11). Be clear 60 seconds is a lighter dose than what Balban tested.",
+        "Common mistakes: forcing huge breaths, rushing the sighs, doing many sighs back to back.",
+        "Safety line: breathe gently; stop if dizzy or lightheaded."
+      ]
+    },
+    {
+      "h2": "How to tell if a scroll helped or cost you",
+      "points": [
+        "The self-check (30 seconds after putting the phone down): Is your jaw tight? Shoulders up? Breath shallow or held? Is there an urge to check again? Does going back to work feel easier or harder?",
+        "If mostly easier and lighter: that scroll was a break. Keep it.",
+        "If more wired: the feed took the break; try the 60-second reset next time.",
+        "Tie to UW advice to keep a record of how different breaks make you feel (S13).",
+        "Note that content type matters: news and comparison feeds tend to cost more than funny or kind content (S5)."
+      ]
+    },
+    {
+      "h2": "Using it mid-scroll, when you don't catch yourself in time",
+      "points": [
+        "Most people don't decide to take a bad break; they notice halfway through.",
+        "The mid-scroll moment is the best place to apply the reset: the wound-up feeling is already there to notice.",
+        "Single DeRot mention: DeRot pauses your scroll mid-session and brings you back down with a few calming breaths, for the moments you don't catch yourself (launching soon on iOS).",
+        "Workplace note: no lockouts needed; the reset is short and always escapable."
+      ]
+    },
+    {
+      "h2": "When tiredness after breaks is a sign of something more",
+      "points": [
+        "If you are persistently exhausted, anxious, low, or sleeping badly, talk to a doctor or mental health professional.",
+        "Breathing may help you feel calmer; it does not treat stress, anxiety, or burnout.",
+        "Crisis: contact local emergency services or call or text 988 in the US."
+      ]
+    }
+  ],
+  "questions": [
+    "Is scrolling on your phone actually a break, or does it count as rest?",
+    "Why do I feel more tired or wired after scrolling on my break?",
+    "Is it bad to use your phone on your break at work?",
+    "Is a few minutes of scrolling OK?",
+    "Does the type of content matter, like news versus funny videos?",
+    "What should I do on a 5-minute break instead of scrolling?",
+    "Do 1-minute breaks actually help?",
+    "Does breathing work in 60 seconds, or do you need 5 minutes?",
+    "How do I know if a break actually worked?"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/",
+      "title": "\"Give me a break!\" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance",
+      "publisher": "PLOS ONE / PMC",
+      "year": "2022",
+      "key_findings": "Micro-breaks defined as no longer than 10 minutes. 22 samples, N=2,335. Vigor d=.36, fatigue d=.35 (small). Performance d=.16, not significant. Break length did not moderate vigor or fatigue. Only 4 of 22 studies low risk of bias; self-report outcomes; phone use not studied."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.rutgers.edu/news/need-mental-break-avoid-your-cell-phone-rutgers-researchers-say",
+      "title": "Need a mental break? Avoid your cell phone, Rutgers researchers say",
+      "publisher": "Rutgers University",
+      "year": "2019",
+      "key_findings": "414 undergraduates; phone-break group took 19% longer and solved 22% fewer puzzles than other break conditions combined, and showed the highest mental depletion. The break was a shopping task on a phone, not feed scrolling."
+    },
+    {
+      "id": "S3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31418586/",
+      "title": "Reach for your cell phone at your own risk: The cognitive costs of media choice for breaks",
+      "publisher": "Journal of Behavioral Addictions / PubMed",
+      "year": "2019",
+      "key_findings": "Primary record for the Rutgers study (Kang & Kurtzberg). Cite S2 for numbers."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.psychologicalscience.org/news/minds-business/why-you-should-break-up-with-your-smartphone-during-lunch-breaks.html",
+      "title": "Why you should break up with your smartphone during lunch breaks",
+      "publisher": "Association for Psychological Science",
+      "year": "2016",
+      "key_findings": "Summary of Rhee & Kim: over 400 workers; smartphone users did not get a mood bump after lunch breaks. Correlational, single day."
+    },
+    {
+      "id": "S5",
+      "url": "https://essex.ac.uk/news/2021/10/15/just-two-minutes-of-doom-and-gloom-on-social-media-can-drag-us-down",
+      "title": "Just two minutes of doom and gloom on social media can drag us down",
+      "publisher": "University of Essex",
+      "year": "2021",
+      "key_findings": "Press release for Buchanan et al. 2021: brief exposure to negative COVID news on social media lowered mood; kindness content did not. Lead author frames the problem as consuming bad news, not simply time on social media."
+    },
+    {
+      "id": "S6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39284901/",
+      "title": "The impact of hedonic social media use during microbreaks on employee resources recovery (PubMed record)",
+      "publisher": "Scientific Reports / PubMed",
+      "year": "2024",
+      "key_findings": "PubMed mirror of Grobelny et al. 2024, Sci Rep 14:21603."
+    },
+    {
+      "id": "S7",
+      "url": "https://www.nature.com/articles/s41598-024-72825-x",
+      "title": "The impact of hedonic social media use during microbreaks on employee resources recovery",
+      "publisher": "Scientific Reports",
+      "year": "2024",
+      "key_findings": "Pre-registered experiment, 308 employees. Hedonic social media microbreaks gave partial resource replenishment (supporting detachment) but not full recovery, falling short on fatigue. Brief nature exposure was more restorative. Duration and effect sizes unverified."
+    },
+    {
+      "id": "S8",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/job.2109",
+      "title": "Micro-break activities at work to recover from daily work demands",
+      "publisher": "Journal of Organizational Behavior",
+      "year": "2017",
+      "key_findings": "Daily-diary study. Relaxation and social micro-breaks buffered work demands on end-of-day negative affect; cognitive micro-breaks (reading, checking news or email) worsened it. Sample size not retrieved."
+    },
+    {
+      "id": "S10",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "publisher": "Cell Reports Medicine / PMC",
+      "year": "2023",
+      "key_findings": "Remote RCT, 108 enrolled, 5 minutes daily for 28 days. Cyclic sighing gave the largest daily positive-affect gain (+1.89 vs +1.22 for mindfulness) and lowered respiratory rate more. No significant HRV or resting HR change. Exploratory, small subgroups; excluded heart disease, glaucoma, seizures, pregnancy and others."
+    },
+    {
+      "id": "S11",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "title": "Cyclic sighing can help breathe away anxiety",
+      "publisher": "Stanford Medicine",
+      "year": "2023",
+      "key_findings": "Plain-language summary of Balban et al.; describes cyclic sighing as exhale-emphasized; about 5 minutes recommended."
+    },
+    {
+      "id": "S12",
+      "url": "https://eprints.bournemouth.ac.uk/38169/",
+      "title": "Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis",
+      "publisher": "Neuroscience & Biobehavioral Reviews (Bournemouth University eprints)",
+      "year": "2022",
+      "key_findings": "223 studies. Voluntary slow breathing increased vagally mediated HRV during a session, immediately after a single session, and after multi-session training. Low-tech, low-cost, few adverse effects expected."
+    },
+    {
+      "id": "S13",
+      "url": "https://www.washington.edu/drs/academic-skills/working-effectively/taking-effective-breaks/",
+      "title": "Taking effective breaks",
+      "publisher": "University of Washington Disability Resources for Students",
+      "year": "n.d.",
+      "key_findings": "Choose breaks that are restful but easy to end; avoid emotionally charged activities and activities engineered to keep you engaged like social media; five minutes or less unlikely to kill momentum; keep a record of how different breaks make you feel."
+    },
+    {
+      "id": "S14",
+      "url": "https://www.yahoo.com/lifestyle/articles/breaks-never-leave-rested-psychology-070405916.html",
+      "title": "If your breaks never leave you rested, psychology says put down your phone",
+      "publisher": "Yahoo Lifestyle",
+      "year": "2026",
+      "key_findings": "Competitor reference only; do not cite for research claims."
+    },
+    {
+      "id": "S15",
+      "url": "https://pause-moment.com/for/moments/how-to-stop-scrolling-on-work-breaks/",
+      "title": "How to stop scrolling on work breaks (and why it isn't rest)",
+      "publisher": "pause-moment.com",
+      "year": "n.d.",
+      "key_findings": "Competitor reference only; restriction framing with scheduled phone locks; no breathing or self-check."
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "Micro-breaks are defined as short pauses in a task of no longer than 10 minutes.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "A 2022 meta-analysis (22 samples, 2,335 people) found micro-breaks gave small boosts to vigor (d=.36) and small reductions in fatigue (d=.35).",
+      "source_id": "S1"
+    },
+    {
+      "fact": "In that meta-analysis, break length did not change the vigor or fatigue benefit, and the overall performance effect was not significant.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "Only 4 of the 22 micro-break samples were rated low risk of bias, and well-being outcomes were all self-reported.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "In a Rutgers study of 414 students, those who took a break on a phone took 19% longer and solved 22% fewer puzzles afterward than those who took other kinds of breaks.",
+      "source_id": "S2"
+    },
+    {
+      "fact": "The Rutgers phone break involved a shopping task, not social feed scrolling.",
+      "source_id": "S2"
+    },
+    {
+      "fact": "In a survey of over 400 workers, smartphone users did not get the mood lift after lunch breaks that others did; the study was correlational.",
+      "source_id": "S4"
+    },
+    {
+      "fact": "About two minutes of negative COVID news on social media lowered mood, while kindness-focused content did not.",
+      "source_id": "S5"
+    },
+    {
+      "fact": "In a pre-registered experiment with 308 employees, hedonic social media microbreaks gave partial but not full recovery, helping detachment but falling short on fatigue; brief nature exposure was more restorative.",
+      "source_id": "S7"
+    },
+    {
+      "fact": "In a daily-diary study, relaxation and social micro-breaks reduced the impact of work demands on end-of-day negative mood, while cognitive breaks like checking news or email made it worse.",
+      "source_id": "S8"
+    },
+    {
+      "fact": "In a 28-day remote trial with 108 people doing 5 minutes of breathwork daily, cyclic sighing produced a larger daily gain in positive mood than mindfulness meditation.",
+      "source_id": "S10"
+    },
+    {
+      "fact": "The Balban trial found no significant changes in HRV or resting heart rate.",
+      "source_id": "S10"
+    },
+    {
+      "fact": "A meta-analysis of 223 studies found voluntary slow breathing increased vagally mediated heart rate variability during a session, immediately after a single session, and after training.",
+      "source_id": "S12"
+    },
+    {
+      "fact": "UW advises choosing breaks that are restful but easy to end, avoiding activities engineered to keep you engaged like social media, and tracking how different breaks make you feel.",
+      "source_id": "S13"
+    }
+  ],
+  "safety_notes": [
+    "Calm 4-6 breathing is low risk; breathe gently, don't force big breaths, and return to normal breathing if dizzy, lightheaded, or tingly.",
+    "Physiological sighs: limit to 2-3 in the script with slow exhales; the double inhale can cause lightheadedness if rushed or repeated many times.",
+    "The Balban trial excluded people with heart disease, glaucoma, seizure history, and pregnancy; suggest checking with a clinician if these apply.",
+    "No breath holds or fast breathing in this article; skip cyclic hyperventilation. People with panic history, fainting, heart or lung conditions, or pregnancy should avoid holds and fast breathing.",
+    "Claims stay modest: breathing and micro-breaks may help you feel calmer or less fatigued; never 'treats' stress, anxiety, or burnout. Effects are small, short-term, mostly self-report.",
+    "Persistent exhaustion, anxiety, low mood, or sleep problems warrant a doctor or mental health professional; in crisis, local emergency services or 988 in the US.",
+    "No lockout framing; some roles need reachability, so the reset stays short and escapable."
+  ],
+  "word_count_target": 1600,
+  "dropped_sources": [],
+  "research_notes": "# Research notes: \"is scrolling a break\" (FAQ format)\n\n## SERP ANALYSIS\n\n**Literal query is ambiguous.** A plain search for \"is scrolling a break\" returns mostly developer results: CSS scroll breakpoints, browser bugs, Unity issues. Human-intent pages show up for close variants (\"does scrolling count as a break,\" \"scrolling isn't rest,\" \"phone breaks at work\"). We should match that human intent and use the exact phrase in the title, the first 100 words and one H2.\n\n**What ranks for the human intent:**\n- **Yahoo Lifestyle syndicated piece**, \"If your breaks never leave you rested, psychology says put down your phone…\" This is the strongest competitor on depth. It opens with a 3:15 pm scroll that eats 22 minutes, then explains detachment (Sonnentag & Fritz). It cites Kang & Kurtzberg (Rutgers, n=414), Rhee & Kim (400+ workers), the Albulescu micro-break meta-analysis, a Wendsche & Lohmann-Haislah detachment meta-analysis, Trougakos on break autonomy, and a 2026 null result (Yildirim & Rummel). Weaknesses: the headline overclaims (\"five minutes beats thirty of the feed\" is not tested anywhere). It treats \"phone\" and \"feed\" as the same thing. It has no breathing technique and no self-check.\n- **pause-moment.com**, \"How to stop scrolling on work breaks (and why it isn't rest).\" This is an app blog. It has a TL;DR, six sections, a five-question FAQ and eight cited sources (Rutgers 2019, the 2024 social-media microbreak study, Kim et al. 2017). The pitch is scheduled 5-minute phone locks. It gives no breathing, no self-check and only limited safety notes. The framing is restriction (\"lock windows\"), which is the opposite of ours.\n- **Other app and blog pages:** ahead-app.com (\"why screen time isn't real rest\"), Freedom blog (a blocker), lock-app.fr (Pomodoro breaks), repeatica, usefella (\"Do phone breaks actually help you recharge?\"), and Substack/Skool essays (\"Scrolling isn't rest even though it feels like it,\" \"The scroll that keeps your nervous system awake\"). These mostly assert \"dopamine hits\" and \"nervous system braced\" with no sources.\n- **University pages:** UW Disability Resources \"Taking effective breaks,\" plus similar pages from UNC and NIU. Their advice is to pick breaks that are \"restful but easy to end,\" avoid \"activities engineered to keep you engaged like social media,\" keep breaks to 5 minutes or less, and track how different breaks make you feel.\n- **Research digests:** BPS Research Digest and APS \"Minds for Business\" on Rhee & Kim. Rutgers news, ScienceDaily and Neuroscience News on Kang & Kurtzberg.\n\n**Format pattern:** Pages are explainers of 1,200 to 2,000 words. They open with a relatable scenario, have a \"what research says\" section, close with advice, and sometimes include an FAQ. Most of them come from blocker or lock apps.\n\n## GAPS AND ANGLE\n\n1. **No page draws the phone vs. feed distinction honestly.** The Rutgers \"phone break\" was a shopping task on a phone, not feed scrolling. Rhee & Kim is a one-day correlational survey. The evidence that is actually about feeds (Buchanan 2021 and Grobelny 2024) says the **content and how you feel** matter more than the device. Doom content lowered positive affect after 2 to 4 minutes. Kindness content did not. Social-media microbreaks gave partial recovery (detachment) but did not fix fatigue. This supports our \"state over quantity\" angle and the honest line \"scrolling on a break is fine when it actually feels restful.\"\n2. **No ranking page offers a breathing reset or a 60-second script.** All of them say \"walk, look out a window, put the phone in a drawer.\" Our differentiator is a script sized to the same slot, with the jaw and shoulders check and a link to /tools/: about 5 rounds of 4-6 calm breathing (10 seconds per cycle, which equals the ~6 breaths per minute studied in the slow-breathing literature) or 2 to 3 physiological sighs.\n3. **No self-check exists anywhere.** Our \"did that scroll help or cost me?\" test is new: jaw, shoulders, breath, the urge to keep checking, and whether returning to work feels easier or harder. The test is how you feel when it ends, not how long it lasted.\n4. **No restriction framing.** Competitors sell locks and blocks. We answer as a capable adult: no guilt, and keep the scroll if it actually feels restful.\n5. **Nuance on evidence.** Micro-break effects are small (d ≈ .35) and rest on few, mostly unclear-risk-of-bias studies. Balban tested 5 minutes a day for 28 days, not a single 60-second reset. Laborde does support in-session and immediately-after HRV changes. State all of this plainly, since nobody else does.\n6. **Mid-scroll moment.** One natural DeRot mention: the app that meets you mid-scroll for the times you don't catch yourself.\n\n## QUESTIONS (PAA, forum and Reddit style)\n\n- Is scrolling on your phone actually a break? Does it count as rest?\n- Why do I feel more tired or wired after scrolling on my break?\n- Is it bad to use your phone on your break at work?\n- What should I do on a 5-minute break instead of scrolling?\n- How long should a micro-break be? Do 1-minute breaks help?\n- Are micro breaks at work effective?\n- What is the quickest way to relieve stress at work, in a minute or less?\n- Is a few minutes of scrolling OK? (r/GetStudying commenter: \"A bit of scrolling helps when it's under 2-3 mins. But if i scroll longer it's generally detrimental.\")\n- Does the type of content matter (news vs. funny videos)?\n- Is it better to take one long break or several short ones?\n- Does breathing really help in 60 seconds, or do you need 5 minutes?\n- How do I know if a break actually worked?\n\n## SOURCES\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/ | \"Give me a break!\" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance (Albulescu et al.) | PLOS ONE / PMC | 2022 | Defines micro-breaks as \"short discontinuities in one's tasks of no longer than 10 minutes.\" 19 records, 22 samples, N=2,335 (11 student, 10 employee samples; mean age ~31). Vigor d=.36 [.16, .55], k=9, n=913, p<.001. Fatigue d=.35 [.19, .50], k=9, n=803, p<.001. Both are small effects. Performance d=.16, k=15, n=1,132, p=.116 (not significant); significant only for less cognitively demanding tasks. Longer breaks predicted larger performance gains (b=.07, p=.006), but break length did NOT moderate vigor or fatigue. Breaks studied ranged from ~8 s to 10 min and included relaxation (6 studies), physical (6), cognitive such as movie clips (5), and combined (5). Phone use was not studied. Limits: only 4 of 22 studies were low risk of bias, all well-being outcomes were self-report, only 2 studies had follow-up, and performance results were highly heterogeneous (I²≈59%).\n\nhttps://www.rutgers.edu/news/need-mental-break-avoid-your-cell-phone-rutgers-researchers-say | Need a mental break? Avoid your cell phone, Rutgers researchers say | Rutgers University | 2019 | Kang & Kurtzberg, Journal of Behavioral Addictions. 414 undergraduates solved 20 word puzzles. Halfway through, they took a break on a phone, paper or computer (choosing 3 items to buy within a budget and writing reasons), or took no break. Phone-break participants took 19% longer on the rest of the task and solved 22% fewer problems than the other break conditions combined. They showed the highest mental depletion. Their efficiency and speed were similar to the no-break group. Caveat: the break was a shopping task on a phone, not feed scrolling, and the sample was students in a lab.\n\nhttps://pubmed.ncbi.nlm.nih.gov/31418586/ | Reach for your cell phone at your own risk: The cognitive costs of media choice for breaks | Journal of Behavioral Addictions / PubMed | 2019 | Primary record for the Rutgers study above. It appeared in results, but the PubMed page was blocked when fetched, so cite the Rutgers page for numbers.\n\nhttps://www.bps.org.uk/research-digest/put-it-away-spending-work-breaks-your-smartphone-not-rejuvenating | Put it away: spending work breaks on your smartphone is not rejuvenating | British Psychological Society Research Digest | 2016 | Rhee & Kim, Computers in Human Behavior 57:160-167. 425 South Korean employees surveyed at the end of one workday. Phone users reported about as much psychological detachment at lunch as those who chatted or walked. Phone use at lunch was linked to higher afternoon emotional exhaustion. Among phone-free participants, more detachment predicted fewer negative feelings, but heavily distracted phone users did not get that benefit. Caveats: correlational, single day, and reverse causation is possible (exhausted people may reach for phones). Suggested reasons: neck strain, dry eyes, and swapping work tasks for other fatiguing ones.\n\nhttps://www.psychologicalscience.org/news/minds-business/why-you-should-break-up-with-your-smartphone-during-lunch-breaks.html | Why you should break up with your smartphone during lunch breaks | Association for Psychological Science | 2016 | Secondary summary of Rhee & Kim (\"over 400\" workers): smartphone users \"did not receive a bump in mood after their break.\" Use it as a backup to BPS only.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8513826/ | Brief exposure to social media during the COVID-19 pandemic: Doom-scrolling has negative emotional consequences, but kindness-scrolling does not (Buchanan, Aknin, Lotun, Sandstrom) | PLOS ONE / PMC | 2021 | Randomized. Study 1: n=299 analyzed, ≥2 minutes of a live Twitter feed. Study 2: n=603 analyzed, a 4 to 4.5 minute YouTube reaction video. COVID-news exposure lowered positive affect versus a no-information control (Study 1: 2.38 vs 2.74, d=0.42; Study 2: 2.26 vs 2.59, d=0.40) and lowered optimism in Study 2. COVID-kindness content did NOT produce the drop. Limits: mostly young, white, female sample (Study 1 was 74% female), live feeds varied, and effects were measured immediately only. Key quotable point: what you scroll matters, not just that you scrolled.\n\nhttps://essex.ac.uk/news/2021/10/15/just-two-minutes-of-doom-and-gloom-on-social-media-can-drag-us-down | Just two minutes of doom and gloom on social media can drag us down | University of Essex | 2021 | Press release for Buchanan et al. Lead author's framing: the problem is not simply time on social media but the consumption of bad news.\n\nhttps://www.nature.com/articles/s41598-024-72825-x | The impact of hedonic social media use during microbreaks on employee resources recovery (Grobelny et al.) | Scientific Reports | 2024 | Pre-registered mixed-method experiment with 308 employees after clerical tasks. Microbreaks of hedonic social media (algorithmic short videos) gave \"partial resource replenishment but do not provide full recovery,\" supporting psychological detachment but falling short on fatigue. Brief nature exposure was more restorative. The full text was paywalled when fetched, so break duration and effect sizes are unverified. PubMed mirror: https://pubmed.ncbi.nlm.nih.gov/39284901/ (Sci Rep 2024;14:21603).\n\nhttps://onlinelibrary.wiley.com/doi/abs/10.1002/job.2109 | Micro-break activities at work to recover from daily work demands (Kim, Park, Niu) | Journal of Organizational Behavior | 2017 | Daily-diary study of employees. Relaxation and social micro-breaks reduced the effect of work demands on end-of-day negative affect. Nutrition intake had no overall effect (post hoc: caffeine did). Cognitive micro-break activities (e.g., reading, checking news or email) made the effect worse, contrary to the authors' hypothesis. The sample size was not retrieved, so don't state one.\n\nhttps://www.ltl.org.uk/wp-content/uploads/2019/02/40-second-green-roof-views-sustain-attention.pdf | 40-second green roof views sustain attention: The role of micro-breaks in attention restoration (Lee et al.) | Journal of Environmental Psychology 42:182-189 | 2015 | 150 university students were randomized to a 40-second view of a flowering green roof or a concrete roof midway through a sustained-attention task. The green-roof group made significantly fewer omission errors and responded more consistently afterward. Shows that even a sub-minute, low-stimulation break can measurably help. Limit: simulated images, students.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9873947 | Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.) | Cell Reports Medicine / PMC | 2023 | Remote RCT over 28 days with 108 enrolled: 30 cyclic sighing, 21 box breathing, 33 cyclic hyperventilation with retention, 24 mindfulness meditation. 5 minutes a day. Cyclic sighing method: a slow inhale, a second shorter inhale to fill the lungs, then a slow full exhale (nose in, mouth out ideally), repeated. Daily positive-affect gain was +1.89 for cyclic sighing (p=0.025) vs +1.22 for mindfulness (p=0.06), and the benefit grew with consecutive days. Breathwork reduced respiratory rate more than mindfulness (p<0.05). No significant changes in HRV, resting HR or sleep. Negative affect and anxiety improved in all groups with no between-group difference. Limits: exploratory, registered retrospectively, remote, self-reported adherence, 4 weeks, small subgroups. Excluded: heart disease, glaucoma, seizure history, pregnancy, psychosis, bipolar disorder, suicidality, substance use disorder. Note: it tested 5 minutes daily, not a single 60-second reset.\n\nhttps://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html | Cyclic sighing can help breathe away anxiety | Stanford Medicine | 2023 | Plain-language summary of Balban et al. Describes cyclic sighing as an exhale-emphasized practice; Spiegel recommends about 5 minutes. Note that a co-author (Huberman) is a high-profile promoter, so keep claims modest.\n\nhttps://eprints.bournemouth.ac.uk/38169/ | Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis (Laborde et al.) | Neuroscience & Biobehavioral Reviews 138:104711 | 2022 | 223 studies included out of 1,842 abstracts screened (172 measured during breathing, 16 immediately after one session, 49 after multi-session interventions). Voluntary slow breathing increased vagally mediated HRV at all three time points: during the session, right after a single session, and after training. The authors call it low-tech and low-cost \"with few adverse effects expected.\" This supports a single short session shifting physiology in the moment. Effect sizes were not retrieved.\n\nhttps://www.washington.edu/drs/academic-skills/working-effectively/taking-effective-breaks/ | Taking effective breaks | University of Washington Disability Resources for Students | n.d. | Advises choosing breaks that are \"restful but easy to end.\" Avoid emotionally charged activities and \"activities engineered to keep you engaged like social media.\" Five minutes or less is unlikely to kill momentum. Keep a record of how different breaks make you feel. That last point supports our self-check.\n\n**Not cited (unverified):** The Yahoo piece mentions a 2026 null result (Yildirim & Rummel) finding smartphone breaks no worse than sitting quietly on performance and mind-wandering, with better mood after the smartphone break. It did not appear as a primary URL in my searches. Do not cite it, but it reinforces that our framing should be \"it depends on how you feel,\" not \"phones are bad.\"\n\n## SAFETY\n\n- **Slow 4-6 breathing:** low risk. Laborde 2022 expects \"few adverse effects.\" Still tell readers to breathe gently rather than force big breaths, and to return to normal breathing if they feel dizzy, lightheaded or tingly.\n- **Physiological or cyclic sigh:** the double inhale can cause lightheadedness if done fast or for many rounds back-to-back. Suggest 2 to 3 sighs in the 60-second script, slow exhales, and stop if dizzy. Balban excluded people with heart disease, glaucoma, seizure history and pregnancy, so the safety evidence doesn't cover those groups. Advise checking with a clinician if any of these apply.\n- **No breath holds or fast breathing in this article.** Avoid cyclic hyperventilation entirely. Box breathing holds are optional. People with a history of panic, fainting, heart or lung conditions, or pregnancy should skip holds and fast breathing.\n- **Claims:** breathing and micro-breaks \"may help you feel calmer\" or \"may reduce fatigue.\" Never say they \"treat\" stress, anxiety or burnout. The evidence shows small effects, mostly self-report and short-term.\n- **Escalation:** persistent exhaustion, anxiety, low mood or sleep problems warrant a doctor or mental health professional. If someone may be in crisis, point to local emergency services or 988 (US Suicide & Crisis Lifeline).\n- **Workplace note:** don't frame advice as \"lock your phone.\" Some roles need people to stay reachable, so the reset should be short and always escapable.\n\nSources:\n- [PMC9432722, Albulescu 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/)\n- [Rutgers news 2019](https://www.rutgers.edu/news/need-mental-break-avoid-your-cell-phone-rutgers-researchers-say)\n- [PubMed 31418586](https://pubmed.ncbi.nlm.nih.gov/31418586/)\n- [BPS Research Digest](https://www.bps.org.uk/research-digest/put-it-away-spending-work-breaks-your-smartphone-not-rejuvenating)\n- [APS](https://www.psychologicalscience.org/news/minds-business/why-you-should-break-up-with-your-smartphone-during-lunch-breaks.html)\n- [PMC8513826, Buchanan 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8513826/)\n- [University of Essex](https://essex.ac.uk/news/2021/10/15/just-two-minutes-of-doom-and-gloom-on-social-media-can-drag-us-down)\n- [Scientific Reports 2024](https://www.nature.com/articles/s41598-024-72825-x)\n- [PubMed 39284901](https://pubmed.ncbi.nlm.nih.gov/39284901/)\n- [Kim, Park, Niu 2017](https://onlinelibrary.wiley.com/doi/abs/10.1002/job.2109)\n- [Lee 2015 PDF](https://www.ltl.org.uk/wp-content/uploads/2019/02/40-second-green-roof-views-sustain-attention.pdf)\n- [PMC9873947, Balban 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947)\n- [Stanford Medicine](https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html)\n- [Laborde 2022 (Bournemouth eprints)](https://eprints.bournemouth.ac.uk/38169/)\n- [UW Taking effective breaks](https://www.washington.edu/drs/academic-skills/working-effectively/taking-effective-breaks/)\n- [Yahoo Lifestyle](https://www.yahoo.com/lifestyle/articles/breaks-never-leave-rested-psychology-070405916.html)\n- [pause-moment.com](https://pause-moment.com/for/moments/how-to-stop-scrolling-on-work-breaks/)\n- [Reddit r/GetStudying thread](https://lr.eu.psf.lt/r/GetStudying/comments/1ffv8n1/is_scrolling_really_such_a_bad_way_to_rest_in)"
+}
