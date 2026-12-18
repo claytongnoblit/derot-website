@@ -1,0 +1,271 @@
+{
+  "title_options": [
+    "Why do I keep checking my phone? The loop, the itch, and a 30-second reset",
+    "Why do I keep checking my phone? It's usually a feeling, not a flaw",
+    "Why you keep checking your phone (and what to do mid-check instead)"
+  ],
+  "search_intent": "Informational explainer with a practical tail. The searcher has noticed they pick up their phone over and over, often without meaning to, and wants to know why. They also want something they can do about it that doesn't shame them or ask them to quit. A secondary intent is \"how to stop checking my phone for texts\" while waiting for a reply.",
+  "serp_summary": "The top results are health-system blogs (Banner Health on the habit loop), psychology blogs (Rosen 2015, which uses addiction vs obsession framing), news explainers (TIME 2024/2026, the strongest result, with heavy expert quotes and restriction-based tips; KQED on variable rewards) and research pages (LSE/Heitmayer: 89% of checks are self-initiated). Below them sit addiction-framed pages from WebMD, Healthline, Talkspace and YourTango. The winning format is an 800-1,500 word explainer with H2s on why it happens, whether it's bad and how to stop, ending in a tips list. The texts variant gets logistics: mute alerts, auto-replies, phone in another room. No ranking page offers a body-based technique for the moment the urge is already happening, and none cites Dora 2021, which found boredom went up after phone use.",
+  "gaps": [
+    "Most results frame checking as addiction or a willpower failure. We frame it as the body reaching for quick relief from a restless, unfinished or wound-up feeling.",
+    "No result explains why a check leaves you more scattered rather than calmer. Dora 2021 found boredom rose after phone use, against the authors' own prediction.",
+    "Most tips are restrictions or environment changes. Nobody gives a 30-second technique for mid-check.",
+    "'Turn off notifications' is weak advice when 89% of interactions are self-initiated (Heitmayer). Few pages say so.",
+    "Variable-reward claims often lean on dopamine hype. We can use Oulasvirta's habit experiment and Lindström's reward-learning data, stated honestly and with no dopamine claims.",
+    "The 'waiting for a reply' version is treated as logistics, not as the felt open loop it is.",
+    "TIME notes in passing that guilt backfires. We can develop that into state-over-quantity framing."
+  ],
+  "outline": [
+    {
+      "h2": "Why do I keep checking my phone? The short answer",
+      "points": [
+        "Write a 40-60 word answer-first paragraph that includes the primary keyword. Most checks are self-started and brief. They tend to be the body reaching for quick relief from boredom, fatigue, restlessness or an unfinished feeling, inside a habit loop that apps reward unpredictably.",
+        "Say early that this is common, not a character flaw. KQED notes frequent checking is not considered a disorder.",
+        "Show we read the evidence: Andrews 2015 found people made about 85 uses a day against their own estimate of 37, and 55% of uses lasted under 30 seconds. The count matters less than how each check leaves you feeling."
+      ]
+    },
+    {
+      "h2": "Most checks start with you, not a notification",
+      "points": [
+        "Heitmayer/LSE: 89% of interactions were user-initiated and 11% were prompted by a notification. About a quarter were glances at a locked screen.",
+        "Checks clustered at task switches, during stressful work and in dull moments like commuting. Participants often couldn't say why they picked up the phone.",
+        "Ward in TIME (verbatim only): often 'not even an urge.'",
+        "Takeaway: notification settings help a little, but the urge mostly comes from how you feel at that moment."
+      ]
+    },
+    {
+      "h2": "The checking loop: cue, small uncertain reward, brief relief",
+      "points": [
+        "Oulasvirta: a checking habit is a brief, repetitive look at changing content, typically under 30 seconds and one app. Quick informational rewards created new checking habits in a field experiment. Users felt the habit 'more as an annoyance than an addiction.'",
+        "Variable rewards: sometimes there's something new, often there isn't (KQED's 'a brilliant email might have just come in').",
+        "Lindström 2021: over 1 million posts showed reward-learning patterns, with posting following likes, plus a causal experiment (n=176). Say clearly that this study is about posting for likes, used to show that feeds run on unpredictable social rewards.",
+        "No dopamine claims."
+      ]
+    },
+    {
+      "h2": "Why checking can leave you more wound up, not calmer",
+      "points": [
+        "Dora 2021: boredom (1.43x odds) and fatigue (1.36x) made phone use more likely, so checking works as a reach for relief.",
+        "After phone use, boredom went up rather than down (+1.32 points). This was observational with small effects, and the opposite of the authors' prediction.",
+        "Kushlev 2016: in a week with alerts on, people reported more inattention and hyperactivity, including restlessness. Include his disclaimer that phones don't cause ADHD.",
+        "Describe the felt version: jaw set, shoulders up, vaguely wired. Link /blog/why-does-scrolling-make-me-anxious/."
+      ]
+    },
+    {
+      "h2": "Is constantly checking your phone a sign of anxiety, or just a habit?",
+      "points": [
+        "It can be both. Checking often relieves a small itch of uncertainty. Rosen's anxiety-relief frame is opinion, and his 75/25 split is a self-estimate, not data.",
+        "Don't diagnose. If checking hurts sleep, work or relationships, or comes with persistent anxiety or low mood, talk to a doctor or therapist.",
+        "Guilt makes it worse: Heitmayer's 'adds insult to injury.' Link /blog/screen-time-guilt/."
+      ]
+    },
+    {
+      "h2": "A 30-second reset to use mid-check",
+      "points": [
+        "Step 1: notice the feeling that sent you here (restless, unfinished, wired) and name it in one word.",
+        "Step 2: take three breaths, in through the nose for 4 and out slowly for 6, at a comfortable volume.",
+        "Step 3: decide on purpose whether to keep scrolling, put the phone down, or do the one thing you came for.",
+        "Why a longer exhale: inhale 4 plus exhale 6 is about 6 breaths a minute. Slow-paced breathing showed immediate effects on HRV and blood pressure in a meta-analysis (Shao 2024; verify the SMDs first). Balban 2023 found exhale-focused breathing improved mood. Link /blog/parasympathetic-breathing/ and the calm 4-6 breathing tool.",
+        "Be honest: no study tests three breaths specifically. Treat it as a pause to notice and choose, and expect any physiological benefit to be modest.",
+        "Common mistakes: forcing big breaths, treating it as a punishment, doing it while driving.",
+        "One gentle DeRot mention: it pauses your apps while you reset with a few calming breaths, meeting you mid-scroll (pre-launch)."
+      ]
+    },
+    {
+      "h2": "How to stop checking your phone for texts when you're waiting for a reply",
+      "points": [
+        "Write from experience: a pending reply is an open loop, and checking briefly soothes the 'unfinished' feeling.",
+        "Script: notice the unfinished feeling, take a longer exhale, then pick a deliberate check time (for example after this task) rather than glancing again.",
+        "No numeric claims, because the notes found no study on this.",
+        "Safety caveat: if the worry is about someone's safety, it's a real concern. Act on it."
+      ]
+    },
+    {
+      "h2": "Using your phone on purpose without quitting it",
+      "points": [
+        "State over quantity: aim to come away feeling okay rather than hitting a lower minute count.",
+        "Advise against going cold turkey (TIME).",
+        "Small moves: notice how different apps leave you feeling, and keep the 30-second reset for task switches and dull moments.",
+        "Link /blog/healthy-relationship-with-phone/."
+      ]
+    }
+  ],
+  "questions": [
+    "Why do I keep checking my phone for no reason?",
+    "Is constantly checking your phone a sign of anxiety?",
+    "Is checking your phone a lot an addiction?",
+    "How many times a day does the average person check their phone?",
+    "Does turning off notifications stop you checking your phone?",
+    "Why do I check my phone when I'm bored or tired?",
+    "Why does checking my phone make me feel worse instead of better?"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/4625000/",
+      "title": "Beyond Self-Report: Tools to Compare Estimated and Real-World Smartphone Use",
+      "publisher": "PLOS ONE",
+      "year": "2015",
+      "key_findings": "23 participants logged for two weeks. Mean 84.68 uses a day against an estimated 37.20, and estimates didn't correlate with actual use (r=.11). 55% of uses lasted under 30 seconds. Mean 5.05 hours a day. Small, young sample."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.lse.ac.uk/research/research-for-the-world/health/screen-time-why-we-cant-stop-checking-our-phones",
+      "title": "Screen time: why we can't stop checking our phones",
+      "publisher": "London School of Economics",
+      "year": "2022",
+      "key_findings": "37 participants aged 21-29 wore camera glasses. 89% of interactions were user-initiated and 11% notification-prompted. About a quarter were locked-screen glances. Checks clustered at task switches, during stressful work and in dull moments. Participants often couldn't say why they picked up the phone."
+    },
+    {
+      "id": "S3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8261226",
+      "title": "Fatigue, boredom and objectively measured smartphone use at work",
+      "publisher": "Royal Society Open Science",
+      "year": "2021",
+      "key_findings": "83 PhD candidates. Higher boredom raised the odds of phone use (OR 1.43) and so did fatigue (OR 1.36). Boredom was higher after phone use (+1.32 points; about 80 seconds more use, +3.94), the opposite of the authors' prediction. Observational with small effects."
+    },
+    {
+      "id": "S4",
+      "url": "https://sciencedaily.com/releases/2011/07/110725101222.htm",
+      "title": "Study exposes habit formation in smartphone users (Oulasvirta et al.)",
+      "publisher": "ScienceDaily / Helsinki Institute for IT",
+      "year": "2011",
+      "key_findings": "A checking habit is a brief, repetitive look at dynamic content, typically under 30 seconds and one app. Checks are tied to contexts like boredom and commuting. Quick informational rewards created checking habits in a field experiment. Users felt the habit 'more as an annoyance than an addiction.' Sample size unverified."
+    },
+    {
+      "id": "S5",
+      "url": "https://archive.news.virginia.edu/content/study-smartphone-alerts-increase-inattention-and-hyperactivity/",
+      "title": "Study: Smartphone Alerts Increase Inattention and Hyperactivity",
+      "publisher": "University of Virginia",
+      "year": "2016",
+      "key_findings": "Two-week crossover with 221 students. In the alerts-on week, people reported more inattention and hyperactivity, including restlessness. Per Kushlev, the findings don't show that phones cause ADHD."
+    },
+    {
+      "id": "S6",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7910435",
+      "title": "A computational reward learning account of social media engagement",
+      "publisher": "Nature Communications",
+      "year": "2021",
+      "key_findings": "Over 1 million posts from 4,000+ users followed reward-learning patterns, with posting rising after many likes. An online experiment (n=176) showed social rewards causally shape behavior. The study is about posting, not checking."
+    },
+    {
+      "id": "S7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "publisher": "Cell Reports Medicine",
+      "year": "2023",
+      "key_findings": "RCT with 108 people, 5 minutes a day for 28 days. Exhale-focused cyclic sighing improved positive affect more than mindfulness. All groups reduced state anxiety with no significant difference between groups. HRV didn't change. About 10% reported negative experiences. Exploratory, mostly students."
+    },
+    {
+      "id": "S8",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "title": "Cyclic sighing can help breathe away anxiety",
+      "publisher": "Stanford Medicine",
+      "year": "2023",
+      "key_findings": "Plain-language summary of Balban. Positive affect rose 1.91 vs 1.22 points (PANAS), and slower breathing correlated with bigger mood gains. The authors call it preliminary."
+    },
+    {
+      "id": "S9",
+      "url": "https://link.springer.com/article/10.1007/s12671-023-02294-2",
+      "title": "The effect of slow-paced breathing on cardiovascular and emotion functions: a meta-analysis",
+      "publisher": "Mindfulness (Springer)",
+      "year": "2024",
+      "key_findings": "31 studies, n=1,133. Slow-paced breathing (about 6 breaths a minute) showed immediate effects lowering systolic blood pressure and raising HRV. Exact SMDs come from a snippet and need verifying."
+    },
+    {
+      "id": "S10",
+      "url": "https://time.com/7023739/how-to-stop-checking-your-phone",
+      "title": "How to Stop Checking Your Phone Every 10 Seconds",
+      "publisher": "TIME",
+      "year": "2024 (updated 2026)",
+      "key_findings": "Ward: many checks are 'not even an urge.' Heitmayer: guilt 'adds insult to injury.' Gallup 2022: about 60% of US adults say they use their phone 'too much.' Advises against quitting cold turkey."
+    },
+    {
+      "id": "S11",
+      "url": "https://www.psychologytoday.com/us/blog/rewired-the-psychology-of-technology/201507/this-is-the-real-reason-you-cant-stop-checking",
+      "title": "This Is the Real Reason You Can't Stop Checking",
+      "publisher": "Psychology Today",
+      "year": "2015",
+      "key_findings": "Cites Gallup 2015 (n=15,747): 41% check a few times an hour and 11% every few minutes. Opinion piece framing checking as anxiety relief."
+    },
+    {
+      "id": "S12",
+      "url": "https://www.kqed.org/futureofyou/333254/why-we-compulsively-check-our-phones",
+      "title": "Why we compulsively check our phones",
+      "publisher": "KQED",
+      "year": "n.d.",
+      "key_findings": "Repeated checking 'is not considered a disorder.' Explains variable rewards ('a brilliant email might have just come in')."
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "Participants used their phones a mean of 84.68 times a day but estimated 37.20, and 55% of uses lasted under 30 seconds.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "89% of smartphone interactions were user-initiated and only 11% were prompted by a notification. About a quarter were glances at a locked screen.",
+      "source_id": "S2"
+    },
+    {
+      "fact": "Checks were more likely at task switches, during stressful work and in dull moments like commuting. People often couldn't say why they had picked up the phone.",
+      "source_id": "S2"
+    },
+    {
+      "fact": "A half-SD rise in boredom raised the odds of phone use 1.43x, and fatigue raised them 1.36x.",
+      "source_id": "S3"
+    },
+    {
+      "fact": "Phone use was followed by higher boredom (+1.32 points), the opposite of what the authors predicted. The data are observational and the effects small.",
+      "source_id": "S3"
+    },
+    {
+      "fact": "A typical checking session lasts under 30 seconds. Quickly accessible informational rewards created checking habits, which users felt 'more as an annoyance than an addiction.'",
+      "source_id": "S4"
+    },
+    {
+      "fact": "In a two-week crossover with 221 students, the alerts-on week brought more self-reported inattention and hyperactivity. The findings don't show that phones cause ADHD.",
+      "source_id": "S5"
+    },
+    {
+      "fact": "Over 1 million social media posts followed reward-learning patterns, and an experiment (n=176) showed that social rewards causally shape posting.",
+      "source_id": "S6"
+    },
+    {
+      "fact": "In a 108-person RCT, 5 minutes a day of exhale-focused cyclic sighing improved positive affect more than mindfulness. All groups reduced state anxiety.",
+      "source_id": "S7"
+    },
+    {
+      "fact": "Positive affect rose 1.91 points with breathing vs 1.22 with mindfulness. The study is described as preliminary.",
+      "source_id": "S8"
+    },
+    {
+      "fact": "A meta-analysis of 31 studies (n=1,133) found slow-paced breathing at about 6 breaths a minute had immediate effects on blood pressure and HRV.",
+      "source_id": "S9"
+    },
+    {
+      "fact": "Heitmayer says guilt about phone use 'adds insult to injury.'",
+      "source_id": "S10"
+    },
+    {
+      "fact": "Gallup 2015 (n=15,747): 41% of smartphone users check a few times an hour and 11% every few minutes.",
+      "source_id": "S11"
+    },
+    {
+      "fact": "Repeated phone checking 'is not considered a disorder.'",
+      "source_id": "S12"
+    }
+  ],
+  "safety_notes": [
+    "Breathe at a comfortable volume and don't force big breaths. Stop and breathe normally if you feel dizzy, lightheaded or tingly.",
+    "People with heart or lung conditions, people who are pregnant, and anyone with a history of fainting or panic should go gently and shorten the counts. If paced breathing raises anxiety, just lengthen the exhale slightly.",
+    "About 10% of participants in the Balban study reported negative experiences with breathwork, so say it doesn't suit everyone.",
+    "Claims stay proportional: breathing 'can help you feel calmer' or 'may reduce stress.' Never say it cures or treats anything. Include the Kushlev disclaimer about ADHD.",
+    "Never diagnose or use addiction language. If checking hurts sleep, work or relationships, or comes with persistent anxiety or low mood, suggest a doctor or therapist.",
+    "If a reader feels in crisis, point to local emergency services or 988 in the US.",
+    "Don't use the phone at all while driving or crossing a street, and don't do the breathing with eyes closed in those moments.",
+    "If waiting for a reply involves a real safety concern, take appropriate action. That isn't a habit problem."
+  ],
+  "word_count_target": 1700,
+  "dropped_sources": [],
+  "research_notes": "# Research notes: \"why do i keep checking my phone\"\n\n## SERP ANALYSIS\n\n**What ranks (US, Dec 2026):** health-system blogs, psychology blogs, news explainers and some listicles.\n\n- **Banner Health, \"Why you keep checking your phone\"** ([link](https://www.bannerhealth.com/healthcareblog/teach-me/why-you-keep-checking-your-phone)). A health-system explainer. The search summary says it covers the habit loop (a cue, a quick action, and a reward such as \"distraction, relief or new information\") and closes with a \"pause and ask what you need\" list (a break, connection, rest, movement, food, water, a next step). I couldn't open the page itself (fetch error), so I only know it from the snippet. It ranks for both the primary keyword and the \"texts\" variant.\n- **Psychology Today, Larry Rosen, 2015** ([link](https://www.psychologytoday.com/us/blog/rewired-the-psychology-of-technology/201507/this-is-the-real-reason-you-cant-stop-checking)). His frame is \"addiction (pleasure) vs obsession (anxiety relief)\". He guesses that about 75% of his own checks are for anxiety reduction and 25% for pleasure. That is his own guess, not data. He cites a 2015 Gallup poll of 15,747 smartphone users: 41% check a few times an hour and 11% every few minutes. The piece is dated, opinion-led and uses addiction language.\n- **TIME, Jamie Ducharme, \"How to Stop Checking Your Phone Every 10 Seconds\"** (Sept 2024, updated Feb 2026) ([link](https://time.com/7023739/how-to-stop-checking-your-phone)). This is the strongest competitor. It quotes four researchers (Ward, Heitmayer, Melumad, Tam) and calls phones \"adult pacifiers\" and a \"supernormal stimulus.\" It notes that guilt \"adds insult to injury\" and says not to quit cold turkey. Its tips are restriction-based: time away from the phone, keep it out of reach, notice how different uses feel. It has no in-the-moment body technique.\n- **KQED, \"Why we compulsively check our phones\"** ([link](https://www.kqed.org/futureofyou/333254/why-we-compulsively-check-our-phones)). Covers variable rewards (\"a brilliant email might have just come in\") and anxiety relief. It says repeated checking \"is not considered a disorder.\"\n- **LSE Research for the World** ([link](https://www.lse.ac.uk/research/research-for-the-world/health/screen-time-why-we-cant-stop-checking-our-phones)). Heitmayer's camera-glasses study (details under SOURCES). It is research-led, but it offers no practical steps.\n- **Addiction-framed pages:** WebMD \"Addicted to Your Smartphone?\" ([link](https://www.webmd.com/balance/features/cm/addicted-your-smartphone-what-to-do?print=true)), Psychology Today \"why you're addicted to your phone and how to fix it\" ([link](https://psychologytoday.com/us/blog/mindfulness-insights/202005/why-youre-addicted-your-phone-and-how-fix-it)), YourTango ([link](https://www.yourtango.com/2018319757/why-so-many-teens-adults-may-have-cell-phone-addiction)), Healthline \"kick the habit\" ([link](https://www.healthline.com/health-news/compulsive-about-checking-your-smartphone-heres-how-to-kick-the-habit)) and Talkspace ([link](https://www.talkspace.com/blog/why-reach-for-phone-constantly/)).\n- **Pages for \"how to stop checking your phone for texts\":** NPR \"5 ways to resist the urge\" (Mar 2026, [link](https://www.npr.org/2026/03/12/nx-s1-5743973/5-ways-resist-urge-keep-looking-at-your-phone), page timed out so I couldn't read it), Readdle ([link](https://readdle.com/blog/stop-checking-your-phone)), BBC Science Focus ([link](https://www.sciencefocus.com/science/i-cant-stop-checking-my-phone-what-can-i-do-to-lessen-its-grip-on-me/)) and Barking Up the Wrong Tree ([link](https://bakadesuyo.com/2017/03/how-to-stop-checking-your-phone/)). Their advice repeats: mute alerts, check at set times, auto-replies, phone in another room.\n- **An outlier worth knowing:** a UX Planet essay, \"Turning my notifications off made me check my phone more often\" ([link](https://uxplanet.org/turning-my-notifications-off-made-me-check-my-phone-more-often-d2b791597be8)). It is one person's experience, but it matches the LSE finding that most checks aren't prompted by an alert.\n\n**Format that wins:** an explainer with H2s (\"why it happens\", \"is it bad\", \"how to stop\"), 800 to 1,500 words, and a bulleted tips list at the end. Top results are expert-quote-heavy (TIME) or habit-loop-heavy (Banner).\n\n**What they do well:** they name the habit loop, they cite the finding that 89% of checks are self-initiated, and some note that guilt backfires (TIME).\n\n**What they miss or get wrong:**\n- Almost all of them frame checking as addiction or a willpower problem. That language puts off our reader.\n- The tips are about restriction or the environment (notifications, distance, schedules). Nobody gives a body-based alternative for the moment the urge is already there, mid-check.\n- Nobody explains why each check leaves you more scattered instead of calmer. Dora et al. 2021 (below) found that boredom *went up* after phone use, which is exactly our angle, and none of the ranking pages cite it.\n- \"Turn off notifications\" is weak advice when 89% of pickups are self-initiated (Heitmayer). Only the UX Planet outlier touches on this.\n- Variable-reward claims are usually asserted without primary evidence, or with dopamine hype.\n- The \"waiting for a text\" version is covered with logistics (auto-replies), not the felt experience of an open loop.\n\n## GAPS AND ANGLE\n\n1. **State over count.** Andrews 2015 found people made about 85 pickups a day (more than double their own estimate of 37), and 55% of those lasted under 30 seconds. The count is less interesting than what each micro-check does to how you feel. Lead with the feeling: restless, unfinished, wound up.\n2. **Checking as a reach for relief.** Boredom and fatigue make a pickup more likely (Dora 2021: odds ratios 1.43 and 1.36). Checks cluster at task switches, stressful work and dull moments (Heitmayer). This supports \"the body looking for quick relief.\"\n3. **Why the relief doesn't last.** In Dora 2021, phone use was followed by *higher* boredom (+1.32 points, and +3.94 points for about 80 seconds more use). The effects were small and observational. Kushlev 2016 found that a week with alerts on brought more self-reported inattention and hyperactivity, including restlessness. Together these support \"a little more keyed up after the feed.\" Keep the wording proportional: \"small studies suggest\", not \"proves.\"\n4. **The loop and variable rewards, stated honestly.** Oulasvirta's field experiment showed that quick, informational rewards create checking habits. Lindström 2021 showed reward-learning patterns in more than 1 million social posts, with a causal experiment (n=176). Be clear that Lindström is about posting for likes, not checking itself, and use it to illustrate that the feeds run on unpredictable social rewards. Avoid dopamine claims, because no source in the brief measures dopamine.\n5. **Information gain: the 30-second mid-check script.** Notice the urge or restlessness, take three breaths (in for 4, out for 6), then decide on purpose. Be honest about the evidence: slow, exhale-emphasized breathing has some support (Balban 2023: 5 minutes a day for a month; the Shao 2024 meta-analysis found immediate effects of slow-paced breathing). No study tests three breaths in 30 seconds. Present it as a short pause that helps you notice and choose. Any physiological benefit may be modest.\n6. **Notifications aren't the whole story.** 89% of checks are self-initiated, so the urge comes from you, not the phone. That's why a felt-state tool helps where notification settings fall short. DeRot can be mentioned gently here: it meets you mid-scroll.\n7. **Guilt makes it worse.** Heitmayer in TIME: guilt \"adds insult to injury.\" Link /blog/screen-time-guilt/.\n8. **Waiting for a reply as an open loop.** No study I found looks at this directly. Write it from experience and keep numeric claims out. The script still fits: notice the \"unfinished\" feeling, breathe out longer, pick a deliberate check time.\n\n**Internal links:** /blog/screen-time-guilt/ (guilt section), /blog/healthy-relationship-with-phone/ (intentional phone use), /blog/parasympathetic-breathing/ (why a longer exhale), /blog/why-does-scrolling-make-me-anxious/ (the post-feed wired feeling), and the calm 4-6 breathing tool in /tools/.\n\n## QUESTIONS (People Also Ask, forums)\n\n- Why do I keep checking my phone for no reason?\n- Is constantly checking your phone a sign of anxiety?\n- Is checking your phone a lot an addiction? (KQED: it \"is not considered a disorder.\" Don't diagnose.)\n- How many times a day does the average person check their phone?\n- How do I stop checking my phone for texts when I'm waiting for a reply?\n- Does turning off notifications stop you checking your phone?\n- Why do I check my phone when I'm bored or tired?\n- Why does checking my phone make me feel worse instead of better?\n- How do I use my phone more intentionally without deleting apps?\n\n## SOURCES\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/4625000/ | Beyond Self-Report: Tools to Compare Estimated and Real-World Smartphone Use (Andrews, Ellis, Shaw, Piwek) | PLOS ONE | 2015 | 23 analyzed participants, two weeks of logging. Mean 84.68 phone uses a day (SD 55.23) and 5.05 hours a day. 55% of uses lasted under 30 seconds. People estimated 37.20 uses a day and their estimates didn't correlate with actual use (r=.11). Duration estimates were closer (4.12 vs 5.05 hours). Small, young sample.\n\nhttps://www.lse.ac.uk/research/research-for-the-world/health/screen-time-why-we-cant-stop-checking-our-phones | Screen time: why we can't stop checking our phones (Heitmayer) | London School of Economics | 2022 | 37 participants aged 21 to 29 wore camera glasses, giving over 200 hours of video. 89% of smartphone interactions were user-initiated and 11% were prompted by a notification. About a quarter were glances at a locked screen to check for notifications. Checks were more likely at task switches, during stressful work, and in dull moments like commuting. Participants often couldn't say why they had picked up the phone.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8261226 | Fatigue, boredom and objectively measured smartphone use at work (Dora, van Hooff, Geurts, Kompier, Bijleveld) | Royal Society Open Science | 2021 | 83 PhD candidates, 3 workdays each, 1,724 hourly reports plus app logs. A half-SD rise in boredom gave 1.43x odds of phone use (95% CI 1.09 to 1.92); for fatigue, 1.36x (1.02 to 1.82). Phone use was followed by higher boredom (+1.32 points, CI 0.39 to 2.23), and about 80 seconds more use by +3.94 points (CI 2.09 to 6.22). This was the opposite of what the authors predicted. Observational, exploratory, small effects; recruitment stopped short of the planned 150.\n\nhttps://sciencedaily.com/releases/2011/07/110725101222.htm | Study exposes habit formation in smartphone users (Oulasvirta et al., published as \"Habits make smartphone use more pervasive\", Personal and Ubiquitous Computing 16:105-114) | ScienceDaily / Helsinki Institute for IT | 2011 (journal 2012) | Defines a \"checking habit\" as brief, repetitive inspection of dynamic content. A typical check lasts under 30 seconds and opens one app. Checks are tied to a small set of contexts, such as boredom and commuting. In a field experiment, quickly accessible informational rewards created new checking habits. Users experienced the habit \"more as an annoyance than an addiction.\" I couldn't verify the sample size, so don't cite it.\n\nhttps://archive.news.virginia.edu/content/study-smartphone-alerts-increase-inattention-and-hyperactivity/ | Study: Smartphone Alerts Increase Inattention and Hyperactivity (Kushlev, Proulx, Dunn, CHI 2016) | University of Virginia | 2016 | 221 UBC students in a two-week crossover: one week with alerts on and the phone nearby, one week with do-not-disturb on and the phone out of reach. Self-reported inattention and hyperactivity (including restlessness and fidgeting) were significantly higher with alerts on. Kushlev: the findings suggest \"neither that smartphones can cause ADHD nor that reducing smartphone notifications can treat ADHD.\"\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC7910435 | A computational reward learning account of social media engagement (Lindström et al.) | Nature Communications | 2021 | Over 1 million posts from more than 4,000 users on Instagram and three forums. Users time their posts the way reward-learning models predict, posting more after many likes and less when likes are scarce. An online experiment (n=176) confirmed that social rewards causally influence behavior. Use this to explain that unpredictable social rewards shape behavior, not checking itself.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9873947 | Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.) | Cell Reports Medicine | 2023 | Remote RCT with 108 people: 30 cyclic sighing, 21 box breathing, 33 cyclic hyperventilation with retention, 24 mindfulness. 5 minutes a day for 28 days. Exhale-focused cyclic sighing was the only single breathing group that improved positive affect significantly more than mindfulness, and its effect grew with practice. Breathwork reduced respiratory rate more than mindfulness (p<0.05). All groups reduced state anxiety, with no significant difference between groups. HRV and resting heart rate didn't change. About 10% reported negative experiences in debriefing. Mostly Stanford undergraduates; exploratory study.\n\nhttps://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html | Cyclic sighing can help breathe away anxiety | Stanford Medicine | 2023 | A plain-language summary of Balban. Positive affect rose 1.91 points on the PANAS in the breathing groups vs 1.22 with mindfulness. Slower breathing correlated with bigger mood gains. The authors call it a preliminary study. Spiegel: controlled breathing \"may have a more rapid, more direct effect on physiology than mindfulness.\" (Stanford gives 111 volunteers; the paper gives 108. Use the paper's figure.)\n\nhttps://link.springer.com/article/10.1007/s12671-023-02294-2 | The effect of slow-paced breathing on cardiovascular and emotion functions: a meta-analysis (Shao, Man, Lee) | Mindfulness (Springer) | 2024 | 31 studies, total n=1,133. Slow-paced breathing (about 6 breaths a minute) had immediate effects lowering systolic blood pressure and raising HRV: RMSSD SMD 0.37, SDNN SMD 0.77. These figures come from the search snippet only; the page wouldn't load, so check the abstract before citing exact SMDs. Good for explaining that inhale 4, exhale 6 equals 6 breaths a minute.\n\nhttps://time.com/7023739/how-to-stop-checking-your-phone | How to Stop Checking Your Phone Every 10 Seconds (Ducharme) | TIME | 2024, updated 2026 | Expert quotes: Ward says many checks are \"not even an urge. There's no intention.\" Heitmayer says guilt \"adds insult to injury.\" Gallup 2022: about 60% of US adults (80% under 30) say they use their phones \"too much.\" Advises against quitting cold turkey. Use it for secondary quotes only, verbatim.\n\nhttps://www.psychologytoday.com/us/blog/rewired-the-psychology-of-technology/201507/this-is-the-real-reason-you-cant-stop-checking | This Is the Real Reason You Can't Stop Checking (Rosen) | Psychology Today | 2015 | Gallup 2015, n=15,747: 41% check a few times an hour, 11% every few minutes (51% and 22% among 18 to 29 year olds). Frames checking as relief from anxiety or FOMO. This is opinion; his 75/25 split is a self-estimate, so don't present it as data.\n\nhttps://www.kqed.org/futureofyou/333254/why-we-compulsively-check-our-phones | Why we compulsively check our phones | KQED | n.d. | Repeated phone checking \"is not considered a disorder\" because it is grounded in reality and usually doesn't disrupt normal life. Explains variable rewards (\"a brilliant email might have just come in\"). Useful for the \"is it an addiction?\" FAQ.\n\n**Weaker leads I found but couldn't verify. Don't cite them unless you check them first:**\n- University of Essex 2026 news release: a strong dislike of boredom is linked to excessive smartphone use. The page failed to load.\n- University of Melbourne thesis: the mood benefits of using the phone to regulate emotions didn't show up in lagged analyses, which \"may be transient.\"\n- University of Washington paper on habitual checking that \"fills every moment of downtime.\" The PDF was unreadable.\n\n## SAFETY\n\n- **The technique (inhale 4, exhale 6, three breaths, no breath hold) is gentle.** Still tell readers: breathe at a comfortable volume and don't force big breaths. Stop and breathe normally if you feel dizzy, lightheaded or tingly.\n- **Some readers should go gentle and shorten the counts:** people with heart or lung conditions, people who are pregnant, and anyone with a history of fainting or panic. Balban excluded people with heart disease, seizure history and pregnancy, and about 10% of participants reported negative experiences. If paced breathing makes you more anxious, drop the counts and just lengthen the exhale a little.\n- **Proportional claims only.** Breathing \"can help you feel calmer\" and \"may reduce stress.\" It doesn't cure or treat anxiety, ADHD or anything else. Use Kushlev's own disclaimer that his findings don't show phones cause ADHD.\n- **Don't diagnose or say \"addiction.\"** Use KQED: frequent checking is not considered a disorder. If checking is hurting sleep, work or relationships, or comes with persistent anxiety or low mood, suggest talking to a doctor or therapist.\n- **Crisis line:** if a reader feels in crisis, point to local emergency services or 988 in the US.\n- **Situational safety:** don't do the breathing with eyes closed, or pick up the phone at all, while driving or crossing a street. If the urge hits while driving, the move is to leave the phone alone.\n- **Waiting for a text:** if the anxiety about a reply is about safety (for example, a vulnerable person not answering), that's a real concern, not a habit, and the reader should take appropriate action.\n\n**Search limits:** I used all 10 searches. The NPR, Banner Health and Essex pages failed to load, and the Kushlev and University of Washington PDFs were unreadable. Where these notes depend on those pages, the details come from search snippets and are flagged above.\n\nSources:\n- [Banner Health](https://www.bannerhealth.com/healthcareblog/teach-me/why-you-keep-checking-your-phone)\n- [Psychology Today (Rosen 2015)](https://www.psychologytoday.com/us/blog/rewired-the-psychology-of-technology/201507/this-is-the-real-reason-you-cant-stop-checking)\n- [TIME](https://time.com/7023739/how-to-stop-checking-your-phone)\n- [KQED](https://www.kqed.org/futureofyou/333254/why-we-compulsively-check-our-phones)\n- [LSE](https://www.lse.ac.uk/research/research-for-the-world/health/screen-time-why-we-cant-stop-checking-our-phones)\n- [WebMD](https://www.webmd.com/balance/features/cm/addicted-your-smartphone-what-to-do?print=true)\n- [Healthline](https://www.healthline.com/health-news/compulsive-about-checking-your-smartphone-heres-how-to-kick-the-habit)\n- [Talkspace](https://www.talkspace.com/blog/why-reach-for-phone-constantly/)\n- [YourTango](https://www.yourtango.com/2018319757/why-so-many-teens-adults-may-have-cell-phone-addiction)\n- [Psychology Today (2020)](https://psychologytoday.com/us/blog/mindfulness-insights/202005/why-youre-addicted-your-phone-and-how-fix-it)\n- [UX Planet](https://uxplanet.org/turning-my-notifications-off-made-me-check-my-phone-more-often-d2b791597be8)\n- [NPR](https://www.npr.org/2026/03/12/nx-s1-5743973/5-ways-resist-urge-keep-looking-at-your-phone)\n- [Readdle](https://readdle.com/blog/stop-checking-your-phone)\n- [BBC Science Focus](https://www.sciencefocus.com/science/i-cant-stop-checking-my-phone-what-can-i-do-to-lessen-its-grip-on-me/)\n- [Barking Up the Wrong Tree](https://bakadesuyo.com/2017/03/how-to-stop-checking-your-phone/)\n- [Andrews et al. 2015, PMC](https://pmc.ncbi.nlm.nih.gov/articles/4625000/)\n- [Dora et al. 2021, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8261226)\n- [ScienceDaily (Oulasvirta)](https://sciencedaily.com/releases/2011/07/110725101222.htm)\n- [UVA (Kushlev)](https://archive.news.virginia.edu/content/study-smartphone-alerts-increase-inattention-and-hyperactivity/)\n- [Lindström et al. 2021, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7910435)\n- [Balban et al. 2023, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947)\n- [Stanford Medicine](https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html)\n- [Shao et al. 2024, Mindfulness](https://link.springer.com/article/10.1007/s12671-023-02294-2)\n- [Essex news](https://www.essex.ac.uk/news/2026/05/27/hatred-of-boredom-sparks-excessive-smartphone-use)"
+}

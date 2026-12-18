@@ -1384,7 +1384,7 @@
       "angle": "Intention checks paired with a calm pause.",
       "seasonality": [],
       "status": "covered",
-      "covered_by": "healthy-relationship-with-phone"
+      "covered_by": "why-do-i-keep-checking-my-phone"
     },
     {
       "keyword": "digital wellbeing",
@@ -1574,7 +1574,7 @@
       "angle": "Habit swaps that start from the body.",
       "seasonality": [],
       "status": "covered",
-      "covered_by": "healthy-relationship-with-phone"
+      "covered_by": "why-do-i-keep-checking-my-phone"
     },
     {
       "keyword": "mindful social media use",
@@ -3384,9 +3384,11 @@
       "content_type": "explainer",
       "angle": "Checking is often your body looking for relief from a restless feeling, so meeting that feeling with a breath helps more than guilt does.",
       "seasonality": [],
-      "status": "queued",
+      "status": "published",
       "source": "expansion",
-      "added": "2026-10-18"
+      "added": "2026-10-18",
+      "post": "why-do-i-keep-checking-my-phone",
+      "published": "2026-12-18"
     },
     {
       "keyword": "how to stop checking your phone for texts",
@@ -3398,9 +3400,10 @@
       "content_type": "how-to",
       "angle": "Calming the anticipation loop behind compulsive checking for texts, with no lockouts involved.",
       "seasonality": [],
-      "status": "queued",
+      "status": "covered",
       "source": "expansion",
-      "added": "2026-10-18"
+      "added": "2026-10-18",
+      "covered_by": "why-do-i-keep-checking-my-phone"
     },
     {
       "keyword": "best screen time apps for iphone",
