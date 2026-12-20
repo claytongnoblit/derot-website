@@ -4191,6 +4191,76 @@
       "added": "2026-12-14",
       "post": "jomo-alternative",
       "published": "2026-12-16"
+    },
+    {
+      "keyword": "how to stop scrolling instagram reels",
+      "cluster": "doomscrolling-scrolling-stress",
+      "intent": "informational",
+      "volume_tier": 3,
+      "difficulty_tier": 2,
+      "business_fit": 5,
+      "content_type": "how-to",
+      "angle": "Reels are built so there's never a natural stopping point, so we show how a mid-scroll breath gives you one without deleting the app.",
+      "seasonality": [],
+      "status": "queued",
+      "source": "expansion",
+      "added": "2026-12-20"
+    },
+    {
+      "keyword": "how to calm anxiety quickly at work",
+      "cluster": "workday-stress-breaks",
+      "intent": "informational",
+      "volume_tier": 2,
+      "difficulty_tier": 3,
+      "business_fit": 4,
+      "content_type": "how-to",
+      "angle": "Discreet 30-second breathing scripts you can use at your desk after a stressful message, framed as everyday calm and not treatment.",
+      "seasonality": [],
+      "status": "queued",
+      "source": "expansion",
+      "added": "2026-12-20"
+    },
+    {
+      "keyword": "how to stop doomscrolling and bed rotting",
+      "cluster": "sleep-and-winding-down",
+      "intent": "informational",
+      "volume_tier": 2,
+      "difficulty_tier": 1,
+      "business_fit": 5,
+      "content_type": "how-to",
+      "angle": "Bed rotting is rest that leaves you wired, so we explain how to swap the scroll's buzz for a real comedown without guilt.",
+      "seasonality": [],
+      "status": "queued",
+      "source": "expansion",
+      "added": "2026-12-20"
+    },
+    {
+      "keyword": "how to relax your body to sleep",
+      "cluster": "sleep-and-winding-down",
+      "intent": "informational",
+      "volume_tier": 3,
+      "difficulty_tier": 3,
+      "business_fit": 4,
+      "content_type": "how-to",
+      "angle": "A body-first wind-down (longer exhales, jaw and shoulder release) for when the feed has left you wired at bedtime.",
+      "seasonality": [],
+      "status": "queued",
+      "source": "expansion",
+      "added": "2026-12-20"
+    },
+    {
+      "keyword": "screenzen vs opal",
+      "cluster": "comparisons-and-alternatives",
+      "intent": "commercial",
+      "volume_tier": 1,
+      "difficulty_tier": 2,
+      "business_fit": 4,
+      "content_type": "comparison",
+      "angle": "A fair friction-vs-blocking head-to-head, with a brief note on a breathing reset for readers who want neither.",
+      "seasonality": [],
+      "status": "queued",
+      "source": "expansion",
+      "added": "2026-12-20"
     }
   ]
 }
