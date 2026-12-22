@@ -2318,7 +2318,7 @@
       "seasonality": [],
       "status": "covered",
       "notes": "Android 17 Pause Point coverage; one sec targets this term.",
-      "covered_by": "clearspace-alternative"
+      "covered_by": "best-app-to-stop-doomscrolling"
     },
     {
       "keyword": "app that makes you breathe before opening instagram",
@@ -2346,7 +2346,7 @@
       "seasonality": [],
       "status": "covered",
       "notes": "Chrome extension 'Mindful Scroll' competes.",
-      "covered_by": "jomo-alternative"
+      "covered_by": "best-app-to-stop-doomscrolling"
     },
     {
       "keyword": "best app to stop doomscrolling",
@@ -2358,7 +2358,9 @@
       "content_type": "list",
       "angle": "Ranked by kindness and effectiveness, not lockout strength.",
       "seasonality": [],
-      "status": "queued"
+      "status": "published",
+      "post": "best-app-to-stop-doomscrolling",
+      "published": "2026-12-22"
     },
     {
       "keyword": "best apps for nervous system regulation",

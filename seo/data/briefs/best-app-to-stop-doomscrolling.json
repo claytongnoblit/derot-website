@@ -1,0 +1,353 @@
+{
+  "title_options": [
+    "Best apps to stop doomscrolling, compared by how they step in",
+    "Best app to stop doomscrolling: blockers, delay apps, and built-in tools compared",
+    "Apps to stop doomscrolling: what each one does once you're already in the feed",
+    "Best app to stop doomscrolling on iPhone and Android, compared fairly"
+  ],
+  "search_intent": "Commercial investigation. Searchers want a shortlist of apps that help them stop doomscrolling, with a fast way to tell the approaches apart (hard blocking, delays, built-in limits, mindful pauses), what each costs, and which platforms it runs on. A secondary group wants to know whether Google's Pause Point is available on iPhone and what to use instead. They want the answer early, with a summary table and a clear 'which should I pick' section.",
+  "serp_summary": "The top results are numbered listicles of 5 to 9 apps, each with a 'best for' label, a short blurb, and a price. Tech.co (2024, with a 2026 footer) ranks Freedom first. It has no methodology, no disclosure, and prices that contradict each other, and it mixes blockers with 'replacement' apps like Blinkist. Habit Doom's brand blog ranks its own app #1 by 'interruption strength,' with prices checked 3 Nov 2026. TechCrunch, Business Today, Shortform, and Headway also rank. Shortform and Headway sell competing subscription apps. App Store listings rank directly for the keyword. Few results have a summary table and almost none give a dated methodology. None ask what an app does once you're already mid-feed. Research is barely cited, addiction framing is common, and searchers are confused about whether Pause Point works on iPhone (it does not).",
+  "gaps": [
+    "Sorting by how each app steps in (blockers, delay/friction, built-in limits, mindful pause) rather than one strictness or 'best overall' ranking",
+    "A 'What happens mid-scroll' field for every entry. Most tools act when you open an app, and mid-session features are mostly timers and kick-outs",
+    "An honest look at the evidence: in the one sec PNAS study the dismiss option worked best, the delay helped, and the deliberation message did not. The field study had a conflict of interest and no control group. A CHI 2024 log study found people rebound after taking breaks from interventions",
+    "Doomscrolling-and-mood research presented correctly as correlational, with the direction of effect unclear",
+    "A clear answer that Pause Point is not available on iPhone, plus the nearest iPhone equivalents",
+    "Dated, currency-specific prices taken from official listings (checked 22 Dec 2026), with 'not stated' where a fact isn't given",
+    "A plain statement that people who want a hard lockout are better served by a blocker",
+    "Disclosure of our tie and no self-ranking, which competitors either lack or violate"
+  ],
+  "outline": [
+    {
+      "h2": "Quick answer: the best app to stop doomscrolling depends on how you want it to step in",
+      "points": [
+        "Answer-first, 40-60 words: Opal or ScreenZen's Strict Block for a hard stop, one sec or ScreenZen for a pause before opening, Apple Screen Time for a free built-in limit, and Pause Point for Pixel owners",
+        "Disclosure within the first 100 words: DeRot makes an app in this category. We do not rank our own app, and no app paid to be included",
+        "Summary table (no DeRot row): App | Best for | How it works | Free option | Price as listed | Platforms, for one sec, ScreenZen, Opal, Apple Screen Time, Google Pause Point",
+        "Explain that the list is grouped by approach and not numbered across groups"
+      ]
+    },
+    {
+      "h2": "How we compared anti-doomscrolling apps",
+      "points": [
+        "Criteria: how it intervenes, what happens mid-scroll, how strict or bypassable it is, cost as listed, platforms",
+        "All facts checked on 22 December 2026 against official App Store listings, official sites, and Apple/Google pages",
+        "Why we don't rank by effectiveness: no independent head-to-head data exists, and some evidence comes from studies co-authored by the app makers",
+        "The DeRot lens: doomscrolling is a state problem as well as a minutes problem, so we ask what each tool does once the feed has already wound you up",
+        "Apps we left out because we couldn't verify their official listings (Freedom, Brick, Forest, Mindful Scroll)"
+      ]
+    },
+    {
+      "h2": "Hard blockers: best if you want a real stop",
+      "points": [
+        "### Opal: fields in this order: Best for, How it works, What happens mid-scroll, What stands out, Drawbacks, Price",
+        "Uses Apple's Screen Time API. Scheduled blocks, daily limits, blocklists and allowlists. Deep Focus is listed as 'you can't bypass or cancel'",
+        "Mid-scroll: once the daily limit is reached, the app is blocked",
+        "Drawbacks: iPhone only, iOS 18+. Which features each plan includes is not stated",
+        "Price: Weekly $4.99/$9.99, Monthly $19.99, Yearly $99.99 (US App Store, checked Dec 2026)",
+        "Safety tip: keep essential apps (messages, maps, authenticator) on the allowlist",
+        "Say it plainly: if you want a hard lockout, a blocker will serve you better than the gentler tools"
+      ]
+    },
+    {
+      "h2": "Delay and friction apps: a pause before the feed opens",
+      "points": [
+        "### one sec: same fields. A pause and breathing animation before chosen apps. It delays rather than blocks. Mid-scroll: Re-Intervention ends your session after a set time (for example 5 minutes) and makes you go through the pause again. Free for 1 app. Pro $6.99/mo, $19.99/yr, $99.99 lifetime (US App Store). iOS 15+, macOS 14+. The vendor also lists Android and browsers",
+        "### ScreenZen: same fields. A wait before opening that can grow with each open, with breathing during the wait. Mid-scroll: 'interrupt your scrolling' check-ins, with an optional block at the limit. Strict Block by time, number of opens, or Screen Time. The official site says 'completely free' and donation-supported. Tips are $5 to $40, and what they unlock is not stated",
+        "What the research shows: the PNAS 2023 one sec study (280 field users, 500 in the controlled experiment). Opening attempts fell 37% and actual openings fell 57%. The dismiss option was the most effective part and the deliberation message did not work. Limits: self-selection, no control group, conflict of interest",
+        "CHI 2024: 1,039 users. People take breaks from interventions and rebound quickly (confirm numbers in the PDF)",
+        "Common problem: tapping through the pause on autopilot"
+      ]
+    },
+    {
+      "h2": "Built-in limits: Apple Screen Time and Google Pause Point",
+      "points": [
+        "### Apple Screen Time: same fields. App Limits by app or category, a Downtime schedule, and an optional passcode. Mid-scroll: blocks the app once the allowance runs out, and warns 5 minutes before Downtime. Free on iPhone, iPad, and Mac. Emergency calls are never blocked",
+        "### Google Pause Point: same fields. A 10-second 'Why am I here?' pause with options: breathing, a timer, favorite photos, suggested alternative apps. You have to restart the phone to turn it off. Mid-scroll: the Plan timer can close the app when time is up. Launched on Pixel 11 with Android 17, with reports of a wider Pixel rollout"
+      ]
+    },
+    {
+      "h2": "Is Google Pause Point available on iPhone?",
+      "points": [
+        "Direct answer: no. Pause Point is an Android Digital Wellbeing feature",
+        "Nearest iPhone equivalents: one sec or ScreenZen (both include breathing during the pause), or Screen Time for limits",
+        "Cite one sec's blog only for its own platform claim"
+      ]
+    },
+    {
+      "h2": "What happens once you're already mid-scroll?",
+      "points": [
+        "Most of these tools act at the moment you open an app. Mid-session features are timers, kick-outs, and limits",
+        "None of them speak to the wired, jaw-clenched feeling the feed leaves behind",
+        "Doomscrolling research is correlational: BPS/Shabahang 2024 (800 students, linked to existential anxiety) and UF 2022 ('unclear if doomscrolling causes anxiety')",
+        "A 60-second mid-scroll script readers can use with any app: put the phone face down, take 3-5 slow breaths with longer exhales (for example inhale 4, exhale 6), drop your shoulders, then decide. Link to the calm 4-6 breathing tool",
+        "Safety note: stop if you feel dizzy. Breath holds aren't for everyone"
+      ]
+    },
+    {
+      "h2": "Which app should you pick?",
+      "points": [
+        "If you want a lockout you can't talk yourself out of, pick Opal (Deep Focus) or ScreenZen Strict Block",
+        "If you want a free pause before you open an app, pick ScreenZen",
+        "If you want a pause plus a timer that ends long sessions, pick one sec (Re-Intervention)",
+        "If you want nothing to install, use Apple Screen Time with a passcode",
+        "If you have a recent Pixel, turn on Pause Point",
+        "If you keep tapping through pauses, add a block or a passcode a friend holds"
+      ]
+    },
+    {
+      "h2": "Where DeRot fits (our app)",
+      "points": [
+        "Pre-launch, coming soon to iOS. Not ranked",
+        "Instead of a gate at app open, DeRot pauses your scroll partway through, after the feed has wound you up, while you reset with a few calming breaths",
+        "Balban 2023: 5 minutes a day of exhale-focused breathing improved positive mood, which supports the idea of a short slow-breathing reset (claims kept proportional)",
+        "Not for: anyone who wants a hard lockout. Use a blocker instead",
+        "Uses DeRot's 2nd-3rd name mention, keeping the total at 4 or fewer"
+      ]
+    }
+  ],
+  "questions": [
+    "What is the best free app to stop doomscrolling?",
+    "Is Google Pause Point available on iPhone, and what is the iPhone equivalent?",
+    "Does one sec actually work? Is there research?",
+    "What's the difference between an app blocker and a delay app like one sec?",
+    "Can I just use Apple Screen Time instead of a third-party app?",
+    "Why do I keep bypassing my app blocker?",
+    "Does doomscrolling cause anxiety?",
+    "Which apps work mid-scroll, not just when you open the app?",
+    "Are anti-doomscrolling apps worth paying for?"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409",
+      "title": "Directing smartphone use through the self-nudge app one sec",
+      "publisher": "PNAS (Grüning, Riedel, Lorenz-Spreen)",
+      "year": "2023",
+      "key_findings": "Field study: 280 users completed 6 weeks. Opening attempts fell 37% (166 to 105) and actual openings fell 57%. 36% of opening attempts were dismissed. Controlled experiment (N=500): the dismiss option was most effective, the delay was effective on its own, and the deliberation message was not. Limits: self-selection, no field control group, conflict of interest (the app's creator is a co-author)."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.medien.ifi.lmu.de/pubdb/publications/pub/haliburton2024chi/haliburton2024chi.pdf",
+      "title": "A Longitudinal In-the-Wild Investigation of Design Frictions to Prevent Smartphone Overuse",
+      "publisher": "CHI 2024, LMU Munich (Haliburton et al.)",
+      "year": "2024",
+      "key_findings": "Usage logs from 1,039 one sec users over about 13.4 weeks. Users mostly target social media, take breaks from interventions, and quickly rebound to overuse when they return. Confirm the numbers in the PDF."
+    },
+    {
+      "id": "S3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "publisher": "Cell Reports Medicine (Balban et al.)",
+      "year": "2023",
+      "key_findings": "Remote RCT, 108 randomized, 5 min/day for 28 days. Cyclic sighing raised positive affect more than mindfulness and lowered respiratory rate. All groups improved on anxiety. Exploratory, mostly student sample."
+    },
+    {
+      "id": "S4",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "title": "Cyclic sighing can help breathe away anxiety",
+      "publisher": "Stanford Medicine",
+      "year": "2023",
+      "key_findings": "Plain-language summary: 111 volunteers, 5 min/day for a month. All controlled breathing groups reduced anxiety and negative mood. Cyclic sighing showed the greatest daily gain in positive feelings."
+    },
+    {
+      "id": "S5",
+      "url": "https://bps.org.uk/research-digest/creeping-influence-doomscrolling",
+      "title": "The creeping influence of doomscrolling",
+      "publisher": "British Psychological Society Research Digest",
+      "year": "2024",
+      "key_findings": "800 students (620 in Iran, 180 in the US). Doomscrolling was moderately associated with existential anxiety in both samples. Correlational."
+    },
+    {
+      "id": "S6",
+      "url": "https://doaj.org/article/8ab055c74b0a45cf8cf23ce4e38f6ad2",
+      "title": "Doomscrolling evokes existential anxiety and fosters pessimism about human nature? Evidence from Iran and the United States",
+      "publisher": "Computers in Human Behavior Reports (DOAJ)",
+      "year": "2024",
+      "key_findings": "Primary record for the Shabahang et al. study."
+    },
+    {
+      "id": "S7",
+      "url": "https://news.ufl.edu/2022/01/doomscrolling",
+      "title": "UF study finds 'doomscrolling' is a unique behavior",
+      "publisher": "University of Florida News",
+      "year": "2022",
+      "key_findings": "Doomscrolling is distinct from staying informed and is associated with FOMO. More common in men and younger people. Unclear whether doomscrolling causes anxiety or anxiety leads to it."
+    },
+    {
+      "id": "S8",
+      "url": "https://blog.google/products-and-platforms/platforms/android/pause-point/",
+      "title": "Pause Point",
+      "publisher": "Google (The Keyword)",
+      "year": "2026",
+      "key_findings": "10-second pause asking 'Why am I here?' Options: breathing exercise, a timer, favorite photos, alternative apps. You must restart the phone to disable it."
+    },
+    {
+      "id": "S9",
+      "url": "https://www.droid-life.com/2026/09/11/pixel-11-has-a-secret-pause-point-feature-google-forgot-about/",
+      "title": "Pixel 11 has a secret Pause Point feature Google forgot about",
+      "publisher": "Droid Life",
+      "year": "2026",
+      "key_findings": "Options: Breathe, Remind, Divert, Plan, Reflect. Plan sets a timer and can close the app. Pixel 11 series. Found at Settings > Digital Wellbeing > Ways to disconnect."
+    },
+    {
+      "id": "S10",
+      "url": "https://www.talkandroid.com/533900-googles-anti-doomscrolling-feature-is-no-longer-a-pixel-11-exclusive-87321/",
+      "title": "Google's Anti-Doomscrolling Feature Is No Longer a Pixel 11 Exclusive",
+      "publisher": "TalkAndroid",
+      "year": "2026",
+      "key_findings": "Reports a wider Pixel rollout. Based on the headline only, so verify before citing a device list."
+    },
+    {
+      "id": "S11",
+      "url": "https://one-sec.app/blog/pause-point-for-iphone/",
+      "title": "Pause Point for iPhone? Here's the Alternative for iOS: one sec",
+      "publisher": "one sec (vendor)",
+      "year": "2026",
+      "key_findings": "States Pause Point is not on iPhone or iPad, and that one sec runs on iPhone, iPad, Mac, Android, and browsers. Vendor source."
+    },
+    {
+      "id": "S12",
+      "url": "https://apps.apple.com/app/one-sec-delay-distracting-apps/id1532875441",
+      "title": "one sec, App Store listing",
+      "publisher": "Apple App Store",
+      "year": "2026",
+      "key_findings": "Free for 1 app. Pro $6.99/mo, $19.99/yr, $99.99 lifetime. Family plan $9.99/mo, $29.99/yr, $149 lifetime. Re-Intervention. Breathing animation. iOS 15+, macOS 14+."
+    },
+    {
+      "id": "S13",
+      "url": "https://apps.apple.com/us/app/-/id1541027222",
+      "title": "ScreenZen, App Store listing",
+      "publisher": "Apple App Store",
+      "year": "2026",
+      "key_findings": "Wait before opening that can increase per open. Breathing during the wait. 'Interrupt your scrolling' check-ins. Strict Block. Tips $5/$10/$20/$40. iOS 16.4+, macOS 13+, visionOS 1+."
+    },
+    {
+      "id": "S14",
+      "url": "https://screenzen.co/",
+      "title": "ScreenZen official site",
+      "publisher": "ScreenZen",
+      "year": "2026",
+      "key_findings": "'Completely free,' donation-supported. iOS, macOS, Windows, Android. Lock mode against uninstalling and bypassing."
+    },
+    {
+      "id": "S15",
+      "url": "https://apps.apple.com/us/app/1497465230",
+      "title": "Opal: Screen Time Control, App Store listing",
+      "publisher": "Apple App Store",
+      "year": "2026",
+      "key_findings": "Uses the Screen Time API. Scheduled blocks, daily limits. Deep Focus 'you can't bypass or cancel.' Weekly $4.99/$9.99, Monthly $19.99, Yearly $99.99. iPhone only, iOS 18+."
+    },
+    {
+      "id": "S16",
+      "url": "https://support.apple.com/en-lamr/108806",
+      "title": "Use Screen Time on your iPhone and iPad",
+      "publisher": "Apple Support",
+      "year": "2026",
+      "key_findings": "App Limits, Downtime, Screen Time passcode, Share Across Devices. 5-minute warning before Downtime. Emergency calls are never blocked."
+    },
+    {
+      "id": "S17",
+      "url": "https://tech.co/news/best-anti-doomscrolling-apps-mental-health",
+      "title": "6 Best Anti-Doomscrolling Apps",
+      "publisher": "Tech.co",
+      "year": "2024",
+      "key_findings": "SERP competitor: no methodology, no disclosure, contradictory prices."
+    },
+    {
+      "id": "S18",
+      "url": "https://habitdoom.com/blog/best-app-stop-mindless-scrolling",
+      "title": "Best App to Stop Mindless Scrolling (iPhone, 2026)",
+      "publisher": "Habit Doom",
+      "year": "2026",
+      "key_findings": "Brand blog that ranks its own app #1 by interruption strength."
+    },
+    {
+      "id": "S19",
+      "url": "https://www.techradar.com/phones/ios/ios-27s-screen-time-update-looks-impressive-but-it-didnt-wow-me-like-android-17s-pause-point",
+      "title": "iOS 27's Screen Time update vs Android 17's Pause Point",
+      "publisher": "TechRadar",
+      "year": "2026",
+      "key_findings": "Compares Apple's Screen Time update with Pause Point. Not fetched in detail, so use only for context."
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "In the one sec field study, 280 iOS users completed 6 weeks. Opening attempts fell from 166 to 105 per user (37%) and actual openings fell 57%.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "In the preregistered controlled experiment (N=500), the option to dismiss the app was the most effective feature, the delay was effective on its own, and the deliberation message was not effective.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "The one sec study's limits include self-selection, no control group in the field study, only 6 weeks, self-reported time, and a co-author who created the app.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "A CHI 2024 analysis of logs from 1,039 one sec users found that people take breaks from interventions and quickly rebound to overuse (confirm numbers in the PDF).",
+      "source_id": "S2"
+    },
+    {
+      "fact": "In a 2023 RCT (108 randomized, 5 min/day for 28 days), cyclic sighing raised daily positive affect more than mindfulness meditation.",
+      "source_id": "S3"
+    },
+    {
+      "fact": "Stanford Medicine reports that all controlled breathing groups reduced anxiety and negative mood.",
+      "source_id": "S4"
+    },
+    {
+      "fact": "A study of 800 university students in Iran and the US found doomscrolling moderately associated with existential anxiety. The design was correlational.",
+      "source_id": "S5"
+    },
+    {
+      "fact": "UF researchers say it is unclear whether doomscrolling causes anxiety or anxiety leads to doomscrolling.",
+      "source_id": "S7"
+    },
+    {
+      "fact": "Google's Pause Point adds a 10-second 'Why am I here?' pause with options for breathing, a timer, favorite photos, or alternative apps. Turning it off requires restarting the phone.",
+      "source_id": "S8"
+    },
+    {
+      "fact": "Pause Point's Plan option sets a timer and can close the app when time runs out. On Pixel 11 it is found at Settings > Digital Wellbeing > Ways to disconnect.",
+      "source_id": "S9"
+    },
+    {
+      "fact": "Pause Point is not available on iPhone or iPad (vendor statement).",
+      "source_id": "S11"
+    },
+    {
+      "fact": "one sec is free for 1 app. Pro costs $6.99/month, $19.99/year, or $99.99 lifetime on the US App Store (checked 22 Dec 2026). Re-Intervention ends a session after a set time.",
+      "source_id": "S12"
+    },
+    {
+      "fact": "ScreenZen adds a wait before opening that can increase with each open, offers breathing during the wait, and has Strict Block. Optional tips are $5 to $40.",
+      "source_id": "S13"
+    },
+    {
+      "fact": "ScreenZen's official site describes the app as completely free and donation-supported, available on iOS, macOS, Windows, and Android.",
+      "source_id": "S14"
+    },
+    {
+      "fact": "Opal is iPhone-only (iOS 18+). Its Deep Focus mode is described as 'you can't bypass or cancel.' Plans: Weekly $4.99/$9.99, Monthly $19.99, Yearly $99.99 (US App Store, checked 22 Dec 2026).",
+      "source_id": "S15"
+    },
+    {
+      "fact": "Apple Screen Time offers App Limits, Downtime, and a passcode, warns 5 minutes before Downtime starts, and never blocks emergency calls.",
+      "source_id": "S16"
+    }
+  ],
+  "safety_notes": [
+    "No medical claims. Apps and breathing 'may help you feel calmer.' Never say they treat anxiety, depression, insomnia, or ADHD.",
+    "Doomscrolling research is correlational. Do not say feeds cause anxiety. Say they can leave people feeling worse.",
+    "Breathing during pauses: stop if you feel dizzy or lightheaded. Breath holds and fast breathing are not for everyone (pregnancy, heart or lung conditions, history of fainting or panic). Do not recommend cyclic hyperventilation.",
+    "For persistent anxiety, low mood, or sleep problems, talk to a professional. In a crisis, contact local emergency services or 988 in the US.",
+    "With Opal's non-bypassable Deep Focus, keep essential apps (messages, maps, authenticator) on the allowlist. Screen Time never blocks emergency calls.",
+    "Present effectiveness evidence as promising but limited: the main study has a conflict of interest and no field control group, and users rebound after breaks. Do not rank by effectiveness.",
+    "Brand rules: DeRot is pre-launch, unranked, named at most 4 times, and absent from the table. Never say 'locks,' never 'breathe before you open,' no addiction language, no em-dashes.",
+    "Freedom, Brick, Forest, and Mindful Scroll are unverified. Omit them or mention them only as excluded."
+  ],
+  "word_count_target": 2400,
+  "dropped_sources": [],
+  "research_notes": "# Research notes: \"best app to stop doomscrolling\" (list / neutral roundup)\n\nAll app facts below were checked on **22 December 2026** against official App Store listings, official sites, or Google/Apple pages, as noted. I used 10 of the 10 allowed searches, plus page fetches.\n\n---\n\n## SERP ANALYSIS\n\n**What ranks**\n- **Tech.co, \"6 Best Anti-Doomscrolling Apps to Save Your Mental Health.\"** Published 18 Sep 2024, with a 2026 footer. Order: Freedom (best overall), Blinkist, Forest, Imprint, Opal, Mindful Scroll. It gives no methodology and no affiliate or tie disclosure. It cites one study plus an unsourced \"31% of US adults\" figure. Its prices contradict themselves (Forest is \"$14.99/mo\" in the header and \"$3.99/mo\" in the body). Only three entries explain how they interrupt use. It mixes blockers with \"replacement\" apps (Blinkist, Imprint).\n- **Habit Doom blog, \"Best App to Stop Mindless Scrolling (iPhone, 2026).\"** Updated 3 Nov 2026. It is a brand blog that ranks **its own app #1**, though it does say \"Habit Doom is ours.\" The ranking criterion is \"interruption strength\": Habit Doom, Brick, Opal, ScreenZen, One Sec, Apple Screen Time. Prices come from US App Store listings, checked 3 Nov 2026. This is exactly the self-ranking pattern our neutrality rules avoid.\n- **TechCrunch** \"how to stop doomscrolling\" (Mar 2025) and \"apps to distract you from the endless cycle of doomscrolling\" (Nov 2026). **Business Today** \"5 apps\" (Apr 2026). **Shortform** \"apps to replace doomscrolling.\" **Headway** \"apps to stop doomscrolling.\" **Android Authority / WhistleOut** screen-time app guides. **Editorialge** \"9 Best Screen Time Apps.\" Headway and Shortform sell their own subscription apps and list \"replacement\" apps, a conflict worth noting.\n- **App Store listings rank directly** for the keyword: \"Stop Doom Scrolling App,\" DoomFree, ScrollBump.\n- **Secondary keyword \"google pause point iphone\":** the results are one sec's vendor blog (\"Pause Point for iPhone? Here's the Alternative: one sec\"), TechRadar (iOS 27 Screen Time vs Android 17 Pause Point), pausegadget.com, Droid Life, and an unrelated App Store app called \"Pause Point: Stress Support.\" This is a real searcher confusion: people hear about Pause Point and want it on iPhone. **It does not exist on iPhone.**\n\n**Format norms:** numbered listicles of 5 to 9 apps, each with a \"best for\" label, a short blurb, and price. Few have a summary table. Almost none have a dated methodology.\n\n**What they cover well:** price and free-tier basics, and a range of approaches (blocking, gamification, learning).\n\n**What they miss or get wrong**\n- They sort by strictness or \"best overall,\" which crowds blockers and replacement apps onto one axis.\n- **No one asks what happens once you're already in the feed.** Nearly every tool steps in at app *open*. Few describe mid-session behavior.\n- Little or no research. None cite the one sec PNAS study's mixed findings: the delay helped, but the generic \"are you sure?\" message did not.\n- Addiction framing is common (\"addicted to Instagram,\" \"cure addiction\").\n- Stale or contradictory prices. Missing disclosure of brand ties.\n- They confuse Google Pause Point's availability.\n\n## GAPS AND ANGLE\n\n1. **Sort by how each app steps in, not by a ranking.** Four groups: (a) hard blockers, (b) delay or friction apps, (c) built-in limits (Apple Screen Time, Google Digital Wellbeing / Pause Point), (d) mindful pause tools. No numbering across groups.\n2. **A \"What happens mid-scroll\" field for every entry.** This is our information gain. From verified facts:\n   - **one sec:** \"Re-Intervention.\" After a set time (e.g. 5 min) it kicks you out and you must complete the intervention again (App Store).\n   - **ScreenZen:** short \"interrupt your scrolling\" check-ins. Goals, with an optional block at the limit. Strict Block after N opens (App Store).\n   - **Opal:** daily app limits block the app once reached. Deep Focus \"you can't bypass or cancel\" (App Store).\n   - **Pause Point:** the \"Plan\" option sets a timer, sends reminders, and can close the app when the timer ends (Droid Life). Google's blog also lists \"set a timer to limit scrolling.\"\n   - **Apple Screen Time:** an App Limit blocks the app after the daily allowance. Downtime allows only phone calls and chosen apps (Apple Support).\n   - **The honest point:** most interventions are designed around the *opening* moment. Mid-session tools are mostly timers and kick-outs, not anything that addresses how wound up you feel.\n3. **Honest evidence section.** In the PNAS one sec study, the **dismiss option** was the most effective feature, delay helped, and the **deliberation message did not work**. The authors list limits: self-selection, no control group in the field study, 6 weeks only, and a conflict of interest (the app's creator is a co-author). Doomscrolling-and-mood research is **correlational**, and the direction of effect is unclear.\n4. **Say it plainly:** if you want a hard lockout, a blocker (Opal's Deep Focus, ScreenZen's Strict Block, Screen Time with a passcode) will serve you better than gentle tools.\n5. **Pause Point section** for the secondary keyword. Google's own blog describes the 10-second pause and its options. It is not on iPhone. On iPhone, the nearest equivalents are one sec and ScreenZen (both have breathing during the pause), or Screen Time.\n6. **DeRot section** (pre-launch, unranked): we're the one meeting you mid-scroll, after the feed has wound you up, with a few calming breaths. Slow-breathing evidence (Balban 2023) supports the idea of a short, exhale-focused reset. Who it is not for: anyone wanting a hard lockout.\n7. **Do not include unverified apps.** Freedom, Brick, Forest, and Mindful Scroll appear in competitor lists, but I did **not** verify their official listings. Omit them, or recheck their official pages before writing.\n\n**Suggested title:** \"Best apps to stop doomscrolling, compared by how they step in\" (no year, no \"ultimate\").\n\n## VERIFIED APP FACTS (checked 22 Dec 2026)\n\n| App | Type | How it works (as stated) | Mid-scroll | Free option | Price as listed | Platforms |\n|---|---|---|---|---|---|---|\n| **one sec** (riedel.wtf apps S.L.) | Delay / friction | Pause before chosen apps. Shortcuts automation shows a deep-breathing animation. Delays rather than blocks. Safari extension | Re-Intervention after a set time (e.g. 5 min) | 1 app free. Safari extension listed as free | one sec pro $6.99/month, $19.99/year, $99.99 lifetime. Family $9.99/month, $29.99/year, $149.00 lifetime (US App Store, USD) | App Store: iOS/iPadOS 15+, macOS 14+. Vendor site: also Android and \"all major web browsers\" |\n| **ScreenZen** (ScreenZen LLC) | Delay / friction, plus optional strict block | Wait before opening, which can increase with each open. Breathing and other activities during the wait. Strict Block by time range, number of opens, or Screen Time. Settings lock | \"Interrupt your scrolling\" check-ins. Optional block at limit | Official site: \"completely free,\" donation-supported | Optional tips $5 / $10 / $20 / $40 (App Store, $). What tips unlock: not stated | App Store: iOS/iPadOS 16.4+, macOS 13+, visionOS 1+. Site: \"iOS, macOS, Windows and Android\" |\n| **Opal** (Opal OS Corp.) | Hard blocker | Uses Apple's Screen Time API. Scheduled blocks, daily limits, blocklist and allowlist. Breaks with intention plus timer. Deep Focus \"you can't bypass or cancel\" | Daily limit blocks the app when reached | \"Free · In-App Purchases.\" Which features are free: not stated | Weekly $4.99 / $9.99, Monthly $19.99, Yearly $99.99 (US App Store). Feature per plan: not stated | iPhone only, iOS 18+ |\n| **Apple Screen Time** | Built-in limits | App Limits by category or app. Downtime schedule (only calls and allowed apps). Optional Screen Time passcode. Can share across devices | App Limit blocks after allowance. Warning 5 min before Downtime | Free, built in | n/a | iPhone, iPad, Mac |\n| **Google Pause Point** (Digital Wellbeing) | Built-in mindful pause | 10-second pause asking \"Why am I here?\" Options: short breathing exercise, set a timer, favorite photos, suggested alternative apps. Must restart phone to disable (Google blog). Droid Life names the options Breathe / Remind / Divert / Plan / Reflect | Plan timer can close the app when time ends | Free, built in | n/a | Android 17 on Pixel 11 series at launch. Coverage reports a rollout to older Pixels. **Not on iPhone** |\n\n## QUESTIONS (People Also Ask / forum style)\n- What is the best free app to stop doomscrolling? (ScreenZen describes itself as free. Screen Time and Digital Wellbeing are built in.)\n- Is Google Pause Point available on iPhone? What is the iPhone equivalent?\n- Does one sec actually work? Is there research?\n- What's the difference between an app blocker and a delay app like one sec?\n- Can't I just use Apple Screen Time instead of a third-party app?\n- Why do I keep bypassing my app blocker? Reddit's recurring complaint is pausing Opal or tapping through the pause on autopilot.\n- Does doomscrolling cause anxiety? (Evidence is correlational, direction unclear.)\n- Which apps work mid-scroll, not just when you open the app?\n- Are anti-doomscrolling apps worth paying for?\n\n## SOURCES\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9974409 | Directing smartphone use through the self-nudge app one sec | Grüning, Riedel, Lorenz-Spreen, PNAS 120(8) | 2023 | Field study: 280 iOS users completed 6 weeks (719 recruited). 36% of opening attempts dismissed (43% in week 1, falling to 32-34%). Attempts fell from 166 to 105 per user (−37%). Actual openings −57%. Self-reported daily app time down about 77 min (d = −0.56). Happiness with consumption up (d = 0.81). Controlled experiment N = 500 (5 arms of about 100, preregistered): the dismiss option was most effective, the delay was effective on its own but added nothing beyond the option, the deliberation message was not effective, and the full combination was no better than the option alone. Limits: self-selection, no control group in the field study, 6 weeks, self-report, conflict of interest (Riedel created the app). Intervention: 10-s delay, breathing screen, count of opening attempts, option to dismiss.\nhttps://www.medien.ifi.lmu.de/pubdb/publications/pub/haliburton2024chi/haliburton2024chi.pdf | A Longitudinal In-the-Wild Investigation of Design Frictions to Prevent Smartphone Overuse | Haliburton et al., CHI 2024 (LMU Munich) | 2024 | Usage logs from 1,039 organic one sec users over an average of 13.4 weeks. Users overwhelmingly target social media apps. They take periodic breaks from the interventions and quickly rebound to overuse when they return. (Numbers from search summary; confirm in the PDF.)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9873947 | Brief structured respiration practices enhance mood and reduce physiological arousal | Balban et al., Cell Reports Medicine | 2023 | Remote RCT, 108 randomized, 5 min/day for 28 days. Cyclic sighing (two inhales, long slow exhale) raised daily positive affect more than mindfulness (cyclic sighing +1.89 ± 3.76, p = 0.025, vs mindfulness +1.22, p = 0.06), and the effect grew with more days of practice. Breathwork lowered respiratory rate more than mindfulness (p < 0.05). Negative affect and state anxiety improved in all groups, with no between-group difference. No HRV change. Limits: exploratory, small subgroups, mostly Stanford undergrads, 4 weeks.\nhttps://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html | Cyclic sighing can help breathe away anxiety | Stanford Medicine | 2023 | Plain-language summary: 111 volunteers, 5 min/day for a month. All controlled breathing groups reduced anxiety and negative mood. Cyclic sighing showed the greatest daily improvement in positive feelings.\nhttps://bps.org.uk/research-digest/creeping-influence-doomscrolling | The creeping influence of doomscrolling | British Psychological Society Research Digest (on Shabahang et al., Computers in Human Behavior Reports 15, 100438) | 2024 | 800 university students (620 Iran, 180 US). Doomscrolling moderately associated with existential anxiety in both samples. Misanthropy link only in Iran. Correlational, with no data on what content was viewed. Measured existential anxiety, not mood directly.\nhttps://doaj.org/article/8ab055c74b0a45cf8cf23ce4e38f6ad2 | Doomscrolling evokes existential anxiety and fosters pessimism about human nature? Evidence from Iran and the United States | Computers in Human Behavior Reports (DOAJ record) | 2024 | Primary record for the study above.\nhttps://news.ufl.edu/2022/01/doomscrolling | UF study finds 'doomscrolling' is a unique behavior | University of Florida News (Johnson, Sharma, Lee; APA Technology, Mind, and Behavior) | 2022 | Built a doomscrolling scale. Doomscrolling is distinct from staying informed and associated with FOMO and constant connectivity. More common in men and younger people. \"Unclear if doomscrolling causes anxiety or if anxiety leads to it.\" Sample size not stated on the page.\nhttps://blog.google/products-and-platforms/platforms/android/pause-point/ | Pause Point | Google (The Keyword blog, Sophie Sanders) | 12 May 2026 | 10-second pause asking \"Why am I here?\" Options: short breathing exercise, timer to limit scrolling, favorite photos, suggested other apps (e.g. audiobook). You must restart the phone to disable it. No device list in the post.\nhttps://www.droid-life.com/2026/09/11/pixel-11-has-a-secret-pause-point-feature-google-forgot-about/ | Pixel 11 has a secret Pause Point feature Google forgot about | Droid Life | 2026 | Options Breathe / Remind / Divert / Plan / Reflect, cycled randomly if several are on. Plan sets a timer and can close the app. Pixel 11 series. Found at Settings > Digital Wellbeing > Ways to disconnect.\nhttps://www.talkandroid.com/533900-googles-anti-doomscrolling-feature-is-no-longer-a-pixel-11-exclusive-87321/ | Google's Anti-Doomscrolling Feature Is No Longer a Pixel 11 Exclusive | TalkAndroid | 2026 | Reports a wider Pixel rollout (headline only, not fetched; check before citing a device list).\nhttps://one-sec.app/blog/pause-point-for-iphone/ | Pause Point for iPhone? Here's the Alternative for iOS: one sec | one sec (vendor) | 2026 | States Pause Point is not available on iPhone or iPad. one sec is on iPhone, iPad, Mac, Android, and major browsers. Vendor source, so use it only for one sec's own platform claim.\nhttps://apps.apple.com/app/one-sec-delay-distracting-apps/id1532875441 | one sec, App Store listing | Apple App Store | checked 2026-12-22 | See table: 1 app free. Pro $6.99/mo, $19.99/yr, $99.99 lifetime. Re-Intervention. Breathing animation. iOS 15+, macOS 14+.\nhttps://apps.apple.com/us/app/-/id1541027222 | ScreenZen, App Store listing | Apple App Store | checked 2026-12-22 | See table: wait that can increase per open, breathing during the wait, Strict Block, tips $5 to $40, iOS 16.4+.\nhttps://screenzen.co/ | ScreenZen official site | ScreenZen | checked 2026-12-22 | \"Completely free,\" donation-supported. iOS, macOS, Windows, Android. Lock mode against uninstalling and bypassing. \"3 hours\" saved is a self-reported user average (do not use as an outcome).\nhttps://apps.apple.com/us/app/1497465230 | Opal: Screen Time Control, App Store listing | Apple App Store | checked 2026-12-22 | See table: iPhone only, iOS 18+. Deep Focus \"you can't bypass or cancel.\" Weekly $4.99/$9.99, Monthly $19.99, Yearly $99.99. Plan contents not stated.\nhttps://support.apple.com/en-lamr/108806 | Use Screen Time on your iPhone and iPad | Apple Support | current | App Limits by category or app. Downtime (calls plus allowed apps only). Screen Time passcode. Share Across Devices. 5-minute warning before Downtime. Emergency calls never blocked.\nhttps://tech.co/news/best-anti-doomscrolling-apps-mental-health | 6 Best Anti-Doomscrolling Apps | Tech.co | 2024 | SERP competitor: no methodology, no disclosure, contradictory prices.\nhttps://habitdoom.com/blog/best-app-stop-mindless-scrolling | Best App to Stop Mindless Scrolling (iPhone, 2026) | Habit Doom (brand blog) | 2026 | SERP competitor that ranks its own app #1 by \"interruption strength.\" Prices checked 3 Nov 2026.\n\n## SAFETY\n- **No medical claims.** Apps and breathing \"may help you feel calmer.\" Doomscrolling research is correlational: do not say feeds \"cause anxiety.\" Say they can leave people feeling worse, which fits the UF and BPS caveats. Never say any app or breathing treats anxiety, depression, insomnia, or ADHD.\n- **Breathing during pauses** (one sec, ScreenZen, Pause Point, DeRot): stop if dizzy or lightheaded, and breathe normally. Breath holds and fast breathing are not for everyone (pregnancy, heart or lung conditions, history of fainting or panic). Balban's cyclic hyperventilation arm is not something to recommend casually.\n- **Persistent distress:** if scrolling is tied to ongoing anxiety, low mood, or sleep problems, talk to a professional. For crisis, contact local emergency services or 988 in the US.\n- **Hard blockers and emergencies:** Apple states emergency calls are never blocked by Screen Time. For Opal's non-bypassable Deep Focus, advise readers to keep essential apps (messages, maps, authenticator) on the allowlist.\n- **Evidence honesty:** the one sec findings come from a study co-authored by the app's creator, with no control group in the field arm. The CHI 2024 log study shows people rebound after taking breaks from interventions. Present effectiveness as promising but limited, and do not rank by effectiveness.\n- **Brand rules for the writer:** no \"locks\" for DeRot, no \"breathe before you open,\" no addiction language. DeRot is pre-launch: not ranked, named at most 4 times, absent from the summary table.\n\nSources: [Tech.co roundup](https://tech.co/news/best-anti-doomscrolling-apps-mental-health), [Habit Doom](https://habitdoom.com/blog/best-app-stop-mindless-scrolling), [PNAS one sec study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409), [CHI 2024 frictions paper](https://www.medien.ifi.lmu.de/pubdb/publications/pub/haliburton2024chi/haliburton2024chi.pdf), [Balban 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947), [Stanford Medicine](https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html), [BPS Research Digest](https://bps.org.uk/research-digest/creeping-influence-doomscrolling), [DOAJ record](https://doaj.org/article/8ab055c74b0a45cf8cf23ce4e38f6ad2), [UF News](https://news.ufl.edu/2022/01/doomscrolling), [Google Pause Point blog](https://blog.google/products-and-platforms/platforms/android/pause-point/), [Droid Life](https://www.droid-life.com/2026/09/11/pixel-11-has-a-secret-pause-point-feature-google-forgot-about/), [TalkAndroid](https://www.talkandroid.com/533900-googles-anti-doomscrolling-feature-is-no-longer-a-pixel-11-exclusive-87321/), [one sec blog](https://one-sec.app/blog/pause-point-for-iphone/), [one sec App Store](https://apps.apple.com/app/one-sec-delay-distracting-apps/id1532875441), [ScreenZen App Store](https://apps.apple.com/us/app/-/id1541027222), [ScreenZen site](https://screenzen.co/), [Opal App Store](https://apps.apple.com/us/app/1497465230), [Apple Screen Time support](https://support.apple.com/en-lamr/108806), [TechRadar](https://www.techradar.com/phones/ios/ios-27s-screen-time-update-looks-impressive-but-it-didnt-wow-me-like-android-17s-pause-point)"
+}
