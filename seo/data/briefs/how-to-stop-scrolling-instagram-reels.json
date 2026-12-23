@@ -1,0 +1,287 @@
+{
+  "title_options": [
+    "How to stop scrolling Instagram Reels (without deleting the app)",
+    "How to stop scrolling Instagram Reels: make your own stopping point mid-scroll",
+    "Can't stop scrolling Reels? How to build the stopping cue Instagram leaves out"
+  ],
+  "search_intent": "How-to with an emotional undertone. The searcher is often mid-habit, frustrated that they keep watching Reels after they stop enjoying them. They want practical steps they can use right away (settings, small tweaks, a way to stop in the moment) and a short explanation of why stopping feels so hard. Most do not want to delete Instagram or be called addicted.",
+  "serp_summary": "Results are mostly utility content: Firefox add-ons (Unscroll Instagram, No More Reels) that only work on desktop web, tech how-tos on pausing a Reel or cutting down Reels suggestions (Android Authority, Guiding Tech, Bustle), thin listicles that use addiction framing, and blog or Blind posts. The usual list is a daily limit, Not interested, grayscale, blockers, deleting the app, and replacing the habit. The strength of these pages is concrete menu paths and honesty that Reels can't be switched off in the app. Their weaknesses: addiction framing, every tactic acts before or outside the session, nothing on how Reels leave you feeling, outdated 15-minute limit advice (the minimum has been 30 minutes since 2022), and no research cited.",
+  "gaps": [
+    "Nothing helps the person who is already 15 Reels deep. Every competitor tactic acts before you open the app. Our angle is a mid-scroll stopping point.",
+    "No result explains why stopping is hard: the stopping cue never arrives (autoplay, infinite scroll). Cite Meinhardt 2026 and the Netflix autoplay study (cautiously, it is a secondary report).",
+    "No one talks about the felt comedown (wired, jaw-clenched, flat). Lead with the body signals.",
+    "Outdated settings: guides still say 15 minutes. Correct this to a 30-minute minimum, and explain how the daily limit differs from break reminders.",
+    "No research: the 2025 Psychological Bulletin meta-analysis (with honest caveats), the one sec PNAS finding that the option to dismiss beats a guilt message, and the breathing evidence.",
+    "Addiction framing is everywhere. We offer a no-guilt, capable-adult alternative.",
+    "An honest, evidence-based take on 'brain rot' is missing."
+  ],
+  "outline": [
+    {
+      "h2": "How do you stop scrolling Instagram Reels? The quick answer",
+      "points": [
+        "Answer-first, 40-60 words: Reels have no natural end, so make your own stopping point. Notice a body cue, pause the Reel, take a 30-second 4-in-6-out reset, then decide on purpose.",
+        "Lead with the feeling (wound up, vaguely wired), not the minutes.",
+        "No deleting the app, no guilt."
+      ]
+    },
+    {
+      "h2": "Why is it so hard to stop scrolling Reels?",
+      "points": [
+        "The format is full-screen and autoplays, and the next clip is already loading, so the stopping cue never comes.",
+        "Meinhardt et al. 2026: infinite scroll can prolong use and lead to post-usage regret. Pop-up interventions lost their effect quickly.",
+        "Netflix autoplay study (secondary report): turning autoplay off meant about 21 fewer minutes a day, credited to friction coming back.",
+        "Willpower advice fails because it asks you to stop at a moment the design never gives you. The problem is the feed, not you."
+      ]
+    },
+    {
+      "h2": "Why do Reels leave you feeling wired instead of relaxed?",
+      "points": [
+        "Describe the felt experience: clenched jaw, raised shoulders, short shallow breaths.",
+        "Nguyen 2025 meta-analysis: associations with stress (r = -.34) and anxiety (r = -.33). It shows associations, not causes.",
+        "Brief note on 'brain rot' (Oxford 2024 definition) and what the evidence does and doesn't show, including Reason's critique."
+      ]
+    },
+    {
+      "h2": "The 30-second mid-scroll reset: a step-by-step script",
+      "points": [
+        "1. Notice one body cue (jaw, shoulders, breath).",
+        "2. Tap and hold to pause the Reel (this is reported UI behavior).",
+        "3. Three rounds of 4 in, 6 out, about 30 seconds. That works out to 6 breaths per minute, inside the slow-breathing range in Zaccaro 2018.",
+        "4. Decide on purpose: keep watching, switch to DMs, or close the app.",
+        "What it feels like, plus common mistakes (forcing the exhale, gulping air).",
+        "Link the free calm 4-6 breathing tool at /tools/.",
+        "Safety: stop if you feel dizzy, and don't do this while driving."
+      ]
+    },
+    {
+      "h2": "What does the research say about slow breathing and feeling calmer?",
+      "points": [
+        "Balban 2023: 5 minutes a day of exhale-focused cyclic sighing improved mood and lowered breathing rate. HRV and heart rate did not change. The study was preliminary.",
+        "Zaccaro 2018: slow breathing is associated with increased HRV. Only 15 small studies were included.",
+        "Keep the claim to 'can help you feel calmer.'"
+      ]
+    },
+    {
+      "h2": "Which Instagram settings actually help with Reels?",
+      "points": [
+        "Daily limit vs. break reminders, quoting Instagram's Help Center difference. Give the general path: Your activity > Time spent.",
+        "The minimum daily limit is 30 minutes (2022), and it covers the whole app, DMs included.",
+        "Break reminders suit Reels sessions better because they track uninterrupted time.",
+        "Reels can't be switched off in the app. 'Not interested' is a secondary-source tip, so hedge it."
+      ]
+    },
+    {
+      "h2": "Small tweaks that make stopping easier (without deleting the app)",
+      "points": [
+        "One sec PNAS finding: a real option to dismiss reduced viral video viewing the most, and a deliberation message alone did nothing. Give yourself a real choice, not a guilt message.",
+        "Environmental tweaks: move Instagram off the home screen, open it with a purpose, keep the phone out of bed.",
+        "Desktop browser add-ons exist, but only for web Instagram.",
+        "One mention of DeRot: it pauses your apps mid-scroll while you reset with a few calming breaths. Pre-launch, so point to the newsletter."
+      ]
+    },
+    {
+      "h2": "When scrolling is a sign of something more",
+      "points": [
+        "If scrolling goes with persistent anxiety, low mood, or sleep problems, talk to a professional. In a crisis, call 988 in the US or local emergency services."
+      ]
+    }
+  ],
+  "questions": [
+    "Can you turn off Reels on Instagram completely?",
+    "Why can't I set an Instagram time limit under 30 minutes?",
+    "What's the difference between Instagram's daily limit and break reminders?",
+    "How do you pause an Instagram Reel?",
+    "Why do I feel wired or anxious after scrolling Reels?",
+    "Is Reels 'brain rot' real?",
+    "Does 'Not interested' reduce how many Reels I see?",
+    "How long does a break from scrolling need to be to feel different?"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "publisher": "Cell Reports Medicine (via PMC)",
+      "year": "2023",
+      "key_findings": "Remote RCT, 5 min/day for 28 days, 108 people randomized. Cyclic sighing raised positive affect by +1.89 per day and lowered breathing rate more than mindfulness. No change in HRV or resting heart rate. Exploratory, with small groups."
+    },
+    {
+      "id": "S2",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "title": "Cyclic sighing can help breathe away anxiety",
+      "publisher": "Stanford Medicine",
+      "year": "2023",
+      "key_findings": "111 healthy volunteers. All breathing groups reported less anxiety. Slower breathing correlated with greater mood improvement. Heart rate did not change. Described as preliminary."
+    },
+    {
+      "id": "S3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6137615",
+      "title": "How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing",
+      "publisher": "Frontiers in Human Neuroscience (via PMC)",
+      "year": "2018",
+      "key_findings": "Defines slow breathing as fewer than 10 breaths per minute. 15 studies in healthy adults. Slow breathing is associated with increased HRV and RSA."
+    },
+    {
+      "id": "S4",
+      "url": "https://ifp.nyu.edu/2025/journal-article-abstracts/bul0000498/",
+      "title": "Feeds, feelings, and focus: short-form video use meta-analysis",
+      "publisher": "Psychological Bulletin (APA), abstract via NYU IFP",
+      "year": "2025",
+      "key_findings": "71 studies, 98,299 participants. Short-form video use was associated with poorer attention (r = -.38), inhibitory control (r = -.41), stress (r = -.34) and anxiety (r = -.33). Associations only."
+    },
+    {
+      "id": "S5",
+      "url": "https://www.psypost.org/large-meta-analysis-links-tiktok-and-instagram-reels-to-poorer-cognitive-and-mental-health/",
+      "title": "Large meta-analysis links TikTok and Instagram Reels to poorer cognitive and mental health",
+      "publisher": "PsyPost",
+      "year": "2025",
+      "key_findings": "Plain-language summary of the meta-analysis. Most included studies were cross-sectional, and few controlled for general social media use."
+    },
+    {
+      "id": "S6",
+      "url": "https://reason.com/2025/12/31/study-short-form-video-isnt-rotting-your-brain",
+      "title": "Study: Short-Form Video Isn't Rotting Your Brain",
+      "publisher": "Reason",
+      "year": "2025",
+      "key_findings": "Critique: the cognition analysis rested on 14 studies, all in China, mostly using self-report. Effects were tied to 'addictive' use rather than time spent."
+    },
+    {
+      "id": "S7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409",
+      "title": "Directing smartphone use through the self-nudge app one sec",
+      "publisher": "PNAS (via PMC)",
+      "year": "2023",
+      "key_findings": "280 users over 6 weeks. 36% of opening attempts were dismissed, and openings fell 57%. In an online experiment (N = 500), the option to dismiss had the strongest effect and the deliberation message had none. Conflict of interest: an author created one sec."
+    },
+    {
+      "id": "S8",
+      "url": "https://arxiv.org/abs/2607.15818",
+      "title": "Can't Stop: How Context and Individual Traits Influence Effectiveness of Different Gradual Interventions for Infinite Scrolling on Short-Form Video Platforms",
+      "publisher": "arXiv / Proc. ACM IMWUT",
+      "year": "2026",
+      "key_findings": "Infinite scroll can prolong use and lead to post-usage regret. In a 7-day field study (N = 104), pop-ups lost their effect quickly and gradual visual friction held up longest."
+    },
+    {
+      "id": "S9",
+      "url": "https://gcn.com/?p=20677",
+      "title": "Netflix 5-second autoplay article",
+      "publisher": "GCN",
+      "year": "2026",
+      "key_findings": "Secondary report of a University of Chicago study of 76 users. Turning autoplay off meant about 21 fewer minutes per day. Cite cautiously."
+    },
+    {
+      "id": "S10",
+      "url": "https://corp.oup.com/news/brain-rot-named-oxford-word-of-the-year-2024/",
+      "title": "'Brain rot' named Oxford Word of the Year 2024",
+      "publisher": "Oxford University Press",
+      "year": "2024",
+      "key_findings": "Gives the definition. Usage rose 230% from 2023 to 2024. First recorded use was in Thoreau's Walden (1854)."
+    },
+    {
+      "id": "S11",
+      "url": "https://help.instagram.com/iphone-app/750317295927782",
+      "title": "Instagram Help Center: daily limit and break reminders",
+      "publisher": "Instagram/Meta",
+      "year": "current",
+      "key_findings": "The daily limit covers time added up across the day. Break reminders cover shorter periods of uninterrupted use. (From a search snippet: the page did not render on fetch.)"
+    },
+    {
+      "id": "S12",
+      "url": "https://www.macrumors.com/2022/02/22/instagram-changes-app-daily-use-limits",
+      "title": "Instagram Limits Users' Ability to Limit How Much Time They Spend in the App",
+      "publisher": "MacRumors",
+      "year": "2022",
+      "key_findings": "Minimum daily limit raised to 30 minutes. Options are 30 min, 45 min, 1 hr, 2 hr and 3 hr. Take a Break offers opt-in reminders."
+    },
+    {
+      "id": "S13",
+      "url": "https://androidauthority.com/how-to-pause-instagram-reels-3389120",
+      "title": "How to pause Instagram Reels",
+      "publisher": "Android Authority",
+      "year": "current",
+      "key_findings": "Tap and hold to pause a Reel (secondary source)."
+    },
+    {
+      "id": "S14",
+      "url": "https://www.bustle.com/life/how-to-turn-instagram-reels-suggestions-off",
+      "title": "How to turn Instagram Reels suggestions off",
+      "publisher": "Bustle",
+      "year": "current",
+      "key_findings": "You can't completely remove Reels. 'Not interested' can reduce suggestions (secondary source)."
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "Instagram's Help Center says the daily limit is a reminder for time added up across the day, while break reminders are for shorter periods of uninterrupted time.",
+      "source_id": "S11"
+    },
+    {
+      "fact": "In February 2022 Instagram raised the minimum daily limit to 30 minutes. The options are 30 min, 45 min, 1 hr, 2 hr and 3 hr.",
+      "source_id": "S12"
+    },
+    {
+      "fact": "A 2025 meta-analysis of 71 studies (98,299 participants) linked more short-form video use with poorer attention (r = -.38) and inhibitory control (r = -.41).",
+      "source_id": "S4"
+    },
+    {
+      "fact": "The same meta-analysis found associations with stress (r = -.34) and anxiety (r = -.33). Its overall mental health link was weak (r = -.21).",
+      "source_id": "S4"
+    },
+    {
+      "fact": "Most studies in the meta-analysis were cross-sectional, and few controlled for general social media use.",
+      "source_id": "S5"
+    },
+    {
+      "fact": "Critics note the cognition findings rested on 14 studies, all in China, mostly using self-report.",
+      "source_id": "S6"
+    },
+    {
+      "fact": "In a 2023 RCT, 5 minutes a day of cyclic sighing raised positive affect by +1.89 per day and lowered breathing rate more than mindfulness. HRV and heart rate did not change.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "Stanford calls the cyclic sighing findings preliminary, and slower breathing correlated with greater mood improvement.",
+      "source_id": "S2"
+    },
+    {
+      "fact": "Slow breathing is defined as fewer than 10 breaths per minute and is associated with increased HRV. Breathing 4 in, 6 out is 6 breaths per minute.",
+      "source_id": "S3"
+    },
+    {
+      "fact": "In a study of the one sec app, the option to dismiss had the strongest effect on viral video viewing, while a deliberation message had no significant effect. Openings fell 57%.",
+      "source_id": "S7"
+    },
+    {
+      "fact": "A 2026 study describes infinite scroll on short-form platforms as prolonging use and leading to post-usage regret. Pop-up interventions lost their effect quickly.",
+      "source_id": "S8"
+    },
+    {
+      "fact": "A secondary report of a University of Chicago study says turning Netflix autoplay off cut viewing by about 21 minutes a day.",
+      "source_id": "S9"
+    },
+    {
+      "fact": "Oxford named 'brain rot' its 2024 Word of the Year. Usage rose 230% from 2023 to 2024.",
+      "source_id": "S10"
+    },
+    {
+      "fact": "You can pause a Reel by tapping and holding (reported by a secondary source).",
+      "source_id": "S13"
+    },
+    {
+      "fact": "Reels can't be completely removed from the Instagram app.",
+      "source_id": "S14"
+    }
+  ],
+  "safety_notes": [
+    "Keep the 4-in-6-out exhale gentle. Stop and breathe normally if you feel dizzy, lightheaded, tingly or short of air.",
+    "No breath holds or fast breathing in this article. If box or 4-7-8 breathing is mentioned, note that holds aren't for everyone (pregnancy, heart or lung conditions, history of fainting or panic).",
+    "Don't do the reset while driving or walking in traffic.",
+    "Keep claims proportional: breathing 'can help you feel calmer.' The short-form video evidence is correlational, so never say Reels damage the brain.",
+    "For persistent anxiety, low mood or sleep problems, see a professional. In a crisis, call 988 in the US or local emergency services.",
+    "Avoid addiction framing throughout.",
+    "Hedge secondary-source UI claims (tap and hold, Not interested), and leave out Sleep mode/Quiet mode because it isn't confirmed."
+  ],
+  "word_count_target": 1700,
+  "dropped_sources": [],
+  "research_notes": "# Research notes: how to stop scrolling Instagram Reels\n\n**Status:** I used all 10 searches and verified the key sources by fetching them. One gap needs your attention before drafting: Instagram's own help pages would not load through the fetch tool. Settings guidance is limited to what is marked \"confirmed\" below.\n\n---\n\n## SERP ANALYSIS\n\n**Who ranks for \"how to stop scrolling instagram reels\":** the results are mostly utility and tech-news content.\n- **Browser add-ons:** many Firefox listings (Unscroll Instagram, ScrollBrake, No More Reels!). These only work on desktop web Instagram.\n- **Tech how-tos:** Android Authority, Dexerto and Guiding Tech on pausing a Reel. Bustle and EaseUS on reducing Reels suggestions (\"You can't completely remove Reels\"). Gulf News on resetting the algorithm.\n- **Thin roundups:** for example a Techlusive web story titled \"Social media addiction? Here's how to stop scrolling Instagram Reels.\"\n- **Blogs and community pages:** Medium (\"Block Instagram Reels and YouTube Shorts\"), Substack, dev.to (\"Overcoming my doomscrolling addiction\"), Blind threads, Product Hunt (ScrollGuard), an Apartment Therapy first-person piece, and a Deakin University research news page (\"Can't stop endlessly scrolling\", which returned 403 so I could not read it).\n- **No Reddit threads came up directly.** Blind and blogs stand in for forum voice.\n\n**Common format:** short listicles. They cover a daily limit, \"Not interested\", grayscale, browser blockers, deleting the app or using the browser version, Android apps like NoScroll, and \"replace the habit.\"\n\n**What they do well:** concrete menu paths, and honesty that Reels can't be fully switched off in the app.\n\n**What they miss or get wrong:**\n1. **Addiction framing.** \"Social media addiction?\", \"doomscrolling addiction\", \"get less addicted.\" That conflicts with our reader and our voice.\n2. **Everything happens before or outside the session.** Blockers, grayscale and deleting the app all act before you open it. Nothing helps the person who is already 15 Reels deep.\n3. **No mention of how Reels leave you feeling.** Results talk about time, not the wired, flat comedown.\n4. **Out-of-date settings.** Guides list 15-minute limits, but Instagram raised the minimum daily limit to 30 minutes in Feb 2022. Menu paths differ from guide to guide.\n5. **No research cited.** No one cites the 2025 *Psychological Bulletin* meta-analysis, the stopping-cue and autoplay research, or breathing evidence.\n6. **One Blind commenter put the time-limit problem well.** The limit covers the whole app, including DMs, so people \"just bump the timer up.\" A reminder is something you dismiss, not a real stopping point.\n\n## GAPS AND ANGLE\n\n- **Why stopping is hard:** the stopping cue never arrives. The research supports this framing:\n  - **Netflix autoplay experiment:** turning autoplay off cut viewing by about 21 minutes a day (secondary source, see below).\n  - **Meinhardt et al. 2026:** describes infinite scroll on short-form platforms as encouraging \"prolonged engagement and post-usage regret.\"\n  - **one sec PNAS study:** the *option to dismiss* reduced viewing of viral clips the most. The deliberation message alone did nothing. This supports \"make a stopping point and give yourself a real choice,\" not \"read a guilt message.\"\n- **The new contribution:** a mid-scroll protocol.\n  1. Notice a body cue (jaw, shoulders, short shallow breaths).\n  2. Tap and hold to pause the Reel. This is UI behavior, reported by secondary sources.\n  3. Do 3 rounds of 4 in, 6 out (about 30 seconds). That is 6 breaths per minute, inside the slow-breathing range (<10/min) in Zaccaro 2018. It also has an exhale emphasis like cyclic sighing in Balban 2023.\n  4. Then make a real decision: keep going, switch to DMs, or close the app.\n  Link the calm 4-6 breathing tool (/tools/).\n- **Honest nuance to include:**\n  - The meta-analysis is correlational, mostly cross-sectional, and the cognition estimates rest on a small, self-report-heavy base. Reason argues it has been exaggerated.\n  - In Balban, heart rate and HRV did not change. Mood and breathing rate did. Keep claims to \"can help you feel calmer,\" not \"resets your vagus nerve.\"\n  - Instagram's tools are blunt: a 30-minute minimum and an app-wide limit.\n- **\"Reels brain rot\":** define it with Oxford's 2024 Word of the Year entry. Then say what the evidence does and doesn't show (associations with attention and stress, not proof of \"rot\").\n- **DeRot mention, once:** the problem is that you have to remember to stop while the feed is working against you. DeRot pauses your apps mid-scroll while you reset with a few calming breaths. It is pre-launch, so point to the newsletter.\n\n## QUESTIONS (PAA, forum and Blind style)\n\n- Can you turn off Reels on Instagram completely? (Not in the app. Desktop browser add-ons only.)\n- How do I set a time limit on Instagram, and why can't I set it under 30 minutes?\n- What's the difference between Instagram's daily limit and break reminders?\n- How do you pause a Reel? (Tap and hold, per secondary sources.)\n- Why can't I stop scrolling Reels even when I'm not enjoying it?\n- Is \"brain rot\" real? Do Reels hurt your attention span?\n- Why do I feel worse/wired/anxious after scrolling Reels?\n- Does grayscale actually help?\n- Will \"Not interested\" or resetting the algorithm reduce Reels?\n- Should I delete Instagram, or use it in a browser instead? (Many readers feel this is too extreme. One Blind user kept reinstalling.)\n- How long should a break from scrolling be to feel different?\n\n## SOURCES\n\nResearch and authoritative:\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9873947 | Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.) | Cell Reports Medicine (via PMC) | 2023 | Remote RCT, 5 min/day for 28 days. 108 randomized: 30 cyclic sighing, 21 box, 33 cyclic hyperventilation, 24 mindfulness. Cyclic sighing: positive affect +1.89 ± 3.76/day (p = 0.025) vs mindfulness +1.22 ± 2.34 (p = 0.06). It was the only breathwork group significantly different from mindfulness, and the benefit grew with consecutive days. Respiratory rate fell more than with mindfulness (p < 0.05). No significant change in HRV, resting heart rate or sleep. Limitations: remote, adherence self-reported, 4-week follow-up, small groups, exploratory and retrospectively registered. Excluded: heart disease, glaucoma, seizure history, pregnancy, psychosis and others.\n\nhttps://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html | Cyclic sighing can help breathe away anxiety | Stanford Medicine | 2023 | 111 healthy volunteers, 5 min daily for a month. All breathing groups reported less anxiety and negative mood. Breathing groups averaged +1.91/day positive affect vs 1.22 for mindfulness (about one-third greater). Cyclic sighing lowered resting breathing rate the most, and slower breathing correlated with greater mood improvement. Heart rate did not change. The study is called \"preliminary.\" Spiegel: exhalation activates the parasympathetic nervous system, which slows heart rate.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6137615 | How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing (Zaccaro et al.) | Frontiers in Human Neuroscience (via PMC) | 2018 | Defines slow breathing as <10 breaths/min. 15 of 2,461 screened studies were included, healthy adults only. Slow breathing is associated with increased HRV and respiratory sinus arrhythmia, and with increased EEG alpha and decreased theta. Only one fMRI study, so the brain findings are tentative. (PubMed record: https://pubmed.ncbi.nlm.nih.gov/30245619/)\n\nhttps://ifp.nyu.edu/2025/journal-article-abstracts/bul0000498/ | Feeds, feelings, and focus: short-form video use meta-analysis (Nguyen et al.) | Psychological Bulletin (APA), abstract via NYU IFP | 2025 | 71 studies, 98,299 participants. More short-form video use was associated with poorer cognition (r = −.34), with the strongest links for attention (r = −.38) and inhibitory control (r = −.41). It was associated with poorer mental health (r = −.21, weak), largest for stress (r = −.34) and anxiety (r = −.33). No association with body image or self-esteem. Few studies looked beyond attention and inhibitory control. Associations only.\n\nhttps://www.psypost.org/large-meta-analysis-links-tiktok-and-instagram-reels-to-poorer-cognitive-and-mental-health/ | Large meta-analysis links TikTok and Instagram Reels to poorer cognitive and mental health | PsyPost | 2025 | Plain-language summary of Nguyen et al. Notes most studies were cross-sectional and few controlled for general social media use.\n\nhttps://reason.com/2025/12/31/study-short-form-video-isnt-rotting-your-brain | Study: Short-Form Video Isn't Rotting Your Brain | Reason | 2025 | Critique: the cognition analysis relied on 14 studies, all conducted in China. It mostly used self-rated attention and self-control. Effects were largely tied to \"addictive\" use and emotional attachment, not time spent. Use only as a counterpoint for nuance.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9974409 | Directing smartphone use through the self-nudge app one sec (Grüning, Riedel, Lorenz-Spreen) | PNAS | 2023 | 280 iOS users over 6 weeks (719 recruited). Users dismissed 36% of opening attempts. Attempts fell 37% from week 1 to week 6 (166 to 105 per user), and actual openings fell 57% overall. Online experiment, N = 500: the option to dismiss had the strongest effect on viral video viewing. The time delay helped but added nothing beyond dismiss, and the deliberation message had no significant effect. Conflict of interest: Riedel created one sec.\n\nhttps://arxiv.org/abs/2607.15818 | Can't Stop: How Context and Individual Traits Influence Effectiveness of Different Gradual Interventions for Infinite Scrolling on Short-Form Video Platforms (Meinhardt, Dragic, Colley, Lukoff, Rukzio) | arXiv / Proc. ACM IMWUT | 2026 | Infinite scroll on short-form apps can prolong use and lead to post-usage regret. 7-day within-subject field study, N = 104. Pop-up interventions worked at first but lost effect quickly. A gradual visual friction kept ratings high longest. In high-impulsivity users the pop-up worked best. Context mattered little.\n\nhttps://gcn.com/?p=20677 | (Netflix 5-second autoplay article) | GCN | 2026 | Secondary report of a University of Chicago study: 76 moderate-to-heavy Netflix users, half turned autoplay off. Result: about 21 fewer minutes watched per day and sessions about 17 minutes shorter, attributed to the \"reappearance of friction.\" Published in Proc. ACM HCI, 2025. Treat as secondary. Publisher credibility is uncertain, so cite cautiously or only for the general point.\n\nhttps://corp.oup.com/news/brain-rot-named-oxford-word-of-the-year-2024/ | 'Brain rot' named Oxford Word of the Year 2024 | Oxford University Press | 2024 | Definition: \"the supposed deterioration of a person's mental or intellectual state, especially viewed as the result of overconsumption of material (now particularly online content) considered to be trivial or unchallenging.\" Usage rose 230% from 2023 to 2024. The first recorded use was Thoreau's *Walden* (1854). Over 37,000 people voted.\n\nInstagram settings (official or near-official):\n\nhttps://help.instagram.com/iphone-app/750317295927782 | Instagram Help Center (break reminders) | Instagram/Meta | current | The page would not render in fetch. The search snippet showed Help Center text: \"The daily time limit feature is a reminder for longer periods of time added up during the day, while the reminder to take breaks is for shorter periods of uninterrupted time spent on Instagram.\" The writer should describe both features but keep menu paths general (\"Your activity > Time spent\").\n\nhttps://help.latest.instagram.com/iphone-app/2049425491975359 | Instagram Help Center mirror (daily limit) | Instagram/Meta | current | Snippet: profile > menu > Your activity > Time spent > Daily limit > choose time > Turn on. Certificate error on fetch, so prefer citing the help.instagram.com URL above.\n\nhttps://www.macrumors.com/2022/02/22/instagram-changes-app-daily-use-limits | Instagram Limits Users' Ability to Limit How Much Time They Spend in the App | MacRumors | 2022 | The minimum daily limit was raised to 30 minutes (from as low as 5–10). Options: 30 min, 45 min, 1 hr, 2 hr, 3 hr. \"Take a Break\" offers opt-in reminders after long stretches.\n\nhttps://about.instagram.com/blog/announcements/new-time-management-tools-on-instagram-and-facebook/ | New Time Management Tools on Instagram and Facebook | Instagram | 2018 | Activity dashboard, daily reminder, and mute push notifications. Old, so use only for background.\n\nNot confirmed on Instagram's help pages. Mention cautiously or skip:\n- **Sleep mode (formerly Quiet mode).** Secondary sources only, with conflicting menu paths: https://techcrunch.com/2023/01/19/instagrams-new-quiet-mode-helps-you-take-a-break-from-the-app\n- **Tap and hold to pause a Reel.** Secondary sources only: https://androidauthority.com/how-to-pause-instagram-reels-3389120, https://www.guidingtech.com/how-to-pause-instagram-reels-videos\n- **\"Not interested\" on Reels.** Bustle and EaseUS only: https://www.bustle.com/life/how-to-turn-instagram-reels-suggestions-off\n\n## SAFETY\n\n- **Keep the exhale gentle.** 4 in, 6 out is gentle slow breathing. Stop and breathe normally if you feel dizzy, lightheaded or tingly, or if you feel short of air. Don't force the exhale or strain to fill your lungs.\n- **No breath holds or fast breathing in this article.** Balban's hyperventilation arm excluded people with heart disease, seizure history, pregnancy, glaucoma and psychiatric conditions. If the article mentions box or 4-7-8 breathing, add a note that holds aren't for everyone (pregnancy, heart or lung conditions, history of fainting or panic).\n- **Proportional claims.**\n  - Breathing \"can help you feel calmer\" or \"may reduce stress.\" It does not treat anxiety.\n  - Balban was preliminary, in healthy volunteers, with no HRV or heart rate change.\n  - The short-form video evidence is correlational. Don't say Reels \"damage\" attention.\n- **Don't drive in-session.** Don't do the protocol while driving or walking in traffic.\n- **When to get help.** If scrolling goes with persistent anxiety, low mood, or sleep problems, talk to a professional. If someone may be in crisis: local emergency services, or 988 in the US.\n- **Avoid addiction framing**, even though competitors use it. Stay with \"the feed winds you up.\""
+}

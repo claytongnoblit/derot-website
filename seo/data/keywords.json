@@ -1077,7 +1077,7 @@
       "angle": "Validate the feeling, explain the comparison and stress loop, offer a reset.",
       "seasonality": [],
       "status": "covered",
-      "covered_by": "why-does-scrolling-make-me-anxious"
+      "covered_by": "how-to-stop-scrolling-instagram-reels"
     },
     {
       "keyword": "feel anxious after social media",
@@ -1247,7 +1247,7 @@
       "seasonality": [],
       "status": "covered",
       "notes": "Gen Z term; trend-driven.",
-      "covered_by": "how-to-de-rot-your-brain"
+      "covered_by": "how-to-stop-scrolling-instagram-reels"
     },
     {
       "keyword": "brain rot meaning",
@@ -2922,9 +2922,10 @@
       "content_type": "how-to",
       "angle": "An Instagram-specific guide that treats Reels and Stories loops as a state problem and offers a mid-scroll breath script instead of deleting the app.",
       "seasonality": [],
-      "status": "queued",
+      "status": "covered",
       "source": "expansion",
-      "added": "2026-10-11"
+      "added": "2026-10-11",
+      "covered_by": "how-to-stop-scrolling-instagram-reels"
     },
     {
       "keyword": "how do i stop scrolling on youtube",
@@ -4204,9 +4205,11 @@
       "content_type": "how-to",
       "angle": "Reels are built so there's never a natural stopping point, so we show how a mid-scroll breath gives you one without deleting the app.",
       "seasonality": [],
-      "status": "queued",
+      "status": "published",
       "source": "expansion",
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "post": "how-to-stop-scrolling-instagram-reels",
+      "published": "2026-12-23"
     },
     {
       "keyword": "how to calm anxiety quickly at work",
