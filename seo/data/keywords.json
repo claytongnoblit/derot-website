@@ -2200,7 +2200,8 @@
       "content_type": "comparison",
       "angle": "Balanced Opal review from its own listing: what it does well, who it suits, and who might prefer a non-blocking reset.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "screenzen-vs-opal"
     },
     {
       "keyword": "opal vs screen time",
@@ -2212,7 +2213,8 @@
       "content_type": "comparison",
       "angle": "Comparison noting both are restriction-first.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "screenzen-vs-opal"
     },
     {
       "keyword": "brick vs opal",
@@ -4263,9 +4265,25 @@
       "content_type": "comparison",
       "angle": "A fair friction-vs-blocking head-to-head, with a brief note on a breathing reset for readers who want neither.",
       "seasonality": [],
-      "status": "queued",
+      "status": "published",
       "source": "expansion",
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "post": "screenzen-vs-opal",
+      "published": "2026-12-24"
+    },
+    {
+      "keyword": "screenzen or opal which is better",
+      "cluster": "comparisons-and-alternatives",
+      "status": "covered",
+      "source": "planner",
+      "covered_by": "screenzen-vs-opal"
+    },
+    {
+      "keyword": "is screenzen free",
+      "cluster": "comparisons-and-alternatives",
+      "status": "covered",
+      "source": "planner",
+      "covered_by": "screenzen-vs-opal"
     }
   ]
 }

@@ -1,0 +1,267 @@
+{
+  "title_options": [
+    "ScreenZen vs Opal: a pause or a planned block?",
+    "ScreenZen vs Opal: friction or a hard lockout, compared",
+    "ScreenZen vs Opal: which approach fits how you scroll?"
+  ],
+  "search_intent": "Commercial investigation, head-to-head. The searcher has narrowed it down to two iPhone screen-time apps. They want to know how each one actually works, what is free and what costs money, how easy each is to get past, and which suits them. A quick verdict, a side-by-side table, and evidence on whether either approach works.",
+  "serp_summary": "Results are thin and mixed in with unrelated software that shares the Opal name (Optimizely Opal, opal.dev). The pages that do compare these two apps are mostly blogs run by competing screen-time apps (Habit Doom, TaskGate, plus many 'Opal alternatives' posts). Ownership is poorly disclosed or not disclosed at all. The usual format is bullets, a table, one section per app, 'Pick X if' lines, then an FAQ. Common mistakes: they invent a $5/month ScreenZen tier, call Opal iOS-only, and quote Opal prices with no source. None of them cite evidence on whether friction or blocking works, and few say how easy each app is to bypass.",
+  "gaps": [
+    "A neutral, sourced comparison: every app fact links to the app's own site or App Store listing, checked December 2026, and DeRot's ownership is disclosed in the first 100 words",
+    "Fix repeated errors: ScreenZen has no subscription (tips only), Opal's site lists iOS, Android and Mac while its App Store listing is iPhone-only and needs iOS 18+, and Opal Pro is $99.99/yr, $19.99/mo or $399.99 lifetime",
+    "Independent evidence on friction (one sec PNAS 2023, CHI 2024) and on hard blocking (PNAS Nexus 2025), with limits stated honestly",
+    "Field-by-field look at how easy each app is to get past, for the reader's real 'nudge or wall' question",
+    "No independent study tests ScreenZen or Opal directly; say so plainly",
+    "The state-over-minutes view: both apps act at the door, and neither helps once you are 15 minutes in and wound up"
+  ],
+  "outline": [
+    {
+      "h2": "ScreenZen vs Opal: the quick answer",
+      "points": [
+        "Answer in 40-60 words: Opal schedules and enforces blocks (with an uncancellable Hard Mode on Pro). ScreenZen is a free speed bump that delays an app so you choose on purpose.",
+        "Disclosure in the first 100 words: DeRot makes an app in this category; we do not rank our own app; no app paid to be included.",
+        "Summary table, ScreenZen and Opal only: How it intervenes | Strictest mode | Free option | Price (as listed, Dec 2026) | Platforms | Setup effort"
+      ]
+    },
+    {
+      "h2": "How we compared ScreenZen and Opal",
+      "points": [
+        "Five fixed criteria: how it intervenes, how strict and how easy to get past, free vs paid, setup effort, platforms",
+        "Sources: only each app's own website and App Store listing, checked December 24, 2026; in-app prices vary by region and offer",
+        "No invented testing, ratings or user counts; app marketing claims about time saved are left out"
+      ]
+    },
+    {
+      "h2": "ScreenZen: a free delay that makes you choose",
+      "points": [
+        "Best for: people who want a nudge, not a wall",
+        "How it works: a delay before opening that can grow with each open, prompts like 'Is this important', interruptions while scrolling, breathing and activities while you wait, Minimal mode",
+        "What stands out: free with optional tips ($5-$40 USD); strict blocking by time range, number of opens or Screen Time; settings lock",
+        "Drawbacks: the default pause is easy to get past; the free model is what the developer says today",
+        "Price and platforms: free; iOS/iPadOS 16.4+, macOS 13+, visionOS; the site also says Windows and Android"
+      ]
+    },
+    {
+      "h2": "Opal: scheduled blocks you can make unbreakable",
+      "points": [
+        "Best for: people who want a planned lockout during set hours",
+        "How it works: uses Apple's Screen Time API; schedules, time limits, open limits, blocklist and allowlist, calendar and location rules, adjustable focus difficulty",
+        "What stands out: free plan with 3 rules; Pro adds Hard Mode ('No way out') and unlimited rules; Deep Focus can't be cancelled or bypassed",
+        "Drawbacks: the strictest modes are Pro-only; App Store in-app prices vary; the App Store listing needs iOS 18",
+        "Price: $99.99/yr (1-week trial), $19.99/mo (3-day trial), $399.99 lifetime, 40% student discount, 30-day refund on web purchases only"
+      ]
+    },
+    {
+      "h2": "How easy is each app to get past?",
+      "points": [
+        "Side by side: ScreenZen default pause vs strict blocking plus settings lock; Opal free vs Hard Mode and Deep Focus",
+        "Practical step: allowlist the apps you need for navigation, family or work before turning on an uncancellable mode",
+        "Opal does not say whether calls stay available, so don't assume they do"
+      ]
+    },
+    {
+      "h2": "Do friction and blocking apps actually work?",
+      "points": [
+        "Friction: in the one sec field study, 36% of opening attempts were dismissed and actual openings fell 57% over 6 weeks; being able to dismiss mattered most. Limits: no control group, and the app's creator is a coauthor",
+        "CHI 2024 (1,039 users): opens became more intentional, but people took breaks from the friction and fell back into old habits",
+        "Blocking: in the PNAS Nexus RCT, 2 weeks without mobile internet improved well-being and attention, but only about 25% fully complied",
+        "No study tests ScreenZen or Opal directly"
+      ]
+    },
+    {
+      "h2": "Which should you pick?",
+      "points": [
+        "If you want a hard lockout on a schedule, pick Opal (Pro if you need it to be unbreakable)",
+        "If you want a free speed bump that makes you choose on purpose, pick ScreenZen",
+        "If you mostly lose it to Reels and Shorts, ScreenZen's Minimal mode",
+        "If you use Android, Windows or an older iPhone, check each app's listed platforms",
+        "If you're a student who wants Pro features, Opal's 40% student discount"
+      ]
+    },
+    {
+      "h2": "A third option if you want neither a gate nor a wall",
+      "points": [
+        "Both apps act at the door. The tax often shows up 15 minutes in: jaw clenched, wired",
+        "ScreenZen does offer breathing while you wait, but that happens before you open the app, not partway through a scroll",
+        "DeRot (pre-launch) meets you mid-scroll and pauses your apps while you reset with a few calming breaths",
+        "A modest evidence note: in a small 2023 study, 5 minutes a day of cyclic sighing improved mood; stop if you feel dizzy",
+        "Who it isn't for: people who want a hard lockout"
+      ]
+    }
+  ],
+  "questions": [
+    "Is ScreenZen really free, and how does it make money?",
+    "Is Opal free, and what do you get without Pro?",
+    "Is Opal Pro worth $99.99 a year?",
+    "Can you get around Opal? What are Hard Mode and Deep Focus?",
+    "Can you get around ScreenZen?",
+    "Does Opal or ScreenZen work on Android, Mac or Windows?",
+    "What does Opal add over iPhone Screen Time?",
+    "Do pause or friction apps actually work?",
+    "Does Opal offer a student discount?"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://screenzen.co/",
+      "title": "ScreenZen official site",
+      "publisher": "ScreenZen LLC",
+      "year": "2026",
+      "key_findings": "Says it is 'completely free' with optional donations. Lists iOS, macOS, Windows and Android. Offers app and website blocking, schedules, daily limits, and a lock mode that makes it harder to uninstall or bypass."
+    },
+    {
+      "id": "S2",
+      "url": "https://apps.apple.com/us/app/-/id1541027222",
+      "title": "ScreenZen- Screen Time Control (US App Store)",
+      "publisher": "Apple App Store / ScreenZen LLC",
+      "year": "2026",
+      "key_findings": "Free; tips of $5, $10, $20 or $40 USD. Delay that can grow with each open, prompts, interruptions while scrolling, strict blocking, settings lock, breathing while you wait, Minimal mode. Needs iOS 16.4+ or macOS 13+."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.opalapp.com/pricing",
+      "title": "Opal pricing",
+      "publisher": "Opal",
+      "year": "2026",
+      "key_findings": "Free plan: 3 rules, app blocking, basic timers; lists iOS, Android and Mac. Pro: $99.99/yr, $19.99/mo or $399.99 lifetime. Hard Mode ('No way out'). 40% student discount. 30-day refund on web purchases."
+    },
+    {
+      "id": "S4",
+      "url": "https://apps.apple.com/gy/app/opal-screen-time-control/id1497465230",
+      "title": "Opal: Screen Time Control (App Store)",
+      "publisher": "Apple App Store / Opal OS Corporation",
+      "year": "2026",
+      "key_findings": "iPhone only, iOS 18+. Uses Apple's Screen Time API. Schedules, limits, allowlist, calendar and location rules. Deep Focus 'won't let you cancel or bypass at all'. In-app prices vary."
+    },
+    {
+      "id": "S5",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409",
+      "title": "Directing smartphone use through the self-nudge app one sec",
+      "publisher": "PNAS",
+      "year": "2023",
+      "key_findings": "280 people completed 6 weeks. 36% of opening attempts dismissed; actual openings down 57%; being able to dismiss had the strongest effect. No control group, and the app's creator is a coauthor."
+    },
+    {
+      "id": "S6",
+      "url": "https://anguilla.dbs.ifi.lmu.de/publications/hgr+24/",
+      "title": "A Longitudinal In-the-Wild Investigation of Design Frictions to Prevent Smartphone Overuse",
+      "publisher": "CHI 2024 / LMU Munich",
+      "year": "2024",
+      "key_findings": "1,039 users over about 13.4 weeks. Friction reduced opening attempts and made opens more intentional; users took breaks from the friction and fell back into old habits."
+    },
+    {
+      "id": "S7",
+      "url": "https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017",
+      "title": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being",
+      "publisher": "PNAS Nexus",
+      "year": "2025",
+      "key_findings": "RCT, 467 participants, 2 weeks blocked. Screen time about 314 to 161 min/day; well-being and attention improved; only about 25.5% fully complied."
+    },
+    {
+      "id": "S8",
+      "url": "https://news.mccombs.utexas.edu/research/to-be-happier-take-a-vacation-from-your-smartphone/",
+      "title": "To Be Happier, Take a Vacation From Your Smartphone",
+      "publisher": "UT Austin McCombs",
+      "year": "2025",
+      "key_findings": "Plain-language university summary of the PNAS Nexus trial."
+    },
+    {
+      "id": "S9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25706656/",
+      "title": "Passive Facebook usage undermines affective well-being",
+      "publisher": "J Exp Psychol Gen (PubMed)",
+      "year": "2015",
+      "key_findings": "Passive Facebook use was associated with drops in affective well-being. Cite the direction of the finding only."
+    },
+    {
+      "id": "S10",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "publisher": "Cell Reports Medicine",
+      "year": "2023",
+      "key_findings": "108 enrolled, 5 min/day for 28 days. Cyclic sighing raised positive affect more than mindfulness; no change in HRV; small, mostly student sample."
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "ScreenZen describes itself as completely free, supported by optional donations",
+      "source_id": "S1"
+    },
+    {
+      "fact": "ScreenZen's only in-app purchases on the US App Store are tips of $5.00, $10.00, $20.00 and $40.00 USD",
+      "source_id": "S2"
+    },
+    {
+      "fact": "ScreenZen's delay before opening an app can grow each time you open it",
+      "source_id": "S2"
+    },
+    {
+      "fact": "ScreenZen offers strict blocking by time range, number of opens or Screen Time, plus a settings lock",
+      "source_id": "S2"
+    },
+    {
+      "fact": "ScreenZen's Minimal mode shows Instagram, YouTube, TikTok and Reddit without Reels, Shorts or endless feeds",
+      "source_id": "S2"
+    },
+    {
+      "fact": "ScreenZen requires iOS/iPadOS 16.4+ or macOS 13+; its site also claims Windows and Android",
+      "source_id": "S2"
+    },
+    {
+      "fact": "Opal's free plan is $0 forever with 3 rules (Schedule, Time Limits, Open Limits), app blocking and basic timers",
+      "source_id": "S3"
+    },
+    {
+      "fact": "Opal Pro is $99.99/year (1-week trial), $19.99/month (3-day trial) or $399.99 lifetime, as listed in USD, checked December 2026",
+      "source_id": "S3"
+    },
+    {
+      "fact": "Opal Pro's Hard Mode: 'No way out. You can't turn Opal off.'",
+      "source_id": "S3"
+    },
+    {
+      "fact": "Opal offers students 40% off Pro; the 30-day money-back guarantee covers web purchases only",
+      "source_id": "S3"
+    },
+    {
+      "fact": "Opal's App Store listing is iPhone-only, needs iOS 18.0+, and uses Apple's Screen Time API",
+      "source_id": "S4"
+    },
+    {
+      "fact": "Opal's Deep Focus 'won't let you cancel or bypass at all'",
+      "source_id": "S4"
+    },
+    {
+      "fact": "In the one sec study, 36% of opening attempts ended with the user dismissing the app, and actual openings fell 57% after 6 weeks",
+      "source_id": "S5"
+    },
+    {
+      "fact": "In the one sec online experiment, the option to dismiss had the strongest effect; the message alone did not work",
+      "source_id": "S5"
+    },
+    {
+      "fact": "A CHI 2024 study of 1,039 one sec users found that people took breaks from the friction and quickly fell back into old habits",
+      "source_id": "S6"
+    },
+    {
+      "fact": "In the PNAS Nexus RCT (467 participants), blocking mobile internet for 2 weeks improved well-being and sustained attention, but only about 25.5% fully complied",
+      "source_id": "S7"
+    },
+    {
+      "fact": "Five minutes a day of cyclic sighing for 28 days raised positive affect more than mindfulness in a 108-person trial",
+      "source_id": "S10"
+    }
+  ],
+  "safety_notes": [
+    "Neither app, and no breathing exercise, treats anxiety, ADHD or compulsive phone use; use phrasing like 'may help' or 'can reduce reflexive opens'",
+    "Before turning on Opal's Hard Mode or Deep Focus, allowlist the apps you need for safety, navigation, family or work. Don't claim calls stay available in Opal",
+    "State the evidence limits: the one sec study had no control group and its creator is a coauthor; the PNAS Nexus trial had low compliance and short follow-up; no study tests ScreenZen or Opal directly; research on scrolling and mood is mixed",
+    "Breathing note: slow breathing with a longer exhale only; stop and breathe normally if dizzy or lightheaded",
+    "Do not cite the apps' marketing numbers ('3 hours saved', '1h23m', '94%')",
+    "Prices are as listed, checked December 2026, and can vary by region and offer",
+    "If phone use is tied to persistent distress, suggest talking to a professional; in a crisis, call 988 (US) or local emergency services"
+  ],
+  "word_count_target": 2000,
+  "dropped_sources": [],
+  "research_notes": "# Research notes: \"screenzen vs opal\"\n\n**Facts checked:** December 24, 2026. App facts come only from each app's own website and App Store listing.\n\n## SERP ANALYSIS\n\n- **Few independent pages rank for this query.** Search results for \"screenzen vs opal\" are thin and mixed with unrelated \"Opal\" software (Optimizely Opal, opal.dev, Gartner and PeerSpot pages). The pages that do compare these two apps are almost all blogs run by competing screen-time apps: Habit Doom (\"Opal vs ScreenZen, Jomo and One Sec (2026)\"), TaskGate (\"TaskGate vs ScreenZen\"), and \"Opal alternatives\" posts from Drill Sergeant, startwithup, Unrotten, FOCO, Kohru, Psalmo, Timily, CursedScreen, Hyperfix/Gainlock and DögEar. Opal's own blog ranks for \"opal vs screen time\" (\"Opal vs Screen Time by iPhone\").\n- **Common format:** a bullet summary, then a table (mechanism, free plan, prices, platforms, App Store ratings), one section per app, \"Pick X if…\" verdicts, and an FAQ.\n- **How they order apps:** Opal is usually the benchmark and other apps are judged against it. Nobody publishes a score. The publisher's own app usually gets extra space or the closing recommendation.\n- **Disclosure is weak.** Habit Doom only discloses ownership inside its own app's section (\"Habit Doom is ours, so read this section with that in mind\"). Its title and intro say nothing. TaskGate's page is plain competitor marketing (it calls ScreenZen's UI less polished than Opal's).\n- **What they get wrong:**\n  - Some third-party pages say ScreenZen has a $4.99 or $5 per month premium tier. ScreenZen's own site says it is \"completely free\" with optional donations.\n  - Several pages call Opal iOS-only. Opal's pricing page now lists \"iOS, Android & Mac\" for the free plan.\n  - Opal prices vary across pages ($6.99/mo, $59.99/yr, $399 lifetime and so on), often with no source.\n  - Habit Doom contradicts itself on ratings, and its prices have no sources.\n- **What they cover well:** the core difference (a pause versus a planned block), Opal's free plan versus Pro, and ScreenZen's tip-only model.\n- **What they miss:**\n  - No evidence on whether a pause or a block actually works.\n  - Nothing on why people reach for the phone, or on how the feed leaves them feeling.\n  - Almost nothing on how easy each app is to get past, which is the reader's real \"nudge or wall\" question.\n\n## GAPS AND ANGLE\n\n1. **Be the neutral, sourced comparison.** Every app fact gets a link to its own site or App Store listing, with prices checked in December 2026. Disclose in the first 100 words that DeRot makes an app in this category and is not ranked.\n2. **Fix the errors other pages repeat:**\n   - ScreenZen has no subscription (official site and US App Store).\n   - Opal's website lists Android and Mac. Its App Store listing is iPhone-only and needs iOS 18 or later.\n   - Opal's real Pro prices are $99.99/yr, $19.99/mo, or $399.99 lifetime.\n3. **Answer \"nudge or wall\" with evidence:**\n   - **Friction:** one sec PNAS 2023 (36% of opening attempts dismissed; 57% fewer actual openings after 6 weeks; the option to dismiss mattered most) and CHI 2024 (1,039 users; people take breaks from the friction and quickly fall back into old habits).\n   - **Hard blocking:** PNAS Nexus 2025 (blocking mobile internet for 2 weeks improved well-being and attention, but only about a quarter of participants fully complied). This is honest support for both approaches.\n4. **Compare how easy each app is to get past, field by field:**\n   - **ScreenZen:** the delay can grow with each open, it can show prompts, and it offers strict blocking (by time range, number of opens, or Screen Time) plus a settings lock.\n   - **Opal free:** Opal is free for basic use, but Hard Mode (\"No way out. You can't turn Opal off.\") is Pro-only.\n   - **Opal Pro:** Deep Focus \"won't let you cancel or bypass at all.\"\n5. **Use the DeRot point of view lightly:** the issue is how the feed leaves you feeling, not only how many minutes you spend. A pause before opening and a schedule both act at the door. Neither helps once you are already 15 minutes in and wound up.\n6. **Third option, after the verdict only:** something that meets you mid-scroll. ScreenZen offers \"breathing and activities\" while you wait for an app. Say that fairly, and note that it is a gate before opening, not a reset partway through a scroll.\n7. **Head-to-head rules:** the table compares ScreenZen and Opal only. DeRot appears after the verdict and stays at or under 4 mentions.\n\n## QUESTIONS (People Also Ask, forum and competitor-blog style)\n\n- Is ScreenZen really free? How does it make money? (Answer: optional tips of $5, $10, $20 or $40 on the US App Store.)\n- Is Opal free, and what do you get without Pro? (Free plan: 3 rules covering schedules, time limits and open limits; app blocking; basic timers; today's Opal Score.)\n- Is Opal Pro worth $99.99 a year?\n- Can you get around Opal? What are Hard Mode and Deep Focus?\n- Can you get around ScreenZen? (Strict blocking and the settings lock make it harder, but the default pause can be passed.)\n- Does Opal work on Android? Does ScreenZen work on Android, Mac or Windows?\n- Opal vs iPhone Screen Time: what does Opal add? (A secondary keyword. Opal uses Apple's Screen Time API.)\n- Do friction or \"pause\" apps actually work?\n- Does Opal offer a student discount? (The pricing page says 40% off Pro.)\n- Can you use ScreenZen and Opal together? Neither site says. Do not answer this from guesswork.\n\n## SOURCES\n\nhttps://screenzen.co/ | ScreenZen official site | ScreenZen LLC | checked Dec 2026 | Calls itself \"completely free,\" with optional small donations. No paid tier mentioned. Says it is \"the only free screen time app for iOS, macOS, Windows and Android.\" Lists app and website blocking, scheduled blocks, daily limits, and a lock mode that makes it harder to uninstall or bypass. Its \"average of 3 hours saved per day\" is self-reported marketing, so don't cite it as fact.\n\nhttps://apps.apple.com/us/app/-/id1541027222 | ScreenZen- Screen Time Control (US App Store) | ScreenZen LLC | checked Dec 2026 |\n- Price: free; the only in-app purchases are tips (Kind $5.00, Generous $10.00, Amazing $20.00, Fantastic $40.00 USD).\n- Features:\n  - Delay before opening, which \"can grow each time you open it\" (\"A bit of time before choosing if you need to open your distracting app\").\n  - Interruptions while scrolling.\n  - Daily limits that can block the app.\n  - Per-app schedules.\n  - Prompts like \"Is this important.\"\n  - Strict blocking by time range, number of opens or Screen Time.\n  - Settings lock.\n  - Breathing and activities while you wait.\n  - Streaks.\n  - Minimal mode (Instagram, YouTube, TikTok and Reddit without Reels, Shorts or endless feeds; v4.0.0).\n- Requirements: iOS or iPadOS 16.4+, macOS 13+, visionOS 1+.\n- Avoid citing: the \"Contains: Advertising\" line in the listing is unclear, and privacy is not a DeRot selling point.\n\nhttps://www.opalapp.com/pricing | Opal pricing | Opal | checked Dec 2026 |\n- Free: \"$0/month, Free, forever,\" no card needed. Includes 3 rules (Schedule, Time Limits, Open Limits), basic timers and soundscapes, app blocking, and today's Opal Score.\n- PRO Yearly: $99.99 billed annually (\"$8.33/month\"), 1-week free trial.\n- PRO Monthly: $19.99/month, 3-day free trial.\n- PRO Lifetime: $399.99, one-time payment.\n- PRO adds: Hard Mode (\"No way out. You can't turn Opal off.\"), unlimited rules, Allow Only, advanced timers, and Opal Score history.\n- Other details: students get 40% off PRO. A 30-day money-back guarantee applies to web purchases only. The free plan lists \"iOS, Android & Mac.\"\n- Note: the page shows \"$\" without a currency code. Present it as USD as shown on the US-facing site.\n\nhttps://apps.apple.com/gy/app/opal-screen-time-control/id1497465230 | Opal: Screen Time Control (App Store, Guyana storefront, prices in USD) | Opal OS Corporation | checked Dec 2026 |\n- Platform: iPhone only, iOS 18.0 or later. Free with in-app purchases.\n- In-app purchase list varies: Yearly $99.99 / $59.99, Weekly $4.99 / $5.99, Monthly $11.99, plus Family Weekly $8.99, Family Monthly $17.99 and Family Yearly $89.99. The listing doesn't say what separates them.\n- How it works: uses Apple's Screen Time API. Offers scheduled blocks, daily limits that trigger blocking, adjustable \"focus difficulty,\" blocklist and allowlist, mindful block screens, calendar-triggered blocks, timed breaks with an intention, Shortcuts and Focus Mode integration, Focus Score, leaderboards, Vacation Mode and location rules (v4.27).\n- Deep Focus: \"won't let you cancel or bypass at all.\"\n- How to use it: use the US pricing page for headline prices. Say App Store prices vary by offer and region. Don't cite the \"1h23m saved / 94% less distracted\" marketing claims.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9974409 | Directing smartphone use through the self-nudge app one sec (Grüning, Riedel, Lorenz-Spreen) | PNAS | 2023 |\n- Field study: 719 recruited, 280 completed 6 weeks. A 10-second delay plus the option to dismiss.\n- 36% of opening attempts ended with the user closing the app (43% in week 1, then a steady 32-34%).\n- Opening attempts fell 37% (166 per user in week 1 to 105 in week 6). Actual openings fell 57% after 6 weeks.\n- Self-reported app time fell about 77 minutes a day.\n- Controlled online experiment (N=500): the option to dismiss had the strongest effect. The delay also worked but added nothing beyond the option. The deliberation message alone did not work.\n- Limits: no randomized control group in the field study, self-selection, and the app's creator is a coauthor (a disclosed conflict of interest).\n\nhttps://anguilla.dbs.ifi.lmu.de/publications/hgr+24/ | A Longitudinal In-the-Wild Investigation of Design Frictions to Prevent Smartphone Overuse (Haliburton et al.) | CHI 2024 (LMU Munich listing) | 2024 | 1,039 one sec users over an average of 13.4 weeks, plus a survey of 249. Most users chose social media apps as targets. Friction reduced opening attempts and led to more intentional openings over time. Users took periodic breaks from the friction and quickly fell back into old habits afterward.\n\nhttps://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017 | Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being (Castelo, Kushlev, Ward, Esterman, Reiner) | PNAS Nexus | 2025 |\n- Design: preregistered RCT with 467 participants. Mobile internet blocked for 2 weeks, with a delayed-intervention control. Calls and texts were still allowed.\n- Screen time fell from about 314 to 161 minutes a day. Well-being, mental health and sustained attention improved. More than 90% improved on at least one outcome.\n- Limits: only about 25.5% (119) met the preregistered compliance definition, and follow-up was short.\n- These numbers come from search summaries of the paper. Check them against the paper before publishing.\n\nhttps://news.mccombs.utexas.edu/research/to-be-happier-take-a-vacation-from-your-smartphone/ | To Be Happier, Take a Vacation … From Your Smartphone | UT Austin McCombs School | 2025 | University summary of the PNAS Nexus trial above. A plain-language backup source.\n\nhttps://pubmed.ncbi.nlm.nih.gov/25706656/ | Passive Facebook usage undermines affective well-being: Experimental and longitudinal evidence (Verduyn et al.) | J Exp Psychol Gen (PubMed) | 2015 | Using Facebook passively in the lab led to drops in affective well-being over time. A field experience-sampling study replicated this. I could not load the abstract to confirm sample sizes, so cite the direction of the finding only. Pair it with the Valkenburg caveat: in a 3-week study of 353 adolescents, the passive-use hypothesis held for only about 20% (from search snippets; the effect is small and varies by person).\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9873947 | Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.) | Cell Reports Medicine | 2023 |\n- Design: remote RCT, 108 enrolled, 5 minutes a day for 28 days. Arms: cyclic sighing (30), box breathing (21), cyclic hyperventilation (33), mindfulness (24).\n- Results: cyclic sighing raised positive affect significantly more than mindfulness and lowered respiratory rate more (p<0.05). State anxiety fell in all groups with no difference between groups. No significant change in heart rate variability or resting heart rate.\n- Safety: 10% reported negative experiences. Excluded heart disease, pregnancy, seizure history and others.\n- Limits: mostly Stanford undergraduates, small arms, and the senior author has a disclosed advisory role with WHOOP.\n- Use only for the third-option note, and keep the claims modest.\n\nhttps://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html | Cyclic sighing can help breathe away anxiety | Stanford Medicine | 2023 | Stanford's summary of the study above. It says 111 volunteers; the paper says 108 enrolled. Use the paper's number.\n\n**For SERP context only (do not cite as fact sources):**\n- https://habitdoom.com/blog/opal-vs-screenzen-jomo-one-sec (competitor blog with weak disclosure)\n- https://taskgate-landing-web.vercel.app/compare/screen-zen (competitor marketing)\n- https://opal.so/blog/opal-vs-screen-time-by-iphone (Opal's own page, ranks for \"opal vs screen time\")\n\n## SAFETY\n\n- **Not medical treatment.** Neither app, and no breathing exercise, treats anxiety, ADHD or compulsive phone use. Use phrasing like \"may help you feel calmer\" or \"can reduce reflexive opens.\" If phone use feels out of control or is tied to persistent low mood, anxiety or sleep problems, suggest talking to a professional. Crisis line: 988 in the US, or local emergency services.\n- **Strict modes.** Opal's Deep Focus and Hard Mode can't be cancelled. Suggest readers allowlist the apps they need for safety, navigation, work or family before turning them on (Opal offers an allowlist). Don't claim calls stay available in Opal, because Opal doesn't say so. The PNAS Nexus blocker allowed calls and texts, but that was a different tool.\n- **Keep the evidence in proportion:**\n  - The one sec study had no control group and its creator is a coauthor.\n  - The PNAS Nexus trial had low compliance and short follow-up.\n  - Research on scrolling and mood is mixed, with small average effects that vary by person.\n  - No independent study tests ScreenZen or Opal specifically. Say so.\n- **Breathing note (third option).** Use slow breathing with a longer exhale only. If the reader feels dizzy or lightheaded, they should stop and breathe normally. Breath holds and fast breathing are not for everyone (pregnancy, heart or lung conditions, a history of fainting or panic).\n- **App marketing numbers.** \"3 hours saved,\" \"1h23m saved\" and \"94% less distracted\" are unverified, self-reported claims. Do not cite them.\n- **Compliance.** Present all prices as \"as listed on [site/App Store], checked December 2026\" and note that in-app prices can vary by region and offer. ScreenZen's US App Store listing shows a copyright of 2025, and one user review says the app was \"free right now.\" Say the free model is what the developer states today."
+}
