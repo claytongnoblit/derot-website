@@ -1,5 +1,169 @@
 # DeRot blog: full text
 
+# 5-5 Breathing: How to Do It, and When to Try 4-6 Instead
+
+URL: https://derot.org/blog/5-5-breathing-how-to/
+Updated: 2026-12-25
+
+Key takeaways:
+- 5-5 breathing means breathing in for 5 seconds and out for 5 seconds with no holds. That's 10 seconds per breath, or 6 breaths a minute.
+- Slow breathing at around 6 breaths a minute consistently raises heart rate variability in lab studies. Its effect on how stressed people feel is modest, though, and one 400-person trial found a normal-paced placebo rhythm worked just as well.
+- In recent head-to-head trials at 6 breaths a minute, an even 5-5 rhythm and a longer-exhale rhythm came out about the same, though older studies are mixed and some favour the longer exhale.
+- Start with 5-5 if you like symmetry or you're new to breathwork. Try 4-6 if you're already wired from the feed and an uneven count doesn't bother you.
+- Keep each breath small and quiet. Breathing slowly and also deeply can tip into over-breathing, which causes lightheadedness and tingling.
+
+5-5 breathing is a slow, even breathing pattern. You breathe in for 5 seconds and out for 5 seconds, with no holds. Each breath takes 10 seconds, so you end up at 6 breaths a minute, a rate many slow-breathing studies use. One minute is six breaths. For stress, the NHS suggests doing it for at least 5 minutes.
+
+Below you'll find a 60-second walk-through that works mid-scroll, an honest look at what the research does and doesn't show, and a straight answer on when 4-6 breathing (the longer-exhale cousin of 5-5) might suit you better.
+
+## What is 5-5 breathing? (Quick answer)
+
+5-5 breathing, also called equal or balanced breathing, means inhaling for a count of 5 and exhaling for a count of 5 without pausing at either end. The arithmetic is the useful part: 5 seconds in plus 5 seconds out is 10 seconds per breath, and 60 divided by 10 is 6 breaths per minute.
+
+That counts as slow. Researchers generally define [slow breathing as fewer than 10 breaths a minute](https://pmc.ncbi.nlm.nih.gov/articles/PMC6137615), and 6 sits well inside that range.
+
+You'll also see 5-5 called [coherent breathing](/glossary/#coherent-breathing). Resonance breathing is a related idea. It uses a personal rate, usually found with biofeedback equipment, that tends to land somewhere near 6 breaths a minute. For everyday use, 5-5 is a good default that doesn't need any equipment.
+
+You may have already done it without knowing the name. [The NHS breathing exercise for stress](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/) uses the same counts: in through the nose for 5, out through the mouth for 5, for at least 5 minutes. It also says plainly that you may not manage a count of 5 at first.
+
+## How to do 5-5 breathing in 60 seconds
+
+Here's the one-minute version: six slow breaths, each 5 seconds in and 5 seconds out, kept small and quiet. You don't need to be sitting cross-legged, and you don't need to close your eyes.
+
+1. **Let the phone rest.** Put it face down, or let your hand drop into your lap. The screen can stay on.
+2. **Unclench.** Let your jaw hang slightly open, take your tongue off the roof of your mouth, and let your shoulders drop.
+3. **Breathe in through your nose for 5.** Keep it gentle and low, into your belly and lower ribs. Count at roughly one number per second.
+4. **Breathe out for 5.** Use your nose or softly parted lips. At the top and bottom, turn the breath around smoothly without stopping.
+5. **Count your breaths.** Count them silently up to six. If you lose track easily, fold a finger on your free hand for each full breath: a full hand, then one more breath, is about a minute.
+6. **Check in.** Notice your jaw, your shoulders and how fast your thoughts are going. Then carry on, or do another minute.
+
+If you'd like a breathing pacer, open our [free custom breathing timer](/tools/custom-breathing-timer/) and set it to inhale 5, hold 0, exhale 5, hold 0. Your mental count tends to speed up when you're wound up, and a pacer stops the drift without you having to think about it.
+
+**If 5 seconds feels too long,** try 4-4 or even 3-3. That's still slower than you were breathing before, and you can stretch the count over a few sessions. The NHS makes the same point: [don't force it](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/).
+
+## Using 5-5 breathing mid-scroll
+
+The best time for 5-5 is usually the middle of a scroll, the moment you notice the feed has wound you up. Before you open an app you're usually fine. The wired feeling builds while you scroll.
+
+As we see it, the problem isn't how many minutes you spent. It's the state you end up in: jaw clenched, breath shallow or held, thumb moving faster than you're reading, shoulders creeping up toward your ears. Any one of those is your cue.
+
+A script for that moment:
+
+> Thumb off the screen. Jaw loose. In, two, three, four, five. Out, two, three, four, five.
+
+Do that six times. Then decide, from a slightly calmer place, whether you actually want to keep scrolling. Sometimes you will, and that's fine.
+
+To be honest about it, studies of slow breathing usually use sessions of 5 minutes or more, and we haven't found any study that tests a 60-second reset in the middle of a feed. One minute may help you feel a bit calmer. Part of the benefit may come from simply stopping and paying attention to your body (more on that below). If you want the longer view, we cover [how long breathing exercises take to work](/blog/how-long-breathing-exercises-work/), from a single breath to several weeks.
+
+This mid-scroll moment is the one we're building DeRot for. The app is coming soon to iOS. It pauses your apps while you reset with a few calming breaths, so your shoulders can come down before you choose what to do next.
+
+## What does the research say about 6 breaths a minute?
+
+In lab studies, breathing at about 6 breaths a minute consistently raises heart rate variability. Its effect on how stressed people say they feel is real but modest, and it isn't clear that the specific rate is what does the work.
+
+- **Heart rhythm.** A systematic review of slow-breathing studies linked the practice to [higher heart rate variability](https://pmc.ncbi.nlm.nih.gov/articles/PMC6137615). [Heart rate variability](/glossary/#heart-rate-variability) is commonly used as a marker of the calming side of the nervous system.
+- **Feelings and focus.** The same review linked slow breathing to [more alpha brain activity and better emotional control](https://pmc.ncbi.nlm.nih.gov/articles/PMC6137615), though the authors note the mechanisms are still debated.
+- **Stress overall.** Across 12 randomized trials with 785 adults, breathwork produced a [small to moderate reduction in stress](https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/), but most of the studies had a moderate risk of bias. The authors advise reading the results cautiously.
+- **The placebo surprise.** In a trial of 400 adults, about 10 minutes a day of breathing at roughly 5.5 breaths a minute for 4 weeks [reduced stress no more than a 12-breaths-a-minute placebo pace](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10719279/). Stress went down in both groups. One reading is that the pause, the attention and the routine may matter as much as the exact rate.
+- **Same session, different patterns.** In a 2025 lab study of 84 students, 6-breaths-a-minute breathing (tested at both 5:5 and 4:6) [raised HRV more than square or 4-7-8 breathing](https://pubmed.ncbi.nlm.nih.gov/39864026/). It also caused mild over-breathing, and mood didn't change in that single session. The researchers [called for multi-week studies](https://scholarsarchive.byu.edu/etd/10696).
+- **Slower may feel better.** In a Stanford study of 108 volunteers who [practised for 5 minutes a day for a month](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947), [slower breathing rates were associated with bigger gains in positive mood](https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html). The study reported this link, a small one, for the practices it compared (cyclic sighing, box breathing, cyclic hyperventilation and mindfulness meditation). 5-5 itself wasn't one of them, so this is a hint about slow breathing in general, not a test of this pattern.
+
+Put together: 5-5 breathing is a sensible, low-risk way to slow down, and it may help you feel calmer. It isn't a proven stress treatment, and anyone who tells you it is has skipped the placebo trial.
+
+## 5-5 vs 4-6 breathing: does a longer exhale matter?
+
+At the same 6 breaths a minute, recent head-to-head trials find little difference between an even rhythm and a longer exhale, though older research is mixed and some of it favours the longer exhale. Rate seems to matter more than ratio. A longer exhale may still feel like more of a comedown to some people.
+
+- Two randomized studies at 6 breaths a minute found [no HRV difference between 1:1 and 1:2 inhale-to-exhale ratios](https://pmc.ncbi.nlm.nih.gov/articles/PMC11310264). The same paper's review of nine earlier studies was more mixed, with four of them favouring longer exhales. The authors concluded that a 1:1 rhythm is a fine choice if the person prefers it, as long as it doesn't lead to over-breathing.
+- In a 12-week randomized trial of 99 adults, equal and longer-exhale slow breathing [both reduced anxiety, with no significant difference between them](https://pmc.ncbi.nlm.nih.gov/articles/PMC10395759/) (p=0.35).
+- A 2014 lab study found that breathing at 5.5 breaths a minute, slightly slower than 5-5, with an equal inhale and exhale produced [higher HRV than the other patterns tested](https://pubmed.ncbi.nlm.nih.gov/24380741/). That's mild evidence in favour of an even ratio, not a test of 5-5 itself.
+- Cyclic sighing, which ends with a long exhale, [produced the largest gain in positive mood of the practices compared](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947) in a month-long study, though its lead over the other breathing exercises was small. That study had no 5-5 or 4-6 group, so it can't settle this question.
+
+So why would anyone pick 4-6? Some people find the long out-breath feels like letting go, and when you're already keyed up, that sensation can matter more than an HRV number. Some of the older research leans the same way. Others find the uneven count fiddly and lose track. Both are reasonable. The evidence says choose the one you'll actually do.
+
+| | 5-5 breathing | 4-6 breathing |
+|---|---|---|
+| Counts | In 5, out 5, no holds | In 4, out 6, no holds |
+| Breaths per minute | 6 | 6 |
+| Easy without a pacer? | Yes, same count both ways | Harder, the uneven count tends to drift |
+| How it tends to feel | Steady, like a slow swing | A sense of letting go on the long exhale |
+| Head-to-head evidence | About the same as longer exhales in recent trials | About the same in recent trials; some older studies favour it |
+| Good moment for it | Learning, daily practice, counting on autopilot | Already wired, mid-scroll or late at night |
+
+If you want to try the other side, use the [calm 4-6 breathing timer](/tools/calm-breathing-4-6/) or read our step-by-step guide to [4-6 breathing in 60 seconds](/blog/4-6-breathing-how-to/).
+
+## How 5-5 breathing feels, and common mistakes
+
+Done well, 5-5 feels steady and a little like rocking. The first two or three breaths often bring mild air hunger, a small urge to grab a bigger breath. For many people that fades by the third or fourth breath, and their shoulders drop without being asked.
+
+Most problems come from trying too hard:
+
+- **Forcing big breaths.** Slow plus deep can add up to more air than your body needs, which is over-breathing. It can make you lightheaded or give you tingling in your fingers or lips. The 2025 lab study [measured mild over-breathing at 6 breaths a minute](https://pubmed.ncbi.nlm.nih.gov/39864026/). Fix: take breaths small enough that someone next to you wouldn't hear them.
+- **Lifting your shoulders on the inhale.** That's breathing into your neck and chest. Fix: put a hand on your belly and let it move first, with your lower ribs widening sideways.
+- **Holding at the top.** A pause after the inhale turns 5-5 into 5-5-5 or box breathing, which feels quite different. If holds make you tense, our piece on [why box breathing can make you anxious](/blog/why-does-box-breathing-make-me-anxious/) explains the air-hunger side of it.
+- **Counting too fast.** Your inner clock speeds up when you're wired, so "five" can arrive after three seconds. Fix: use a pacer for the first few sessions.
+- **Breathing slowly with a tight grip.** A clenched jaw and a white-knuckle hold on the phone work against you. Fix: put the phone down for the minute.
+
+If it feels like a struggle, shorten to 4-4. A comfortable rhythm beats an impressive one.
+
+## 5-5 vs 5-5-5 vs five-finger breathing
+
+These names sound alike but describe different techniques. 5-5 has no holds. 5-5-5 adds a hold. Five-finger breathing uses touch rather than a count.
+
+- **5-5 breathing:** in 5, out 5, no holds. That's 6 breaths a minute.
+- **5-5-5 breathing:** in 5, hold 5, out 5 (versions differ on where the hold goes). The hold slows you to about 4 breaths a minute and adds some tension for some people.
+- **Five-finger breathing:** trace up and down the fingers of one hand with the index finger of the other, breathing in as you go up a finger and out as you come down. There's no fixed count, and it's handy for grounding.
+- **"Five deep breaths":** just what it says, with no set timing.
+
+Holds aren't for everyone. If you're pregnant, have a heart or lung condition, or have a history of fainting or panic, check with a clinician before practising patterns with breath holds. 5-5 avoids holds entirely, which is one reason it makes a gentle starting point.
+
+## Should you start with 5-5 or 4-6?
+
+If you like symmetry or you're new to breathwork, start with 5-5. If you're already wired from the feed and an uneven count doesn't bother you, try 4-6. Both land at 6 breaths a minute, and the research so far doesn't name a clear winner.
+
+Either way, keep the breaths small, slow and quiet. Pick one pattern for a week or two so it becomes automatic, and save the experimenting for later.
+
+A few safety notes:
+
+- Stop and breathe normally if you feel dizzy, lightheaded or tingly. Then try again with a shorter count.
+- [Don't do breathing exercises while driving](https://health.clevelandclinic.org/breathwork), and learn new techniques at rest first.
+- Breathing exercises can help you feel calmer, but they don't replace care. If anxiety, panic, sleep problems or low mood stick around, talk to a doctor or mental health professional. If you're in crisis, contact local emergency services or call or text 988 in the US.
+
+## FAQ
+**Is 5-5 breathing the same as coherent or resonance breathing?**
+Mostly, yes. Coherent breathing generally means slow, even breathing near 6 breaths a minute, and exact rates vary: one large 2023 placebo-controlled trial used about 5.5. 5-5 gives you exactly 6. Resonance breathing is related but personalized: biofeedback is used to find the rate that maximizes your heart rate variability, which often lands near 6 breaths a minute. For everyday use without equipment, 5-5 is a practical stand-in.
+
+**Should I breathe through my nose or mouth for 5-5 breathing?**
+Breathe in through your nose if you can. The NHS version of this exercise uses a nasal inhale, and breathing through your nose makes it easier to keep each breath small and quiet. For the exhale, your nose or softly parted lips both work, so choose whichever feels easier. If your nose is blocked, gentle mouth breathing is fine. Just keep the breaths small.
+
+**Why do I feel lightheaded during slow breathing?**
+Usually because the breaths are too big. Breathing slowly and deeply at the same time can move more air than your body needs, which lowers carbon dioxide and can cause lightheadedness or tingling. A 2025 lab study measured mild over-breathing at 6 breaths a minute. Stop, breathe normally, then try again with smaller, quieter breaths or a shorter 4-4 count.
+
+**Does one minute of 5-5 breathing do anything?**
+It may help you feel a bit calmer, but we haven't found a study that tests a single minute on its own. Research on slow breathing usually uses sessions of 5 minutes or more, and the NHS suggests at least 5. One minute is still a useful pause in the middle of a scroll: you stop, notice your body and slow down. Do more if it feels good.
+
+**Is 5-5 breathing better than box breathing or 4-7-8?**
+For heart rate variability in one session, possibly. A 2025 study of 84 students found that breathing at 6 breaths a minute, at either 5:5 or 4:6, raised HRV more than square breathing or 4-7-8. Mood didn't differ in that single lab session. 5-5 also has no breath holds, so many people find it gentler.
+
+**What if 5 seconds feels too long?**
+Shorten it. Try 4-4, or 3-3 if 4 still feels like a strain. Either one is slower than your usual breathing and still steady. The NHS notes that many people can't manage a count of 5 at first and says not to force it. Over a few sessions the longer count usually starts to feel natural.
+
+## Sources
+- Breathing exercises for stress: https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/
+- Do Longer Exhalations Increase HRV During Slow-Paced Breathing?: https://pmc.ncbi.nlm.nih.gov/articles/PMC11310264
+- Slow breathing for reducing stress: The effect of extending exhale: https://pmc.ncbi.nlm.nih.gov/articles/PMC10395759/
+- Breathing at a rate of 5.5 breaths per minute with equal inhalation-to-exhalation ratio increases heart rate variability: https://pubmed.ncbi.nlm.nih.gov/24380741/
+- Comparing the Effects of Square, 4-7-8, and 6 Breaths-per-Minute Breathing Conditions on HRV, CO2 Levels, and Mood: https://pubmed.ncbi.nlm.nih.gov/39864026/
+- Comparing the Effects of Square, 4-7-8, and 6 Breaths-per-Minute Breathing (thesis): https://scholarsarchive.byu.edu/etd/10696
+- Effect of coherent breathing on mental health and wellbeing: a randomised placebo-controlled trial: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10719279/
+- Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials: https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/
+- How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing: https://pmc.ncbi.nlm.nih.gov/articles/PMC6137615
+- Brief structured respiration practices enhance mood and reduce physiological arousal: https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947
+- Cyclic sighing can help breathe away anxiety: https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html
+- Breathwork: What it is and techniques to try: https://health.clevelandclinic.org/breathwork
+
+---
+
 # ScreenZen vs Opal: Friction or Blocking?
 
 URL: https://derot.org/blog/screenzen-vs-opal/

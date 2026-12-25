@@ -1,0 +1,274 @@
+{
+  "title_options": [
+    "5-5 Breathing: How to Do It in 60 Seconds (and When to Pick 4-6 Instead)",
+    "5-5 Breathing: The Even 6-Breaths-a-Minute Reset, Explained Honestly",
+    "How to Do 5-5 Breathing: Steps, Mistakes, and 5-5 vs 4-6"
+  ],
+  "search_intent": "Mostly how-to with a bit of explanation. The searcher wants the counts and steps for 5-5 breathing right away, then a short answer on why it works, how long to do it, and whether it differs from 5-5-5, coherent breathing, or a longer-exhale pattern like 4-6.",
+  "serp_summary": "The results are thin and scattered. The NHS breathing page is the most authoritative and teaches 5-5 without naming it (in 5, out 5, at least 5 minutes, don't force it). It has no evidence section and doesn't mention the 6-breaths-a-minute math. Insight Timer ranks with guided audio that makes big claims and cites nothing. Name confusion takes up a lot of the page: five-finger breathing (Cleveland Clinic, Bustle), 5-5-5 with holds (ora.it.com, Skool), and \"five deep breaths\" (Psychology Today). Pages about nearby exhale techniques (Stanford cyclic sighing, TIME box breathing) don't cover 5-5. The format that wins is short steps plus a brief \"why it works.\" Most pages treat 5-5 as proven and give no safety notes beyond \"don't force it.\"",
+  "gaps": [
+    "No top result explains the math: 5 s in + 5 s out = 10 s, so 6 breaths a minute, the rate most often studied",
+    "No result answers 5-5 vs a longer exhale, even though head-to-head studies exist (Meehan & Shaffer 2024, Birdee 2023, Marchant 2025)",
+    "None mention Fincham 2023: coherent breathing did no better on stress than a 12 bpm placebo pace",
+    "No 60-second version and no real-life moment to use it (mid-scroll)",
+    "No coverage of over-breathing or lightheadedness, though Marchant 2025 measured mild over-breathing at 6 bpm",
+    "No result clears up 5-5 vs 5-5-5 vs five-finger breathing",
+    "Brief limitation: the Fincham RCT appears in the verified list only as www.ncbi.nlm.nih.gov/pmc/articles/PMC10719279/, the same article as the PMC URL in the notes. The writer should use the verified form",
+    "Steffen 2017 and the exact resonance-frequency range are not verified. Keep resonance claims loose and uncited"
+  ],
+  "outline": [
+    {
+      "h2": "What is 5-5 breathing? (Quick answer)",
+      "points": [
+        "Definition: in through the nose for 5 seconds, out for 5, no holds. That is 10 seconds per breath, or 6 breaths a minute",
+        "Also called equal or coherent breathing. Resonance breathing is a personalized rate near 6 bpm, so keep that loose",
+        "Slow breathing is usually defined as under 10 breaths a minute (Zaccaro 2018)",
+        "The NHS teaches the same counts for stress"
+      ]
+    },
+    {
+      "h2": "How to do 5-5 breathing in 60 seconds",
+      "points": [
+        "Numbered steps: set the phone down or let it rest, unclench the jaw, drop the shoulders",
+        "Breathe in gently through the nose for 5, then out slowly for 5 without pausing at either end",
+        "Count on your fingers: one per breath. Six fingers = about 1 minute",
+        "Keep breaths small and quiet, not big gulps",
+        "Link to the /tools/ custom timer set to inhale 5, exhale 5, no holds",
+        "If 5 feels too long, use 4-4 or 3-3 (NHS: you may not manage 5 at first)"
+      ]
+    },
+    {
+      "h2": "Using 5-5 breathing mid-scroll",
+      "points": [
+        "The DeRot view: the feed winds you up, so the useful moment is mid-scroll, when you notice a clenched jaw or a wired feeling",
+        "A short script for that moment",
+        "Honest note: studies use 5 to 20 minutes, and a 60-second reset is untested. It may help you feel a bit calmer",
+        "At most one light mention: DeRot pauses your apps while you reset with a few calming breaths"
+      ]
+    },
+    {
+      "h2": "What does the research say about 6 breaths a minute?",
+      "points": [
+        "Laborde 2022, 223 studies: slow breathing raises vagally mediated HRV during a session, right after, and across multi-session programs",
+        "Breathwork meta-analysis: small to moderate stress reduction, mostly moderate risk of bias, interpret cautiously",
+        "Fincham 2023 RCT, n=400: stress fell equally with 5.5 bpm and a 12 bpm placebo pace. Some of the benefit may come from pausing and paying attention",
+        "Marchant 2025: 6 bpm raised HRV more than box or 4-7-8, but mood did not change in the lab"
+      ]
+    },
+    {
+      "h2": "5-5 vs 4-6 breathing: does a longer exhale matter?",
+      "points": [
+        "Meehan & Shaffer 2024: at 6 bpm, no HRV difference between 1:1 and 1:2. 1:1 is fine depending on preference, as long as it doesn't cause over-breathing",
+        "Birdee 2023 12-week RCT: equal and longer exhales both reduced stress, with no significant difference",
+        "Lin 2014: 5.5 bpm at a 5:5 ratio gave higher HRV than the other patterns tested",
+        "Cyclic sighing (long exhale) improved mood most in Balban 2023, but that study had no 5-5 or 4-6 arm",
+        "Conclusion: rate matters more than ratio. A longer exhale may give a little more comedown for some people",
+        "Comparison table: 5-5 vs 4-6, covering rate, ease without a pacer, how it feels, best moment",
+        "Link to the /tools/ calm 4-6 breathing tool"
+      ]
+    },
+    {
+      "h2": "How 5-5 feels, and common mistakes",
+      "points": [
+        "What it feels like: steady, a bit like rocking. The first few breaths may feel like slight air hunger",
+        "Mistake: forcing big breaths causes over-breathing, lightheadedness, and tingling",
+        "Mistake: shoulders rising on the inhale. Breathe low into the belly and ribs",
+        "Mistake: holding at the top turns it into 5-5-5 or box breathing",
+        "Mistake: counting too fast, or gripping the phone with a tight jaw",
+        "Fix: shorter counts and quieter breaths"
+      ]
+    },
+    {
+      "h2": "5-5 vs 5-5-5 vs five-finger breathing",
+      "points": [
+        "5-5: no holds",
+        "5-5-5: adds a 5-second hold",
+        "Five-finger breathing: trace your hand as you breathe, with no fixed count",
+        "Holds are not for everyone"
+      ]
+    },
+    {
+      "h2": "Should you start with 5-5 or 4-6?",
+      "points": [
+        "Decision line: if you like symmetry or you are new to breathwork, start with 5-5",
+        "If you are already wired from the feed and an uneven count doesn't bother you, try 4-6",
+        "Either way, keep breaths small and slow",
+        "Safety: stop if dizzy, don't practise while driving, and see a professional for persistent anxiety (988 in the US if in crisis)"
+      ]
+    }
+  ],
+  "questions": [
+    "Is 5-5 breathing the same as coherent or resonance breathing?",
+    "Is 5-5 breathing the same as 5-5-5 breathing?",
+    "Is a longer exhale better than 5-5 breathing?",
+    "How long should I do 5-5 breathing, and does one minute do anything?",
+    "Should I breathe through my nose or mouth for 5-5 breathing?",
+    "Why do I feel lightheaded during slow breathing?",
+    "What if 5 seconds feels too long?",
+    "Is 5-5 better than box breathing or 4-7-8?"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+      "title": "Breathing exercises for stress",
+      "publisher": "NHS (UK)",
+      "year": "current",
+      "key_findings": "Breathe in through the nose to a count of 5, out to a count of 5, for at least 5 minutes, ideally daily. You may not manage this at first, so don't force it."
+    },
+    {
+      "id": "S2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11310264",
+      "title": "Do Longer Exhalations Increase HRV During Slow-Paced Breathing?",
+      "publisher": "Applied Psychophysiology and Biofeedback (Meehan & Shaffer)",
+      "year": "2024",
+      "key_findings": "Two within-subject studies (n=26, n=16) at 6 bpm found no HRV difference between 1:1 and 1:2 ratios. 1:1 is usable depending on client preference if it doesn't cause over-breathing. Cite the conclusion, not individual numbers."
+    },
+    {
+      "id": "S3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10395759/",
+      "title": "Slow breathing for reducing stress: The effect of extending exhale",
+      "publisher": "Complementary Therapies in Medicine (Birdee et al.)",
+      "year": "2023",
+      "key_findings": "12-week RCT, 100 adults aged 30-60. Exhale>inhale and exhale=inhale both reduced anxiety, with no significant difference (p=0.35, d=0.2)."
+    },
+    {
+      "id": "S4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24380741/",
+      "title": "Breathing at a rate of 5.5 breaths per minute with equal inhalation-to-exhalation ratio increases heart rate variability",
+      "publisher": "International Journal of Psychophysiology (Lin et al.)",
+      "year": "2014",
+      "key_findings": "5.5 bpm at a 5:5 ratio gave higher SDNN and LF power than the other patterns tested. Sample size not confirmed."
+    },
+    {
+      "id": "S5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39864026/",
+      "title": "Comparing the Effects of Square, 4-7-8, and 6 Breaths-per-Minute Breathing Conditions on HRV, CO2 Levels, and Mood",
+      "publisher": "Applied Psychophysiology and Biofeedback (Marchant et al.)",
+      "year": "2025",
+      "key_findings": "84 students. 6 bpm (4:6 and 5:5) raised HRV more than square or 4-7-8 breathing, lowered end-tidal CO2 (mild over-breathing), and did not change mood or blood pressure."
+    },
+    {
+      "id": "S6",
+      "url": "https://scholarsarchive.byu.edu/etd/10696",
+      "title": "Comparing the Effects of Square, 4-7-8, and 6 Breaths-per-Minute Breathing (thesis)",
+      "publisher": "Brigham Young University ScholarsArchive",
+      "year": "2025",
+      "key_findings": "Confirms both 6 bpm ratios were tested. The over-breathing was unexpected. Calls for multi-week studies."
+    },
+    {
+      "id": "S7",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10719279/",
+      "title": "Effect of coherent breathing on mental health and wellbeing: a randomised placebo-controlled trial",
+      "publisher": "Scientific Reports (Fincham, Strauss, Cavanagh)",
+      "year": "2023",
+      "key_findings": "n=400. About 5.5 bpm nasal breathing vs a 12 bpm placebo pace, about 10 min a day for 4 weeks. Stress fell equally in both groups (group×time p=0.765)."
+    },
+    {
+      "id": "S8",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/",
+      "title": "Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials",
+      "publisher": "Scientific Reports (Fincham et al.)",
+      "year": "2023",
+      "key_findings": "12 RCTs, 785 adults: stress g=-0.35. Most studies had moderate risk of bias. Interpret very cautiously."
+    },
+    {
+      "id": "S9",
+      "url": "https://ro.uow.edu.au/test2021/5166",
+      "title": "Effects of voluntary slow breathing on heart rate and heart rate variability: systematic review and meta-analysis",
+      "publisher": "Neuroscience & Biobehavioral Reviews (Laborde et al.)",
+      "year": "2022",
+      "key_findings": "223 studies. Vagally mediated HRV rose during sessions, right after, and after multi-session programs. Few adverse effects expected."
+    },
+    {
+      "id": "S10",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6137615",
+      "title": "How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing",
+      "publisher": "Frontiers in Human Neuroscience (Zaccaro et al.)",
+      "year": "2018",
+      "key_findings": "15 studies. Slow breathing is defined as under 10 breaths a minute and is linked to higher HRV, more alpha EEG, and better emotional control. Mechanisms are still debated."
+    },
+    {
+      "id": "S11",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "publisher": "Cell Reports Medicine (Balban et al.)",
+      "year": "2023",
+      "key_findings": "5 min a day for a month. Breathwork, especially cyclic sighing, improved mood more than mindfulness. No 5-5 or 4-6 arm."
+    },
+    {
+      "id": "S12",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "title": "Cyclic sighing can help breathe away anxiety",
+      "publisher": "Stanford Medicine",
+      "year": "2023",
+      "key_findings": "111 volunteers. Slower breathing rates were associated with bigger gains in positive affect. All breathing groups reduced anxiety."
+    },
+    {
+      "id": "S13",
+      "url": "https://health.clevelandclinic.org/breathwork",
+      "title": "Breathwork: What it is and techniques to try",
+      "publisher": "Cleveland Clinic",
+      "year": "current",
+      "key_findings": "Don't do breathing exercises while driving. Learn techniques at rest first."
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "The NHS stress breathing exercise uses an inhale to a count of 5 and an exhale to a count of 5, repeated for at least 5 minutes, and says you may not manage 5 at first.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "Slow breathing is generally defined as fewer than 10 breaths per minute.",
+      "source_id": "S10"
+    },
+    {
+      "fact": "A meta-analysis of 223 studies found slow breathing increased vagally mediated HRV during sessions, immediately after, and after multi-session interventions.",
+      "source_id": "S9"
+    },
+    {
+      "fact": "At 6 breaths a minute, 1:1 and 1:2 inhale-exhale ratios produced no differences in HRV across two randomized studies.",
+      "source_id": "S2"
+    },
+    {
+      "fact": "In a 12-week RCT of 100 adults, equal and longer-exhale slow breathing both reduced anxiety, with no significant difference between them (p=0.35).",
+      "source_id": "S3"
+    },
+    {
+      "fact": "Breathing at 5.5 bpm with a 5:5 ratio produced higher HRV than the other patterns tested.",
+      "source_id": "S4"
+    },
+    {
+      "fact": "In 84 students, 6 bpm breathing raised HRV more than square or 4-7-8 breathing, caused mild over-breathing (lower end-tidal CO2), and did not change mood.",
+      "source_id": "S5"
+    },
+    {
+      "fact": "In an RCT of 400 adults, 4 weeks of about 5.5 bpm breathing reduced stress no more than a 12 bpm placebo breathing pace.",
+      "source_id": "S7"
+    },
+    {
+      "fact": "A meta-analysis of 12 RCTs (785 adults) found a small to moderate stress reduction from breathwork (g=-0.35), with most studies at moderate risk of bias.",
+      "source_id": "S8"
+    },
+    {
+      "fact": "In the Stanford study, slower breathing rates were associated with larger gains in positive affect.",
+      "source_id": "S12"
+    },
+    {
+      "fact": "Cyclic sighing gave the greatest mood improvement among the breathing arms tested. No 5-5 arm was included.",
+      "source_id": "S11"
+    }
+  ],
+  "safety_notes": [
+    "Keep breaths small and quiet. Over-breathing at 6 bpm can cause lightheadedness or tingling (S5, S2). If you feel dizzy, stop and breathe normally, or shorten to 4-4 or 3-3",
+    "Don't force the count (S1)",
+    "5-5 has no holds. Patterns with holds (5-5-5, box, 4-7-8) aren't for everyone: check with a clinician if you are pregnant, have a heart or lung condition, or have a history of fainting or panic",
+    "Don't practise while driving or doing anything that needs full attention (S13)",
+    "Use 'may help you feel calmer.' Never say 'treats anxiety.' The evidence is modest and mixed (S7, S8)",
+    "A 60-second reset is untested. Studies use 5 to 20 minutes",
+    "For persistent anxiety, panic, sleep problems, or distress, talk to a professional. In a crisis, contact local emergency services or 988 (US)"
+  ],
+  "word_count_target": 1700,
+  "dropped_sources": [],
+  "research_notes": "# Research notes: 5-5 breathing (how-to)\n\n## SERP ANALYSIS\n\nThe results for \"5-5 breathing\" are thin and scattered. No single page is a strong, evidence-based how-to.\n\n- **NHS, \"Breathing exercises for stress\"**: the most authoritative result, and in practice it teaches 5-5 without using the name. You breathe in gently through the nose to a count of 5, then out to a count of 5 (it says \"optionally\"), for at least 5 minutes, ideally every day. It admits \"you may not manage this at first\" and says not to force the breath. It has no evidence section and no timings beyond the counts, and it never mentions \"6 breaths a minute.\" There are no safety notes beyond \"don't force it.\"\n- **Insight Timer audio sessions** (\"5–5 Breathing For Heart–Breath Coherence & Calm\", coherent breathwork tracks) and an **Insight Timer blog on 5.5 breaths per minute**: these are guided audio, not articles. The claims are big (\"heart, lungs and nervous system synchronize\") and nothing is cited. They're useful only as proof that people search for a pacer.\n- **Name confusion fills the page.** Results include Cleveland Clinic and Bustle on *five-finger breathing*, Psychology Today's \"Can five deep breaths really relieve stress\", ora.it.com's \"What is 5-5-5 breathing\" (inhale 5, hold 5, exhale 5) and a Skool post calling \"5-5-5\" belly breathing. Searchers can't easily tell 5-5 apart from 5-5-5 or five-finger breathing.\n- **Exhale-focused news stories** (Greater Good/Stanford on cyclic sighing, Inverse on cyclic breathing, TIME on box breathing): these rank for nearby terms. None of them covers 5-5 directly. Greater Good gives no counts and no safety notes, and says \"zero side effects\" without support.\n- **Bustle, \"resonance frequency breathing stress hack\"**: a lifestyle piece that names 5-5 as resonance breathing.\n- **Format that wins:** short how-to steps plus a short \"why it works.\" Most of these pages have no citations and treat 5-5 as \"proven.\"\n\nWhat the top pages do well: simple counts, nose breathing, \"shorten the count if 5 feels long\" (NHS and Insight Timer), and relaxed jaw and shoulders.\n\nWhat they miss or get wrong:\n1. Almost none explain the math (5+5 = 10 seconds, so 6 breaths a minute) or tie it to the slow-breathing research.\n2. None address the 5-5 vs longer-exhale question, even though there is direct head-to-head research (Birdee 2023, Meehan & Shaffer 2024, Marchant 2025).\n3. None mention the strong null result: Fincham 2023 found slow breathing did no better than a placebo breathing pace on stress.\n4. None give a 1-minute version or a real-life moment to use it, such as mid-scroll.\n5. None cover over-breathing or lightheadedness, even though Marchant 2025 measured mild over-breathing at 6 bpm.\n6. None clear up the confusion between 5-5, 5-5-5 and five-finger breathing.\n\n## GAPS AND ANGLE\n\n- **Define it plainly up top:** 5-5 breathing is a slow, even breathing pattern: in for 5 seconds, out for 5, no holds. That's 6 breaths a minute, the rate studied most in slow-breathing research. Also called equal, coherent or resonance breathing (resonance is technically personal, roughly 4.5 to 7 bpm; keep that claim loose because I didn't source the exact range).\n- **Information gain #1, the ratio question, answered honestly:** the reader worries that 5-5 is \"worse\" than 4-6. Here is what the evidence actually shows:\n  - At 6 bpm, Meehan & Shaffer (2024, n=26 plus a replication with n=16) found **no difference between 1:1 and 1:2 ratios** on any HRV measure. They say clinicians can use 1:1 \"depending on client preference.\"\n  - Birdee et al. (2023, 12-week RCT, about 100 adults) found **exhale-longer and exhale-equal both reduced psychological stress**, with no significant difference between them (d = 0.2, p = 0.35).\n  - Lin et al. (2014) found that 5.5 bpm with a **5:5 ratio** gave higher HRV than other patterns tested.\n  - On the other side: an exhale emphasis is plausible, and in Balban 2023 cyclic sighing (a long-exhale pattern) gave the biggest gain in positive mood. But cyclic sighing is not 4-6, and that study had no 5-5 arm. Its equal-length arm was box breathing, which includes holds.\n  - **Honest conclusion:** the longer exhale *may* give a little more comedown for some people, but the research doesn't show a reliable edge. The rate matters more than the ratio. The best ratio is the one you'll actually keep doing.\n- **Information gain #2, honesty about limits:** Fincham 2023 (n=400) found 4 weeks of 5.5 bpm breathing reduced stress, but so did a 12 bpm \"placebo\" breathing guide, by the same amount. Some of the benefit may come from stopping and paying attention, not the exact pace. Laborde 2022 (223 studies) still supports slow breathing raising vagally-mediated HRV during, right after and across sessions. Marchant 2025 found 6 bpm (both 5:5 and 4:6) raised HRV more than box or 4-7-8 breathing, but mood didn't change in the lab.\n- **Information gain #3, the 60-second mid-scroll version:** 6 breaths = 1 minute. Count on fingers: one finger per breath, six fingers and you're done. Most studies use 5 to 20 minutes, so be upfront that a 60-second reset is a \"may help you feel a bit calmer\" tool, not a dose that's been tested. The DeRot view: the feed is what winds you up, so the moment to use it is mid-scroll, when you notice your jaw clenched.\n- **Why 5-5 is easy to keep:** you don't have to switch counts, and you can count it without a pacer. That's the reader's main need. Marchant's finding of mild over-breathing at 6 bpm supports keeping breaths small and quiet rather than big.\n- **Common mistakes to include:** forcing big breaths (over-breathing, which causes lightheadedness and tingling); shoulders rising on the inhale; holding at the top (that turns it into 5-5-5 or box); counting too fast; gripping the phone with a tight jaw. Fix: drop to 4-4 (7.5 bpm) or 3-3 if 5 feels like gasping for air (the NHS says you may not manage 5 at first).\n- **Tool link:** /tools/ custom timer set to 5-5 (inhale 5, exhale 5, no holds). /tools/ calm 4-6 breathing for comparison.\n- **Decision line:** if you like symmetry or you're new to breathwork, start with 5-5. If you're already wired from the feed and the uneven count doesn't bother you, try 4-6. Either way, keep the breaths small and slow.\n\n## QUESTIONS (People Also Ask / forum-style)\n\nSearch didn't surface any Reddit threads, so these come from SERP patterns and confusion seen in the results.\n\n1. What is 5-5 breathing? Is it the same as coherent or resonance breathing?\n2. Is 5-5 breathing the same as 5-5-5 breathing? (No. 5-5-5 adds a 5-second hold.)\n3. Is a longer exhale better than 5-5? Does the ratio matter?\n4. How long should I do 5-5 breathing? Does 1 minute do anything?\n5. Should I breathe through my nose or mouth? (NHS: in through the nose, out through the mouth. Fincham's protocol was nose-only. Either is fine.)\n6. Why do I feel lightheaded or dizzy doing slow breathing? (Over-breathing: breaths too big.)\n7. Is 5-5 better than box breathing or 4-7-8?\n8. What if 5 seconds feels too long? (Shorten to 4-4 or 3-3.)\n9. Do I need a breathing pacer or app? (Counting works. A pacer helps accuracy. Note that in one trial pacer users averaged about 12 bpm instead of 6, so even pacers aren't foolproof. That came from a search snippet and I couldn't confirm the source URL, so don't cite it.)\n\n## SOURCES\n\nhttps://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/ | Breathing exercises for stress | NHS (UK) | current | Teaches inhale through nose to count of 5, exhale (optionally) to count of 5; \"you may not manage this at first\"; don't force the breath; repeat for at least 5 minutes, ideally daily. No contraindications listed.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11310264/ | Do Longer Exhalations Increase HRV During Slow-Paced Breathing? (Meehan & Shaffer) | Applied Psychophysiology and Biofeedback 49(3):407–417 | 2024 | Two randomized within-subject studies (n=26 undergrads; replication n=16), 6 bpm, 5-min conditions at 1:1 vs 1:2 ratio. No differences on time-domain, frequency-domain or nonlinear HRV (e.g. Study 1 SDNN 100.69 vs 101.82, p=.77; Study 2 RMSSD 67.31 vs 65.33, p=.65). Clinicians can use 1:1 \"depending on client preference,\" provided it doesn't cause over-breathing. (Some numbers are inconsistent between the text and tables, so cite the conclusion, not individual numbers.)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10395759/ | Slow breathing for reducing stress: The effect of extending exhale (Birdee et al.) | Complementary Therapies in Medicine 73:102937 | 2023 | 12-week randomized single-blind trial, healthy adults aged 30–60, 100 enrolled (94 with complete data). Exhale>Inhale vs Exhale=Inhale yoga-based slow breathing. Both groups' PROMIS Anxiety improved significantly. Between-group difference 1.07 points (95% CI −1.19 to 3.32, p=0.35, d=0.2), not significant. HF-HRV: no significant change in either group. Conclusion: breath ratio had no significant differential effect on stress reduction.\nhttps://pubmed.ncbi.nlm.nih.gov/24380741/ | Breathing at a rate of 5.5 breaths per minute with equal inhalation-to-exhalation ratio increases heart rate variability (Lin et al.) | International Journal of Psychophysiology | 2014 | A 5.5 bpm pattern with a 5:5 I:E ratio gave higher SDNN and LF power than the other patterns tested (from abstract snippet; PubMed blocked full fetch, so sample size not confirmed).\nhttps://pubmed.ncbi.nlm.nih.gov/39864026/ | Comparing the Effects of Square, 4-7-8, and 6 Breaths-per-Minute Breathing Conditions on Heart Rate Variability, CO2 Levels, and Mood | Applied Psychophysiology and Biofeedback 50(2):261–276 | 2025 | 84 college students (60% female). Conditions: square, 4-7-8, 6 bpm at 4:6 and 6 bpm at 5:5. 6 bpm raised HRV more than square or 4-7-8 (small to medium effects). 6 bpm lowered end-tidal CO2 (mild over-breathing). No meaningful changes in blood pressure or mood. The abstract doesn't separate 5:5 from 4:6.\nhttps://scholarsarchive.byu.edu/etd/10696 | Same title (Marchant master's thesis, source of the 2025 paper) | Brigham Young University ScholarsArchive | 2025 | Same findings as above. Confirms both 6 bpm ratios were tested. Over-breathing (lower PETCO2) was unexpected. Calls for multi-week studies.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10719279/ | Effect of coherent breathing on mental health and wellbeing: a randomised placebo-controlled trial (Fincham, Strauss, Cavanagh) | Scientific Reports | 2023 | 400 randomised (201 vs 199). Coherent breathing at about 5.5 bpm (about 5.5 s in / 5.5 s out, nasal, no pauses) vs placebo breathing at 12 bpm (2.5 s in / 2.5 s out), about 10 min a day for 4 weeks. DASS-21 stress fell in both groups (coherent 15.7→12.7; placebo 15.6→12.6). Group×time p=0.765. Anxiety, depression and wellbeing also improved equally in both. Qualitative: relaxation described as short-term.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/ | Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials (Fincham et al.) | Scientific Reports 13:432 | 2023 | 12 RCTs, 785 adults, on self-reported stress: g = −0.35 (95% CI −0.55 to −0.14), p=0.0009. Anxiety (k=20) g = −0.32. Depressive symptoms (k=18) g = −0.40. Most studies at moderate risk of bias. Authors: interpret \"very cautiously.\"\nhttps://ro.uow.edu.au/test2021/5166 | Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis (Laborde et al.) | Neuroscience & Biobehavioral Reviews 138:104711 | 2022 | 223 studies (172 during-session, 16 immediately after one session, 49 after multi-session interventions). Vagally-mediated HRV increased at all three time points. Slow breathing is \"low-tech and low-cost\" with \"few adverse effects expected.\"\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6137615 | How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing (Zaccaro et al.) | Frontiers in Human Neuroscience | 2018 | 2,461 abstracts screened, 15 studies included (healthy adults). Defines slow breathing as under 10 breaths/min. Linked to higher HRV and respiratory sinus arrhythmia, more EEG alpha, and better emotional control and wellbeing. The mechanisms are \"still under debate.\"\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9873947 | Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.) | Cell Reports Medicine 4(1):100895 | 2023 | Remote RCT, 5 min a day for 1 month. Arms: cyclic sighing (prolonged exhale), box breathing (equal), cyclic hyperventilation with retention, and mindfulness. Breathwork, especially cyclic sighing, gave greater mood improvement (p<0.05) and resting respiratory rate reduction vs mindfulness. No 5-5 or 4-6 arm.\nhttps://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html | Cyclic sighing can help breathe away anxiety | Stanford Medicine | 2023 | 111 healthy volunteers, 5 min a day for about a month. All controlled-breathing groups reduced anxiety and negative mood. Positive affect rose 1.91 points a day with breathing vs 1.22 with mindfulness. No heart rate changes in any group. Slower breathing rates were associated with bigger gains in positive affect.\nhttps://pubmed.ncbi.nlm.nih.gov/28890890/ | The Impact of Resonance Frequency Breathing on Measures of Heart Rate Variability, Blood Pressure, and Mood (Steffen et al.) | Frontiers in Public Health | 2017 | Resonance-frequency breathing (about 6 breaths/min) is central to HRV biofeedback (from snippet; full numbers not verified, so use only for context or skip).\nhttps://health.clevelandclinic.org/breathwork | Breathwork: What it is and techniques to try | Cleveland Clinic | current | Safety context only: don't do breathing exercises while driving; learn techniques at rest first; holotropic breathwork needs a trained facilitator. Nothing on 6 bpm.\n\n## SAFETY\n\n- **Over-breathing and lightheadedness:** in Marchant 2025, 6 bpm breathing lowered end-tidal CO2 (mild over-breathing). Meehan & Shaffer 2024 say 1:1 is fine only if it doesn't cause over-breathing. Practical tip: keep each breath small, quiet and slow, not a deep gulp. If you feel dizzy, tingly or air-hungry, stop and breathe normally, or shorten to 4-4 or 3-3.\n- **Don't force it:** the NHS says you may not reach a count of 5 at first and shouldn't force it.\n- **No holds in 5-5.** Holds (5-5-5, box, 4-7-8) aren't for everyone. Pregnancy, heart or lung conditions, or a history of fainting or panic means check with a clinician before doing breath holds or fast breathing.\n- **Where not to practise:** not while driving or doing anything that needs full attention (Cleveland Clinic).\n- **Keep claims proportional:** Laborde 2022 expects \"few adverse effects,\" but the mental-health evidence is small to moderate and mixed (Fincham 2023 meta: moderate risk of bias; Fincham 2023 RCT: no better than placebo pace). Say \"may help you feel calmer.\" Never say \"treats anxiety.\"\n- **Get support when needed:** for persistent anxiety, panic, sleep problems or distress, talk to a professional. In crisis, contact local emergency services or 988 (US).\n- **Evidence-duration caveat:** almost all studies use 5 to 20 minute sessions over days or weeks. A 60-second reset hasn't been tested, so frame it as a quick comedown, not a dose with proven effects.\n\n**Not used:** I left out a 2021 study of a 2:1 vs 1:1 ratio (ages 21 to 80) and a 2025 Woo & Kim pilot on 5 s/5 s breathing. Both appeared only in search summaries, and I couldn't match either to a URL I could open. If the writer wants them, look them up separately first."
+}

@@ -438,7 +438,9 @@
       "content_type": "how-to",
       "angle": "The 5-5 rhythm explained and compared with 4-6 for people who prefer symmetry.",
       "seasonality": [],
-      "status": "queued"
+      "status": "published",
+      "post": "5-5-breathing-how-to",
+      "published": "2026-12-25"
     },
     {
       "keyword": "triangle breathing",
@@ -502,7 +504,7 @@
       "seasonality": [],
       "status": "covered",
       "notes": "Tool SERP; small sites and YouTube.",
-      "covered_by": "breathing-techniques-for-calm"
+      "covered_by": "5-5-breathing-how-to"
     },
     {
       "keyword": "guided breathing exercise 1 minute",
@@ -515,7 +517,7 @@
       "angle": "A true 60-second guided breath, the same length as a DeRot reset.",
       "seasonality": [],
       "status": "covered",
-      "covered_by": "breathing-techniques-for-calm"
+      "covered_by": "5-5-breathing-how-to"
     },
     {
       "keyword": "breathing pacer",
@@ -527,7 +529,8 @@
       "content_type": "tool",
       "angle": "Customizable inhale/hold/exhale pacer with presets for every pattern on the site.",
       "seasonality": [],
-      "status": "tool"
+      "status": "covered",
+      "covered_by": "5-5-breathing-how-to"
     },
     {
       "keyword": "custom breathing timer",
