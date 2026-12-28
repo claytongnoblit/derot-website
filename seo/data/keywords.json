@@ -1728,7 +1728,9 @@
       "content_type": "how-to",
       "angle": "Exactly DeRot's format: a 60-second walk-through with timer.",
       "seasonality": [],
-      "status": "queued"
+      "status": "published",
+      "post": "calm-down-in-60-seconds",
+      "published": "2026-12-28"
     },
     {
       "keyword": "1 minute breathing exercise",
@@ -1741,7 +1743,7 @@
       "angle": "One-minute guided breath, the native DeRot session length.",
       "seasonality": [],
       "status": "covered",
-      "covered_by": "how-long-breathing-exercises-work"
+      "covered_by": "calm-down-in-60-seconds"
     },
     {
       "keyword": "grounding techniques",
@@ -1815,7 +1817,8 @@
       "content_type": "list",
       "angle": "Rank quick fixes by time to effect.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "calm-down-in-60-seconds"
     },
     {
       "keyword": "how to calm down after an argument",
@@ -1875,7 +1878,8 @@
       "content_type": "explainer",
       "angle": "Why stress makes breathing shallow and how to fix it in a minute.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "calm-down-in-60-seconds"
     },
     {
       "keyword": "holiday stress relief",
@@ -3070,9 +3074,10 @@
       "content_type": "how-to",
       "angle": "A 60-second exhale-led reset for pre-event jitters, with honest notes on what breathing can and can't do.",
       "seasonality": [],
-      "status": "queued",
+      "status": "covered",
       "source": "expansion",
-      "added": "2026-10-11"
+      "added": "2026-10-11",
+      "covered_by": "calm-down-in-60-seconds"
     },
     {
       "keyword": "deep breathing exercises",

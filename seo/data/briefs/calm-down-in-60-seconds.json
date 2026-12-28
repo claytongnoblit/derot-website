@@ -1,0 +1,266 @@
+{
+  "title_options": [
+    "How to calm down in 60 seconds: a breath-by-breath script",
+    "Calm down in 60 seconds: one sigh, five slow breaths",
+    "The 60-second calm-down script, timed to the second"
+  ],
+  "search_intent": "Quick how-to. The searcher feels wound up right now, or expects to soon, and wants one technique that really fits in a minute, plus enough reassurance that it works. Secondary intent: \"1 minute breathing exercise,\" \"fastest way to calm nerves.\"",
+  "serp_summary": "The results are thin listicles (AdventHealth, YourTango, Headspace, Penn State PRO Wellness, Inc, Psychology Today, Marie Claire), plus podcasts and posts titled \"60-second reset.\" Breathing sits alongside gum, lavender and naps, none of which fits in a minute at your desk. The exact-match mindbodygreen result now loads a generic category page with no technique on it. Pages agree that a longer exhale helps and often mention box breathing or 4-7-8. But none gives a script that actually adds up to 60 seconds, none pairs a physiological sigh with paced breathing, they seldom cite studies, they blur 5-minute research into promises of \"60-second\" results, and they offer few or no safety notes or common mistakes.",
+  "gaps": [
+    "A second-by-second script that adds up to exactly 60 seconds (shown as a table)",
+    "Pairing one physiological sigh with paced 4-6 breathing",
+    "Honest framing: the studies mostly tested about 5 minutes, and no study tested this exact sequence",
+    "Variations for mid-scroll, before a call, and after a tense message",
+    "Common mistakes: gulping, forcing the exhale, long holds, treating the sigh's second inhale as a full breath",
+    "Safety notes on over-breathing and dizziness",
+    "A clear 'still wired?' next step (run it twice, or use the 5-minute dose with the free tools)",
+    "Nuance that the exhale ratio matters less than slowing down"
+  ],
+  "outline": [
+    {
+      "h2": "Can you really calm down in 60 seconds?",
+      "points": [
+        "Answer first: yes, enough to take the edge off. One sigh plus five slow 4-6 breaths slows your breathing and can ease the tension in your jaw and shoulders.",
+        "What it can't do: fix persistent anxiety.",
+        "Evidence in one line: single sessions of slow breathing lowered state anxiety (S3, 5 minutes). Stanford says one or two sighs may help but recommends about 5 minutes (S2). No study tested this exact minute."
+      ]
+    },
+    {
+      "h2": "The 60-second calm-down script, second by second",
+      "points": [
+        "Table: Seconds | Do | Feels like",
+        "0-10 s: one physiological sigh (nose inhale, small top-up sip, slow mouth exhale of about 6-7 s)",
+        "10-60 s: five rounds of inhale 4 / exhale 6, 10 seconds each",
+        "Six breaths in the minute",
+        "Link the free calm 4-6 timer and the physiological sigh tool"
+      ]
+    },
+    {
+      "h2": "Why a sigh and a long exhale calm you down",
+      "points": [
+        "Cyclic sighing gave a larger daily mood gain than mindfulness and lowered breathing rate (S1). Relief rose in the seconds after a sigh (S9).",
+        "Slow breathing raises vagally mediated HRV, and the evidence is thinner for single sessions (S6). Optional glossary link for HRV or vagus nerve.",
+        "The ratio matters less than slowing down (S7, S8), so don't force the 6.",
+        "Stress makes breathing shallow and fast, which shows up as tension in the jaw and shoulders and frequent sighing (S11)."
+      ]
+    },
+    {
+      "h2": "Using the minute mid-scroll, when the feed has wound you up",
+      "points": [
+        "A few minutes of negative news on a feed lowered mood right away (S10)",
+        "The moment you notice your jaw clenching is the cue",
+        "Phone face down, eyes on something far away, run the script, then decide whether to keep scrolling",
+        "One light mention: DeRot meets you mid-scroll with a few calming breaths (pre-launch)"
+      ]
+    },
+    {
+      "h2": "Quick variations for before a call and after a tense message",
+      "points": [
+        "Before a call: silent, nose-only version with no audible sigh. Breathing before a stressor blunted rises in heart rate and anxiety (S4).",
+        "After a tense message: run it before you reply, then reread",
+        "4-7-8 or box in a minute: about 3 cycles of 4-7-8, or 4 cycles of box. Both include holds, so they aren't for everyone."
+      ]
+    },
+    {
+      "h2": "Common mistakes that make it feel worse",
+      "points": [
+        "Gulping big breaths, which is over-breathing and can cause tingling and dizziness (S11)",
+        "Forcing the exhale until you strain: use 4-5 or 3-5 instead",
+        "Adding long breath holds",
+        "Taking a second full breath instead of a small sip in the sigh",
+        "Checking the phone between rounds",
+        "If focusing on the breath raises anxiety, open your eyes and name what you see"
+      ]
+    },
+    {
+      "h2": "Still wired after a minute? What to do next",
+      "points": [
+        "Run it twice (12 breaths in 2 minutes)",
+        "Five minutes is the dose most studies used (S1, S3). Use the free timers.",
+        "Practice while calm so it's familiar when you need it",
+        "Breathwork effects are small to moderate overall (S5)"
+      ]
+    },
+    {
+      "h2": "Safety: when to stop and when to get help",
+      "points": [
+        "Stop if dizzy or tingly and breathe normally. Sit down the first few times.",
+        "This script has no holds, so it's gentler, but stop if uncomfortable (pregnancy, heart or lung conditions, a history of fainting or panic)",
+        "Never breathe into a paper or plastic bag (S12)",
+        "It doesn't treat anxiety or panic. See a clinician for persistent symptoms. In a crisis, call or text 988 in the US, or contact local emergency services."
+      ]
+    }
+  ],
+  "questions": [
+    "Is a physiological sigh faster than box breathing?",
+    "Why doesn't 'take a deep breath' work?",
+    "Nose or mouth breathing for calming down?",
+    "Is 1 minute of breathing enough, or do I need 5?",
+    "Does 4-7-8 fit in a minute?",
+    "What if breathing exercises make me more anxious or dizzy?",
+    "How many times a day can I do this?",
+    "Does this help with panic attacks?"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "publisher": "Cell Reports Medicine (Balban et al., Stanford)",
+      "year": "2023",
+      "key_findings": "Remote RCT, 108 enrolled. 5 min/day for 28 days. Cyclic sighing raised daily positive affect (+1.89) more than mindfulness and lowered breathing rate. State anxiety fell in all groups. No change in HRV. Exploratory study, mostly young participants."
+    },
+    {
+      "id": "S2",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "title": "Cyclic sighing can help breathe away anxiety",
+      "publisher": "Stanford Medicine",
+      "year": "2023",
+      "key_findings": "Mood gain about one-third greater than mindfulness. Some people may feel calmer after one or two sighs, but the researchers recommend about 5 minutes. Described as preliminary."
+    },
+    {
+      "id": "S3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8481564",
+      "title": "Benefits from one session of deep and slow breathing on vagal tone and anxiety in young and older adults",
+      "publisher": "Scientific Reports",
+      "year": "2021",
+      "key_findings": "n=47. One 5-minute session building to 4s in / 6s out. State anxiety fell from 26.95 to 23.44 and HF-HRV rose. No control group."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.psypost.org/brief-breathing-exercises-blunt-the-body-s-physical-reaction-to-acute-stress/",
+      "title": "Brief breathing exercises blunt the body's physical reaction to acute stress",
+      "publisher": "PsyPost (summary of McAllister et al., Comprehensive Psychoneuroendocrinology)",
+      "year": "2026",
+      "key_findings": "66 students. Box breathing or prolonged exhalation for 5 min before a mock job pitch and 1 min after it prevented the rises in heart rate, anxiety and alpha-amylase seen in controls. Small sample."
+    },
+    {
+      "id": "S5",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/",
+      "title": "Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials",
+      "publisher": "Scientific Reports",
+      "year": "2023",
+      "key_findings": "12 RCTs for stress, 785 adults. Stress g=-0.35. Anxiety and depression g=-0.32. Moderate risk of bias, so interpret cautiously."
+    },
+    {
+      "id": "S6",
+      "url": "https://pure.solent.ac.uk/en/publications/effects-of-voluntary-slow-breathing-on-heart-rate-and-heart-rate-/",
+      "title": "Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis",
+      "publisher": "Neuroscience & Biobehavioral Reviews (Laborde et al.)",
+      "year": "2022",
+      "key_findings": "223 studies. Vagally mediated HRV increased during, immediately after, and after multi-session slow breathing. Only 16 studies looked at the period right after a single session. Few adverse effects expected."
+    },
+    {
+      "id": "S7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10395759/",
+      "title": "Slow breathing for reducing stress: The effect of extending exhale",
+      "publisher": "Complementary Therapies in Medicine",
+      "year": "2023",
+      "key_findings": "12-week RCT, n=99. Exhale-longer and equal-ratio breathing reduced anxiety similarly (p=0.35). The ratio added no measurable benefit."
+    },
+    {
+      "id": "S8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24380741/",
+      "title": "Breathing at a rate of 5.5 breaths per minute with equal inhalation-to-exhalation ratio increases heart rate variability",
+      "publisher": "International Journal of Psychophysiology (PubMed)",
+      "year": "2014",
+      "key_findings": "Equal I:E at about 5.5 breaths/min increased HRV. Cite at title level only."
+    },
+    {
+      "id": "S9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27404329/",
+      "title": "A sigh of relief or a sigh to relieve: The psychological and physiological relief effect of deep breaths",
+      "publisher": "Physiology & Behavior (Vlemincx et al.)",
+      "year": "2016",
+      "key_findings": "Self-reported relief rose in the 5 s after sighs but not after breath holds. Muscle tension dropped moderately. Small lab study."
+    },
+    {
+      "id": "S10",
+      "url": "https://www.essex.ac.uk/news/2021/10/15/just-two-minutes-of-doom-and-gloom-on-social-media-can-drag-us-down",
+      "title": "Just two minutes of doom and gloom on social media can drag us down",
+      "publisher": "University of Essex",
+      "year": "2021",
+      "key_findings": "2-4 minutes of COVID news on Twitter or YouTube immediately lowered well-being and optimism. Kindness content did not. COVID-era study."
+    },
+    {
+      "id": "S11",
+      "url": "https://www.cuh.nhs.uk/patient-information/hyperventilation/",
+      "title": "Hyperventilation",
+      "publisher": "Cambridge University Hospitals NHS",
+      "year": "2025",
+      "key_findings": "Over-breathing is a normal stress response. Symptoms include sighing, pins and needles, palpitations, tension in the neck, shoulders and jaw, and light-headedness. Advises breathing-control practice."
+    },
+    {
+      "id": "S12",
+      "url": "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.Hyperventilation-Care-Instructions.ut2508",
+      "title": "Hyperventilation: Care Instructions",
+      "publisher": "Kaiser Permanente",
+      "year": "n.d.",
+      "key_findings": "Warns against breathing into a paper or plastic bag."
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "In a 28-day remote RCT (108 enrolled), 5 minutes a day of cyclic sighing raised daily positive affect more than mindfulness (+1.89, p=0.025) and lowered respiratory rate.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "State anxiety fell in all arms of the Stanford study, with no difference between groups, and resting HR and HRV did not change.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "Stanford researchers say some people may feel calmer after one or two sighs but recommend about 5 minutes.",
+      "source_id": "S2"
+    },
+    {
+      "fact": "One 5-minute session building to 4s in / 6s out lowered state anxiety from 26.95 to 23.44 in 47 adults (no control group).",
+      "source_id": "S3"
+    },
+    {
+      "fact": "5 minutes of box or prolonged-exhale breathing before a mock pitch, plus 1 minute after, prevented the rises in heart rate and anxiety seen in 66 students' control group.",
+      "source_id": "S4"
+    },
+    {
+      "fact": "A meta-analysis of 12 RCTs (785 adults) found a small-to-medium reduction in self-reported stress (g=-0.35), with a caution about risk of bias.",
+      "source_id": "S5"
+    },
+    {
+      "fact": "A review of 223 studies found slow breathing increases vagally mediated HRV during and after sessions, though only 16 studies looked at the period right after a single session.",
+      "source_id": "S6"
+    },
+    {
+      "fact": "In a 12-week RCT (n=99), exhale-longer and equal-ratio slow breathing reduced anxiety similarly (p=0.35).",
+      "source_id": "S7"
+    },
+    {
+      "fact": "Self-reported relief increased in the 5 seconds after a sigh but not after a breath hold.",
+      "source_id": "S9"
+    },
+    {
+      "fact": "2-4 minutes of negative COVID news on a social feed immediately lowered well-being and optimism.",
+      "source_id": "S10"
+    },
+    {
+      "fact": "Over-breathing is a normal stress response that can cause light-headedness, pins and needles, and tension in the neck, shoulders and jaw.",
+      "source_id": "S11"
+    },
+    {
+      "fact": "Kaiser Permanente advises against breathing into a paper or plastic bag for hyperventilation.",
+      "source_id": "S12"
+    }
+  ],
+  "safety_notes": [
+    "Stop and breathe normally if you feel dizzy, tingly or lightheaded. This comes from over-breathing, so keep breaths gentle and at a normal volume.",
+    "Sit or lean against something the first few times. Never do it with your eyes closed while driving.",
+    "The sigh's second inhale is a small sip. Do one sigh, not many in a row.",
+    "The script has no breath holds. The box and 4-7-8 variants do, and holds aren't for everyone (pregnancy, heart or lung conditions, a history of fainting or panic).",
+    "Don't force the 6-second exhale. Use 4-5 or 3-5 instead.",
+    "If focusing on the breath increases anxiety, open your eyes and ground yourself by looking around and naming what you see.",
+    "Never breathe into a paper or plastic bag.",
+    "Not a treatment for anxiety or panic disorder. See a clinician for persistent symptoms or for chest pain or breathlessness that won't settle. In a crisis, call or text 988 in the US, or contact local emergency services.",
+    "State on the page that most studies tested about 5 minutes, mostly in young, healthy samples, and that no study has tested this exact 60-second sequence."
+  ],
+  "word_count_target": 1600,
+  "dropped_sources": [],
+  "research_notes": "# Research notes: \"calm down in 60 seconds\"\n\n## SERP ANALYSIS\n\n**What ranks**\n- **AdventHealth**, \"How to Relax in 60 Seconds\" and \"How to Be in the Moment and Relax in 60 Seconds\" (two URLs). These are short lists of tips: exhale 2 to 3 counts longer than the inhale and repeat for 60 seconds, count slowly with eyes closed, repeat a mantra, or shake out your hands and roll your shoulders. No timing, no citations.\n- **mindbodygreen**, \"This Breathing Exercise Will Calm You Down In 60 Seconds\". It has the exact-match title and still ranks, but when fetched the URL now loads a generic Mindfulness category page with no technique on it. The top exact-match result is effectively dead, which is an opening for us.\n- **YourTango**, \"How To Calm Your Own Emotions In 60 Seconds Or Less\". Opinion-style list.\n- **Headspace**, \"How to Calm Down\". A broad listicle from a brand.\n- **Penn State PRO Wellness**, \"How to calm down fast\" (Jan 2021). Nine tips: 4-7-8 breathing, counting to 10, chewing gum, calling a friend, lavender, petting a pet, music, a brisk walk, yoga or a nap. It says \"studies show\" without naming any study. It gives no cycle count for the minute (one 4-7-8 cycle is 19 seconds, so about 3 fit) and no safety notes beyond \"see a professional.\"\n- **Inc**, \"3 Steps to Calm Down Quickly\"; **Psychology Today**, \"How to master the art of calming down\"; **Marie Claire UK**, \"therapist-approved anti-stress techniques\"; podcasts and Skool posts titled \"60-second reset.\"\n- For the secondary keyword \"1 minute breathing exercise,\" results include a Mayo Clinic Connect thread (\"The 1-minute breathing meditation\"), Harvard Health \"Mini-relaxation exercises: a quick fix in stressful moments\" (the URL now 301-redirects to a different domain, harvardhealth.org; I did not verify it), Thrive Market, an AOL/Prevention piece (\"1-Minute Breathing Exercise to Relax a Pounding Heart\"), NBC's \"therapist shares breathing exercise\" (box breathing, 6 cycles = 1 minute), Ohio State Wellness, and an NHS Leicestershire breathing page.\n- Psychology Today's \"slow breathing exercise can reduce stress\" piece describes a 4-in/4-out session that builds to 4-in/6-out. It links to Magnon et al. 2021, which tested 5 minutes, not 1. Coverage often says \"60 seconds\" when the research used 5 minutes.\n\n**What they cover well:** The longer exhale is the consensus idea. Box breathing and 4-7-8 come up constantly. Several pages say telling someone to \"calm down\" backfires.\n\n**What they miss or get wrong**\n1. None gives a second-by-second script that actually adds up to 60 seconds. \"Repeat as needed\" is the norm.\n2. They almost never pair a physiological sigh with paced breathing.\n3. They don't separate what the research tested (mostly 5 minutes, often practiced daily) from what they promise (instant calm). Some claim research \"proves\" a 60-second effect.\n4. They offer no adaptation for the moments people actually need it: mid-scroll, before a call, after a tense message.\n5. They say nothing about common mistakes (gulping, over-breathing until lightheaded, forcing the exhale) and little or nothing about safety.\n6. The listicles bury breathing among gum, lavender and bubble baths, which can't be done in 60 seconds at your desk.\n\n## GAPS AND ANGLE\n\n- **One script, timed to the second.** 0 to 10 s: one physiological sigh (nose inhale, a short second \"top-up\" sip, slow mouth exhale of about 6 to 7 s). 10 to 60 s: five rounds of 4-in/6-out, at 10 s per breath. That's 6 breaths in the minute. Show it as a table (Seconds | Do | Feels like).\n- **Honest evidence framing.** Single sessions of slow 4/6 breathing lowered state anxiety (Magnon 2021, 5 min). One minute of prolonged-exhale or box breathing was part of a protocol that blunted stress reactivity (McAllister 2026). Stanford says some people feel calmer after one or two sighs, but the researchers recommend about 5 minutes. No study tested this exact 60-second script, and we should say so plainly. What the minute can realistically do: take the edge off, slow your breathing, ease the tension in your shoulders and jaw. What it can't do: fix persistent anxiety.\n- **Nuance on the exhale ratio.** A 12-week RCT (n=99) found exhale-longer and equal-ratio breathing reduced anxiety similarly. The slowing matters more than a perfect ratio, so readers shouldn't force the 6.\n- **Shallow breathing.** Over-breathing is a normal stress response (CUH NHS). Tension in the neck, shoulders and jaw, frequent sighing and light-headedness are listed symptoms. This ties to the reader's tight jaw.\n- **Mid-scroll framing.** Buchanan et al. 2021 found that 2 to 4 minutes of negative news on a feed lowered mood right away. The feed can wind you up in less time than it takes to bring you back down, so the moment you notice is the moment to run the minute.\n- **Variations:** mid-scroll (phone face down, eyes on something far away, run the script); before a call (silent nose-only version, no audible sigh); after a tense message (run the script before you reply, then reread).\n- **Mistakes:** gulping big breaths (over-breathing causes tingling and dizziness), forcing a long exhale until you strain, adding long breath holds, treating the second inhale of the sigh as a second full breath, checking the phone between rounds.\n- **\"Still wired?\"** Run it twice (2 minutes = 12 breaths), or use the free calm 4-6 timer or physiological sigh tool at /tools/. Five minutes is the dose most studies used.\n- **Practice when calm.** A Reddit commenter said deep breathing works for them because they practiced it while calm, and that learning it mid-panic is much harder. Use this as an anecdote only.\n\n## QUESTIONS\n\n- Can you really calm down in 60 seconds, or is that hype?\n- What is the fastest way to calm nerves? Is a physiological sigh faster than box breathing?\n- Why does \"take a deep breath\" often not work? (One fast breath isn't enough; fast deep breaths can make it worse.)\n- Why does my breathing get shallow when I'm anxious, and does shallow breathing make anxiety worse?\n- Why is a longer exhale calming? Does the exact ratio matter?\n- Nose or mouth? Can I do it silently in public or before a call?\n- What if breathing exercises make me feel more anxious or dizzy?\n- How many times a day can I do it? Is 1 minute enough or do I need 5?\n- Does 4-7-8 fit in a minute? (About 3 cycles, with a 7-second hold.)\n- Does this help with panic attacks? (Careful framing. Not a treatment; see a professional.)\n\n## SOURCES\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9873947 | Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.) | Cell Reports Medicine (Stanford) | 2023 | Remote RCT, 108 enrolled (24 mindfulness, 30 cyclic sighing, 21 box, 33 cyclic hyperventilation). 5 min/day for 28 days; participants averaged about 5.8 min/day. Cyclic sighing: slow nose inhale, a second shorter inhale, then a slow full exhale. Daily positive affect rose +1.91 for breathwork vs +1.22 for mindfulness; cyclic sighing +1.89 (p=0.025) and the only arm that beat mindfulness. Cyclic sighing lowered respiratory rate more than mindfulness (p<0.05). State anxiety fell in all groups (sighing −3.85, mindfulness −3.95) with no difference between groups. No change in HRV or resting HR. Limitations: exploratory, mostly Stanford undergraduates, remote, self-reported adherence.\n\nhttps://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html | Cyclic sighing can help breathe away anxiety | Stanford Medicine | 2023 | Plain-language summary. The positive-affect gain was about one-third greater than mindfulness. Slower breathing correlated with greater mood improvement. Some people may feel calmer after one or two sighs, but the researchers recommend about 5 minutes. Spiegel links the exhale to parasympathetic activation. Described as preliminary; excluded people with moderate to severe psychiatric conditions.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8481564 | Benefits from one session of deep and slow breathing on vagal tone and anxiety in young and older adults (Magnon, Dutheil, Vallet) | Scientific Reports | 2021 | n=47 (25 young, 22 older). One 5-min session building from 4s in/4s out to 4s in/6s out. State anxiety fell 26.95 to 23.44 (p<.001); HF-HRV rose (p<.001); RMSSD unchanged. No control group, so test-retest effects can't be ruled out. Closest evidence for the 4-6 pattern in one sitting.\n\nhttps://www.psypost.org/brief-breathing-exercises-blunt-the-body-s-physical-reaction-to-acute-stress/ | Box breathing and prolonged exhalation reduces markers of physiological stress reactivity in response to a virtual Trier Social Stress Test (McAllister, Martaindale, Sutton, Andersen) | PsyPost summary of Comprehensive Psychoneuroendocrinology | 2026 | 66 students in 3 groups. 5 min of box breathing (4-4-4-4) or prolonged exhalation (3s nasal inhale, 6s pursed-lip exhale) before a mock job pitch, plus 1 min after it. The control group's heart rate, self-reported anxiety and salivary alpha-amylase rose; both breathing groups prevented those increases. No difference in cognition. Small sample, pre-recorded judges, no effect sizes in the summary. Useful for the \"before a call\" variation.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/ | Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials (Fincham, Strauss, Montero-Marin, Cavanagh) | Scientific Reports | 2023 | 12 RCTs for the stress outcome, 785 adults. Self-reported stress g = −0.35 (95% CI −0.55 to −0.14), small to medium. Anxiety (k=20) and depressive symptoms (k=18) both g = −0.32. Most studies at moderate risk of bias; the authors say to interpret the results very cautiously.\n\nhttps://pure.solent.ac.uk/en/publications/effects-of-voluntary-slow-breathing-on-heart-rate-and-heart-rate-/ | Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis (Laborde et al.) | Neuroscience & Biobehavioral Reviews 138:104711 | 2022 | 223 studies (172 measured during the session, 16 immediately after one session, 49 after multi-session programs). Vagally mediated HRV increased in all three conditions. Described as low-tech and low-cost, with few adverse effects expected. Single-session evidence is thinner (16 studies).\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10395759/ | Slow breathing for reducing stress: The effect of extending exhale | Complementary Therapies in Medicine | 2023 | 12-week single-blind RCT, 99 enrolled (49 exhale>inhale, 50 equal). Both groups reduced PROMIS Anxiety (about −5.4 vs −4.3) with no significant difference between them (p=0.35, d=0.2). HF-HRV didn't change in either group. Slow breathing helped; the ratio didn't add a measurable benefit.\n\nhttps://pubmed.ncbi.nlm.nih.gov/24380741/ | Breathing at a rate of 5.5 breaths per minute with equal inhalation-to-exhalation ratio increases heart rate variability | PubMed (Int J Psychophysiol) | 2014 | Equal I:E at about 5.5 breaths/min increased HRV. Supports the \"don't obsess over the ratio\" nuance. I read only the title and abstract snippet; cite at title level.\n\nhttps://pubmed.ncbi.nlm.nih.gov/27404329/ | A sigh of relief or a sigh to relieve: The psychological and physiological relief effect of deep breaths (Vlemincx et al.) | Physiology & Behavior | 2016 | Self-reported relief increased in the 5 seconds after sighs, not after breath holds. Muscle tension dropped moderately after sighs, and the effect depended on anxiety sensitivity. Small lab study; I couldn't verify the sample size because the page was blocked.\n\nhttps://www.essex.ac.uk/news/2021/10/15/just-two-minutes-of-doom-and-gloom-on-social-media-can-drag-us-down | Just two minutes of doom and gloom on social media can drag us down (Buchanan, Aknin, Lotun, Sandstrom; PLOS ONE 2021) | University of Essex | 2021 | Two to four minutes of COVID-19 news on a Twitter feed or YouTube video immediately and significantly reduced well-being and optimism vs no exposure. Kindness-related content didn't have that effect. COVID-era study. Supports the mid-scroll framing; the page failed to load (certificate error), so facts are from search snippets.\n\nhttps://www.cuh.nhs.uk/patient-information/hyperventilation/ | Hyperventilation | Cambridge University Hospitals NHS | 2025 (approved 14 Jan 2025) | Over-breathing is a normal stress response that usually settles. Symptoms include frequent yawning and sighing, pins and needles, palpitations, tension in the neck, shoulders and jaw, and light-headedness. Caffeine and talking fast while gasping between sentences can make it worse. Advises regular breathing-control practice and sitting upright.\n\nhttps://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.Hyperventilation-Care-Instructions.ut2508 | Hyperventilation: Care Instructions | Kaiser Permanente | n.d. | Warns against breathing into a plastic bag. Safety support only.\n\nhttps://prowellness.childrens.pennstatehealth.org/how-to-calm-down-fast/ | How to calm down fast | Penn State PRO Wellness | 2021 | Competitor example: 9-tip listicle, 4-7-8 breathing \"repeat as needed,\" no citations, no safety notes. For SERP context only, not for health claims.\n\n## SAFETY\n\n- **Dizziness and tingling come from over-breathing.** Big, fast or gulping breaths blow off CO2 and can cause light-headedness, pins and needles and palpitations (CUH NHS). Breathe gently, at a normal volume, through the nose where possible. If you get dizzy or tingly, stop and breathe normally.\n- **Sit or lean against something** the first few times. NHS breathing leaflets suggest starting seated or lying down if you're prone to dizziness. Don't do it while driving with eyes closed.\n- **The sigh's second inhale is a small sip,** not a second full breath. Do one sigh, not ten in a row.\n- **This script has no breath holds,** which makes it gentler than box breathing or 4-7-8 for people who are pregnant, have heart or lung conditions, or have a history of fainting or panic. Still frame it as \"stop if uncomfortable.\" For readers who try the 4-7-8 or box variants: breath holds aren't for everyone.\n- **Don't force the 6-second exhale.** If it's a strain, use 3-in/5-out or 4-in/5-out. The ratio trial suggests slowing down matters more than hitting exact numbers.\n- **For some people, focusing on the breath raises anxiety.** If it does, open your eyes, look around and name what you see, or just exhale slowly without counting.\n- **Never use a paper or plastic bag** (Kaiser).\n- **Scope:** this can help you feel calmer in the moment. It doesn't treat anxiety, panic disorder or other conditions. Persistent anxiety, frequent panic, chest pain or breathlessness that won't settle needs a clinician; a sudden emergency needs local emergency services. Anyone in crisis: 988 in the US (call or text), or local emergency services.\n- **Evidence caveat to state on the page:** most studies tested about 5 minutes, often practiced daily, mostly in young and healthy samples. No study has tested this exact 60-second sequence.\n\nA few sources rest on search snippets and should be checked before publication: the Essex page (certificate error), the Vlemincx PubMed abstract (blocked), the 5.5 bpm study (title only), the 785-participant figure in Fincham (from a search snippet, not a full-text read), and the McAllister study (a PsyPost summary with no effect sizes). The Harvard mini-relaxation page now redirects to a different domain, so I left it out of SOURCES."
+}

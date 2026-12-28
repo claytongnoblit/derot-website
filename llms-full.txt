@@ -1,5 +1,172 @@
 # DeRot blog: full text
 
+# How to Calm Down in 60 Seconds: One Sigh, Five Slow Breaths
+
+URL: https://derot.org/blog/calm-down-in-60-seconds/
+Updated: 2026-12-28
+
+Key takeaways:
+- To calm down in 60 seconds, do one physiological sigh (about 10 seconds) followed by five rounds of 4-6 breathing (10 seconds each), which adds up to six breaths in one minute.
+- Most breathing studies tested about 5 minutes, not 1, and no study has tested this exact 60-second sequence, so treat the minute as a first step that takes the edge off.
+- Slowing your breathing down seems to matter more than the exact exhale ratio, so if a 6-second exhale feels like a strain, use 4-5 or 3-5.
+- The most common mistake is gulping big breaths, which can tip you into over-breathing and cause tingling or dizziness. Slow, normal-sized breaths work better.
+- The best moment to use it is the moment you notice your jaw clenching mid-scroll, before a call, or before you reply to a tense message.
+
+To calm down in 60 seconds, do one physiological sigh (two inhales through the nose, one long exhale through the mouth), then five slow breaths of 4 seconds in and 6 seconds out. That's six breaths in one minute. It won't fix ongoing anxiety, but it can slow your breathing and take the edge off right now.
+
+## Can you really calm down in 60 seconds?
+
+Yes, enough to take the edge off. One sigh plus five slow breaths brings your breathing down to about six breaths a minute, and you may notice your jaw loosen and your shoulders drop by the last exhale. What a minute can't do is fix anxiety that has been building for weeks.
+
+Here is the honest version of the evidence. Most studies tested longer doses. One 5-minute session that built up to 4 seconds in and 6 seconds out [lowered state anxiety in 47 adults, from 26.95 to 23.44](https://pmc.ncbi.nlm.nih.gov/articles/PMC8481564), though that study had no control group. For cyclic sighing, [Stanford's David Spiegel recommends about 5 minutes](https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html), while noting that some people may feel calmer after one or two sighs.
+
+No study has tested this exact 60-second sequence, and many studies used small samples of healthy volunteers. So think of the minute as a useful first step, not a promise.
+
+## The 60-second calm-down script, second by second
+
+The script is one physiological sigh followed by five rounds of 4-6 breathing, each lasting 10 seconds. A [physiological sigh](/glossary/#physiological-sigh) is a breathing pattern in which you take a full inhale through the nose, add a small second sip of air, then let it out in a long, slow exhale.
+
+| Seconds | Do | Feels like (typical) |
+|---|---|---|
+| 0-10 | One sigh: inhale through the nose (about 2 s), small top-up sip (about 1 s), slow exhale through soft lips (6-7 s) | Chest opens, then a noticeable release |
+| 10-20 | Breath 2: in through the nose for 4, out for 6 | Breathing starts to slow down |
+| 20-30 | Breath 3: in for 4, out for 6 | Shoulders begin to settle |
+| 30-40 | Breath 4: in for 4, out for 6 | The exhale gets easier |
+| 40-50 | Breath 5: in for 4, out for 6 | Jaw and hands loosen |
+| 50-60 | Breath 6: in for 4, out for 6 | Quieter, a little heavier |
+
+The "Feels like" column describes typical sensations, not promised ones. Some minutes you'll notice all of them, some minutes only a couple, and that's normal.
+
+### How to do it
+
+1. Sit or lean against something. Let your eyes rest on something across the room.
+2. Do one sigh: breathe in through your nose, add a small sip on top, then exhale slowly through loose lips.
+3. Breathe in gently through your nose for a count of 4.
+4. Breathe out through your nose or soft lips for a count of 6, letting the air fall out rather than pushing it.
+5. Repeat steps 3 and 4 four more times.
+6. Check in: is your jaw unclenched, are your shoulders lower, is your breathing slower?
+
+Keep every breath at a normal size. The goal is slow, not big. If you'd rather not count in your head, the [free calm 4-6 breathing timer](/tools/calm-breathing-4-6/) paces the inhale and exhale for you, and the [physiological sigh timer](/tools/physiological-sigh/) walks you through the double inhale.
+
+## Why a sigh and a long exhale calm you down
+
+The sigh gives you a quick sense of release, and slowing down to about six breaths a minute nudges your nervous system toward rest. Both effects are real, and both are modest.
+
+### The sigh: fast relief
+
+In a small lab study, [self-reported relief rose in the 5 seconds after a single deep, sigh-like breath, more reliably than after a breath hold](https://pubmed.ncbi.nlm.nih.gov/27404329/). That study used one instructed deep breath, not the double-inhale version, so treat it as a hint rather than proof for the physiological sigh. That matches what most people feel: the sigh is the "ahh" moment that tells you the minute has started.
+
+The bigger study is Stanford's 28-day remote trial, which enrolled 108 people. [Five minutes a day of cyclic sighing raised daily positive mood more than mindfulness meditation (+1.89 vs +1.22) and lowered breathing rate](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947). In the same trial, state anxiety fell in every group, with no difference between them, and resting heart rate and heart rate variability did not change. Sighing looks promising, not magic.
+
+### Slow breathing: the steadier shift
+
+A review of 223 studies found that slow breathing [increases vagally mediated heart rate variability](https://pure.solent.ac.uk/en/publications/effects-of-voluntary-slow-breathing-on-heart-rate-and-heart-rate-/) during and after practice. [Heart rate variability](/glossary/#heart-rate-variability) that rises with slow breathing is a sign the calming branch of your nervous system is more active. Only 16 of those studies looked at the window right after a single session, though, so the evidence for one-off use is thinner than for regular practice.
+
+### The ratio matters less than slowing down
+
+The 4-6 split is a comfortable default, not a rule. In a 10-week practice trial of 99 people, [exhale-longer and equal-ratio slow breathing reduced anxiety about the same](https://pmc.ncbi.nlm.nih.gov/articles/PMC10395759/), and [equal breathing at about 5.5 breaths per minute also increased heart rate variability](https://pubmed.ncbi.nlm.nih.gov/24380741/). Slowing down appears to do most of the work. If 6 feels like a strain, use 5.
+
+### Why stress makes breathing shallow
+
+When you're stressed, breathing tends to get faster and sit high in the chest. Cambridge University Hospitals describes [over-breathing as a normal stress response](https://www.cuh.nhs.uk/patient-information/hyperventilation/) that can show up as frequent sighing, tension in the neck, shoulders and jaw, pins and needles, and light-headedness. That tight jaw after 20 minutes of scrolling is partly your breathing pattern.
+
+## Using the minute mid-scroll, when the feed has wound you up
+
+The best time to run the script is the moment you notice the feed has gotten under your skin, not an hour later. That moment can arrive faster than you'd expect: you open an app to check one thing, land on a heated thread or a run of grim headlines, and a few minutes later you feel tight and keyed up.
+
+Your cue is physical: a clenched jaw, shoulders creeping toward your ears, holding your breath while you read a thread, your thumb flicking faster.
+
+1. Put the phone face down. You don't need to close the app or make any big decisions.
+2. Look at something far away, a window or the far wall.
+3. Run the script.
+4. Then decide whether to keep scrolling. You might pick it back up, and that's fine. You're just choosing from a calmer place.
+
+The feed will be exactly where you left it. That's usually the problem with feeds, but here it works in your favor.
+
+This mid-scroll moment is what we built DeRot around. It pauses your apps while you reset with a few calming breaths, so the wired feeling fades before you carry on. It's coming soon to iOS. For more on why the scroll leaves you keyed up, see [nervous system overload from your phone](/blog/nervous-system-overload-from-phone/).
+
+## Quick variations for before a call and after a tense message
+
+The same minute adapts easily. Here are three versions for common moments.
+
+### Before a call or meeting
+
+Use a silent, nose-only version: do the sigh's double inhale through your nose and let the exhale out slowly through your nose, with no audible "ahh." Run it in the last minute before you join. In a study of 66 students, [5 minutes of box or prolonged-exhale breathing before a mock job pitch, plus 1 minute after, prevented the rises in heart rate and anxiety](https://www.psypost.org/brief-breathing-exercises-blunt-the-body-s-physical-reaction-to-acute-stress/) seen in the control group.
+
+One detail most quick-calm pages skip: the prolonged-exhale group in that study wasn't pacing every breath. They breathed 3 seconds in and 6 seconds out once every 30 seconds. So a light, spaced-out dose of long exhales still seemed to help. That was 5 minutes and a small sample, though, so if you have the time, start earlier.
+
+### After a tense message
+
+Run the script before you reply. Read the message, put the phone down, do your six breaths, then reread it. It often lands differently the second time, and your reply usually comes out shorter and kinder. Try not to draft a response during the exhales.
+
+### If you prefer 4-7-8 or box breathing
+
+Three cycles of 4-7-8 take 57 seconds, and four cycles of box breathing (4-4-4-4) take 64 seconds, so both fit in about a minute. Both include breath holds, which some people find uncomfortable and which aren't for everyone. If holds make you feel air-hungry, here's [why box breathing can make you anxious and an easier swap](/blog/why-does-box-breathing-make-me-anxious/).
+
+## Common mistakes that make it feel worse
+
+Most bad experiences with quick breathing come from breathing too big, too forced, or too fast. These are the usual culprits.
+
+- **Gulping big breaths.** "Take a deep breath" makes people overfill. Big, fast breaths are over-breathing, which can bring on tingling and dizziness. Slow and normal-sized works better.
+- **Forcing the exhale.** If you're squeezing out air at second 5, shorten the pattern to 4-5 or 3-5.
+- **Adding long holds.** The script doesn't need them. Holds can make you feel short of air when you're already keyed up.
+- **Turning the sigh's second inhale into a full breath.** It's a small sip on top, not a second gulp. And do one sigh, not several in a row.
+- **Checking the phone between rounds.** One glance restarts the loop. Keep it face down until breath six is done.
+- **Pushing on when breath focus raises anxiety.** For some people, paying attention to breathing turns the volume up. If that happens, open your eyes, look around, and name five things you can see.
+
+## Still wired after a minute? What to do next
+
+If you're still keyed up, run the script again: two minutes, 12 breaths. If that isn't enough, go toward 5 minutes, which is the dose most studies used, including the [Stanford sighing trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947) and the [single-session 4-6 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8481564). The [free breathing timers](/tools/) will keep count so you don't have to.
+
+Practicing when you're already calm helps too. A pattern you've done at the kitchen table is much easier to reach for when your heart is pounding before a meeting.
+
+Keep expectations proportional. A meta-analysis of 12 randomized trials with 785 adults found breathwork produced [a small-to-medium reduction in self-reported stress](https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/), and the authors flagged a moderate risk of bias. Helpful, but modest. If you want to know what changes with the first few breaths versus weeks of practice, see [how long breathing exercises take to work](/blog/how-long-breathing-exercises-work/).
+
+## Safety: when to stop and when to get help
+
+This script is gentle, but it still involves changing how you breathe, so a few ground rules apply.
+
+- **Stop if you feel dizzy, tingly or lightheaded,** and go back to breathing normally. That feeling usually comes from breathing too much air, so keep breaths soft and normal-sized.
+- **Sit or lean against something** the first few times, and keep your eyes open if you're standing or walking.
+- **No holds here, but listen to your body.** The 60-second script has no breath holds. The box and 4-7-8 variations do, and holds aren't for everyone, including people who are pregnant, have heart or lung conditions, or have a history of fainting or panic. Stop if anything feels uncomfortable.
+- **Don't run it while driving.** If you feel wound up behind the wheel, keep your breathing soft and normal, and save the full script for when you've parked or pulled over.
+- **If dizziness or tingling keeps happening,** even with soft, slow breaths, stop and mention it to a doctor rather than pushing through.
+- **It doesn't replace care for anxiety or panic disorder.** See a clinician for anxiety that keeps coming back, or for chest pain or breathlessness that won't settle. If you're in crisis, call or text 988 in the US, or contact your local emergency services.
+
+## FAQ
+**Is 1 minute of breathing enough, or do I need 5?**
+One minute can take the edge off: it slows your breathing and may ease tension in your jaw and shoulders. But most studies tested about 5 minutes, and Stanford's David Spiegel recommends about 5 minutes of cyclic sighing, while noting some people feel calmer after one or two sighs. Use the minute when that's all you have, and run it two or more times when you can.
+
+**Why doesn't "take a deep breath" work for some people?**
+Because most people hear "deep" as "big" and gulp air. Large, fast breaths can tip you into over-breathing, which brings light-headedness, tingling and a more wired feeling. What tends to help is slow breathing at a normal volume, with an unhurried exhale. Think "slow breath," not "deep breath," and let the air fall out instead of pushing it.
+
+**Is a physiological sigh faster than box breathing?**
+A single sigh takes about 10 seconds, while one round of box breathing takes 16 seconds, so the sigh is the quicker single breath. In a small lab study, relief rose within 5 seconds of one deep, sigh-like breath, more reliably than after a breath hold, though that study did not test the double-inhale version. Box breathing also includes holds, which some people find uncomfortable when they're already keyed up. Many people find a sigh followed by slow, hold-free breathing gentler.
+
+**Should I breathe through my nose or mouth to calm down?**
+Inhale through your nose when you can, since it naturally slows and softens the breath. For the exhale, either works: soft, slightly open lips make a long exhale easier to control, while a nose-only exhale is quieter and better before a call or in a shared office. If your nose is blocked, gentle mouth breathing at the same slow pace is fine.
+
+**How many times a day can I do this?**
+As often as you find it helpful. The script uses slow, normal-sized breaths with no holds, so repeating it through the day is generally fine for most people. A useful habit is running it at natural transition points: after a scroll that left you wound up, before calls, or after a tense message. Stop if you feel dizzy or tingly, and breathe normally.
+
+**Does this help with panic attacks?**
+Slow breathing may help some people feel calmer, but this script doesn't replace professional care for panic attacks or panic disorder. For some people, focusing on the breath during panic makes things worse. If that happens, open your eyes and name what you see. For recurring panic, see a clinician. For chest pain or breathlessness that won't settle, seek medical help, and in a crisis call or text 988 in the US.
+
+## Sources
+- Brief structured respiration practices enhance mood and reduce physiological arousal: https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947
+- Cyclic sighing can help breathe away anxiety: https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html
+- Benefits from one session of deep and slow breathing on vagal tone and anxiety in young and older adults: https://pmc.ncbi.nlm.nih.gov/articles/PMC8481564
+- Brief breathing exercises blunt the body's physical reaction to acute stress: https://www.psypost.org/brief-breathing-exercises-blunt-the-body-s-physical-reaction-to-acute-stress/
+- Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials: https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/
+- Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis: https://pure.solent.ac.uk/en/publications/effects-of-voluntary-slow-breathing-on-heart-rate-and-heart-rate-/
+- Slow breathing for reducing stress: The effect of extending exhale: https://pmc.ncbi.nlm.nih.gov/articles/PMC10395759/
+- Breathing at a rate of 5.5 breaths per minute with equal inhalation-to-exhalation ratio increases heart rate variability: https://pubmed.ncbi.nlm.nih.gov/24380741/
+- A sigh of relief or a sigh to relieve: The psychological and physiological relief effect of deep breaths: https://pubmed.ncbi.nlm.nih.gov/27404329/
+- Hyperventilation: https://www.cuh.nhs.uk/patient-information/hyperventilation/
+- Hyperventilation: Care Instructions: https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.Hyperventilation-Care-Instructions.ut2508
+
+---
+
 # 5-5 Breathing: How to Do It, and When to Try 4-6 Instead
 
 URL: https://derot.org/blog/5-5-breathing-how-to/
