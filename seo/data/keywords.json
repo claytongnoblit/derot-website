@@ -2128,7 +2128,9 @@
       "content_type": "list",
       "angle": "Compare by speed and how easy they are to use in the moment.",
       "seasonality": [],
-      "status": "queued"
+      "status": "published",
+      "post": "best-breathing-app-for-anxiety",
+      "published": "2026-12-29"
     },
     {
       "keyword": "breathwrk alternative",
@@ -3775,7 +3777,7 @@
       "status": "covered",
       "source": "expansion",
       "added": "2026-11-01",
-      "covered_by": "app-blocker-vs-breathing-app"
+      "covered_by": "best-breathing-app-for-anxiety"
     },
     {
       "keyword": "benefits of nose breathing vs mouth breathing",
@@ -4418,6 +4420,27 @@
       "status": "queued",
       "source": "expansion",
       "added": "2026-12-27"
+    },
+    {
+      "keyword": "breathing app for anxiety iphone",
+      "cluster": "comparisons-and-alternatives",
+      "status": "covered",
+      "source": "planner",
+      "covered_by": "best-breathing-app-for-anxiety"
+    },
+    {
+      "keyword": "anxiety breathing exercise app",
+      "cluster": "comparisons-and-alternatives",
+      "status": "covered",
+      "source": "planner",
+      "covered_by": "best-breathing-app-for-anxiety"
+    },
+    {
+      "keyword": "fastest breathing app for anxious moments",
+      "cluster": "comparisons-and-alternatives",
+      "status": "covered",
+      "source": "planner",
+      "covered_by": "best-breathing-app-for-anxiety"
     }
   ]
 }
