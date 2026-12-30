@@ -1080,7 +1080,7 @@
       "angle": "Validate the feeling, explain the comparison and stress loop, offer a reset.",
       "seasonality": [],
       "status": "covered",
-      "covered_by": "how-to-stop-scrolling-instagram-reels"
+      "covered_by": "social-media-fatigue-symptoms"
     },
     {
       "keyword": "feel anxious after social media",
@@ -1118,7 +1118,8 @@
       "content_type": "explainer",
       "angle": "Evidence roundup on feeds and stress hormones in plain language.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "social-media-fatigue-symptoms"
     },
     {
       "keyword": "social media and mental health",
@@ -1155,7 +1156,8 @@
       "content_type": "explainer",
       "angle": "Fatigue as an overloaded system and how small breaks help.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "social-media-fatigue-symptoms"
     },
     {
       "keyword": "dopamine detox",
@@ -4389,9 +4391,11 @@
       "content_type": "explainer",
       "angle": "The felt signs (drained yet still scrolling, irritable, foggy) and a quick mid-scroll reset that eases them without quitting.",
       "seasonality": [],
-      "status": "queued",
+      "status": "published",
       "source": "expansion",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "post": "social-media-fatigue-symptoms",
+      "published": "2026-12-30"
     },
     {
       "keyword": "why is social media exhausting",
