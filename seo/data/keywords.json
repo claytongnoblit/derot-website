@@ -4126,9 +4126,11 @@
       "content_type": "faq",
       "angle": "State plainly what Breathwrk's App Store listing says is free versus paid (with a check date), and point to the free browser timers on /tools/.",
       "seasonality": [],
-      "status": "queued",
+      "status": "published",
       "source": "expansion",
-      "added": "2026-11-22"
+      "added": "2026-11-22",
+      "post": "is-breathwrk-app-free",
+      "published": "2026-12-31"
     },
     {
       "keyword": "tired but wired",
@@ -4445,6 +4447,34 @@
       "status": "covered",
       "source": "planner",
       "covered_by": "best-breathing-app-for-anxiety"
+    },
+    {
+      "keyword": "breathwrk free trial",
+      "cluster": "comparisons-and-alternatives",
+      "status": "covered",
+      "source": "planner",
+      "covered_by": "is-breathwrk-app-free"
+    },
+    {
+      "keyword": "breathwrk pro price",
+      "cluster": "comparisons-and-alternatives",
+      "status": "covered",
+      "source": "planner",
+      "covered_by": "is-breathwrk-app-free"
+    },
+    {
+      "keyword": "breathwrk subscription cost",
+      "cluster": "comparisons-and-alternatives",
+      "status": "covered",
+      "source": "planner",
+      "covered_by": "is-breathwrk-app-free"
+    },
+    {
+      "keyword": "what's free in breathwrk",
+      "cluster": "comparisons-and-alternatives",
+      "status": "covered",
+      "source": "planner",
+      "covered_by": "is-breathwrk-app-free"
     }
   ]
 }

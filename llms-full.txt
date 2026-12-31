@@ -1,5 +1,159 @@
 # DeRot blog: full text
 
+# Is Breathwrk App Free? What's Free and What Pro Costs
+
+URL: https://derot.org/blog/is-breathwrk-app-free/
+Updated: 2026-12-31
+
+Key takeaways:
+- Breathwrk is free to download with in-app purchases, and Breathwrk Free includes limited exercises, limited classes and programs, and 3 new classes daily (checked December 31, 2026).
+- Breathwrk's own website lists two different Pro prices: $12.00 or $5.75 USD/month on the Pro page, and $9.00 or $4.08 USD/month on the homepage, so the price on Apple's purchase sheet is the one to trust.
+- The 7-day free trial is a Pro trial advertised on Breathwrk's website, not on the App Store listing. Treat it as auto-renewing and cancel in iPhone Settings > your name > Subscriptions before it ends, because deleting the app does not cancel.
+- Peloton All-Access, Guide, and App+ members get Breathwrk included. AppOne and Strength+ members have to subscribe separately.
+- If you only need a simple pattern like box, 4-7-8, calm 4-6, or the physiological sigh, the free tier or a free browser timer is likely enough.
+
+Yes, partly. The Breathwrk app is free to download, with in-app purchases. Breathwrk Free gives you a limited set of exercises and classes. Breathwrk Pro is a paid subscription with a 7-day free trial, listed at $9.00 to $12.00 USD a month depending on which Breathwrk page you read. Some Peloton memberships include Breathwrk. Checked December 31, 2026.
+
+A quick disclosure: DeRot makes a breathing-pause app and free browser breathing timers. Breathwrk did not pay to be included, and we earn nothing if you subscribe. Every Breathwrk fact on this page comes from Breathwrk's own website, its App Store listing, or Apple Support. Where those sources don't say something, we write "not stated" instead of guessing.
+
+## Is the Breathwrk app free to download?
+
+Yes. The [US App Store listing shows Breathwrk as "Free · In-App Purchases"](https://apps.apple.com/us/app/id1481804500?l=en-us) and lists the seller as Peloton Interactive, Inc. "Free" means the download and a basic tier cost nothing. The full library sits behind a subscription called Breathwrk Pro.
+
+The listing doesn't say what's free and what's paid, and it doesn't mention a trial. Breathwrk's website has those details, so most of what follows comes from there.
+
+## What's free in Breathwrk vs Pro?
+
+Breathwrk Free gives you a limited set of exercises and classes, plus three new classes a day. Pro adds 100+ exercises, sounds and music, and unlimited breath holds. Here they are side by side, in Breathwrk's own words where it gives them.
+
+Checked December 31, 2026, against [Breathwrk's homepage](https://breathwrk.com/) and [Breathwrk Pro page](https://www.breathwrk.com/breathwrk-pro):
+
+| Feature | Breathwrk Free | Breathwrk Pro |
+|---|---|---|
+| Platforms | iOS, Android, and Web | Not stated |
+| Exercises | Limited access to exercises for energy, stress, and sleep | "100+ personalized exercises" |
+| Classes and programs | Limited access to classes and programs from world-class coaches | "Guided classes and programs from world-class coaches" |
+| New classes | "3 new classes daily" | "3 new immersive classes added daily" |
+| Sounds and music | Not stated | Included |
+| Breath holds | Not stated | "Unlimited" |
+| Price | $0 | $9.00 or $12.00 USD/month billed monthly; $4.08 or $5.75 USD/month billed annually (the two pages differ) |
+| Free trial | Not applicable | "7 Day Free Trial" |
+| Peloton | Breathwrk included with All-Access, Guide, and App+ (tier not stated) | Breathwrk included with All-Access, Guide, and App+ (tier not stated) |
+
+Two caveats. Breathwrk doesn't publish a full list of which exercises are free, so the free set could change without notice. And "not stated" means exactly that. For example, Breathwrk says Pro includes sounds and music, but it doesn't say whether Free has any.
+
+## How much does Breathwrk Pro cost?
+
+Breathwrk's Pro page lists Pro at $12.00 USD a month on the monthly plan, or $5.75 USD a month billed annually. Breathwrk's homepage lists lower prices for the same plans. Neither page is dated, so go by the price on Apple's purchase sheet.
+
+| Breathwrk page | Pro Monthly | Pro Annual | Savings line |
+|---|---|---|---|
+| [Pro page](https://www.breathwrk.com/breathwrk-pro) | $12.00 USD/month | $5.75 USD/month, paid annually | "Save $75 / year" |
+| [Homepage](https://breathwrk.com/) | $9.00 USD/month | $4.08 USD/month | "Save $75/year" |
+
+These are US prices in US dollars. If you use the App Store in another country, prices may differ, and the purchase sheet will show your local currency and the amount you'll actually pay.
+
+Here's our own arithmetic (our inference, not something Breathwrk says): the "$75 a year" saving only adds up with the Pro page's prices. Twelve months at $12.00 is $144, twelve at $5.75 is $69, and the difference is $75. With the homepage's prices the gap is about $59 ($108 vs $48.96). Our guess, and it is only a guess, is that the two pages were updated at different times. One clue points toward the homepage being the newer of the two: the App Store lists a $9.00 in-app purchase named "Breathwrk Premium 900 Monthly," which matches the homepage's monthly price. Breathwrk doesn't say which page is current, though.
+
+### Why the App Store shows 10 different prices
+
+The [US listing shows 10 in-app purchase prices, from $1.99 to $69.99](https://apps.apple.com/us/app/id1481804500?l=en-us), mostly labeled just "Breathwrk Pro," with no billing periods. The $9.00 "Breathwrk Premium 900 Monthly" line is the only one whose name hints at what it is. Breathwrk doesn't match the other lines to plans, so we can't say which is which.
+
+The simple fix: Breathwrk says the [annual and monthly plans are on the settings page in the app](https://breathwrk.com/generalfaqs). Open it and note the price and billing period on the paywall. Then make sure Apple's confirmation sheet shows the same numbers before you confirm with Face ID or your password.
+
+## How does the Breathwrk free trial work?
+
+Breathwrk's homepage and Pro page both advertise a "7 Day Free Trial" for Pro. The App Store listing doesn't mention a trial, and neither web page says what happens when it ends. Assume it turns into a paid subscription unless you cancel.
+
+Timing matters. Breathwrk's billing FAQ says Apple subscribers who [cancel on or after the renewal date will be charged](https://breathwrk.com/subscriptionandbillingfaqs), so cancel before it. [Apple's own guidance is to cancel at least 24 hours before a free trial ends](https://support.apple.com/en-US/118428). Don't count on keeping access after you cancel, either: with some subscriptions, cancelling during a free trial can end access right away. If you're only trying it out, set a reminder for day five or six and decide then.
+
+## How to cancel Breathwrk on iPhone (and get a refund)
+
+On iPhone, you cancel Breathwrk through Apple, not inside the app. Breathwrk's billing FAQ points Apple subscribers to Apple for managing and cancelling their subscription. [Apple's steps](https://support.apple.com/en-US/118428):
+
+1. Open the Settings app.
+2. Tap your name at the top.
+3. Tap Subscriptions.
+4. Tap Breathwrk.
+5. Tap Cancel Subscription and confirm.
+
+If there's no Cancel button, Apple says the subscription is already cancelled. You can also cancel on a Mac, a Windows PC, or at account.apple.com. If Breathwrk doesn't appear in your list at all, Apple has [separate steps for subscriptions that aren't listed](https://support.apple.com/HT212052).
+
+Deleting the app does not cancel the subscription. You stay subscribed until you cancel it through Apple.
+
+For refunds, [Breathwrk's FAQ says that if you cancel on or after the renewal date it cannot refund the charge](https://breathwrk.com/subscriptionandbillingfaqs), and it sends Apple subscribers to Apple's refund page, so that's where to ask. For anything else, Breathwrk's support email is info@breathwrk.com.
+
+## Is Breathwrk free with Peloton?
+
+Yes, with some memberships. Breathwrk says [Peloton All-Access, Guide, and App+ members get Breathwrk included](https://breathwrk.com/), and the App Store listing says the same. [AppOne and Strength+ members need a separate Breathwrk subscription](https://breathwrk.com/subscriptionandbillingfaqs).
+
+To use your Peloton access, sign in to Breathwrk with your Peloton credentials. If you first joined Peloton with Apple or Google sign-in, Breathwrk's billing FAQ says to set a Peloton password with "Forgot Password" and sign in with that.
+
+## Is the Breathwrk free tier enough, or is Pro worth it?
+
+If all you want is a simple [paced breathing](/glossary/#paced-breathing) pattern for a few minutes a day, the free tier or a plain timer is probably enough. Pro is worth paying for if coached classes, structured programs, music, and variety are what keep you practicing.
+
+Why we say that: most of the research is about the breathing, not the app around it. A [2023 meta-analysis of 12 randomized trials with 785 adults](https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/) linked breathwork to a small-to-medium drop in self-reported stress (g = -0.35). Most of those studies had a moderate risk of bias, and the authors urge caution. A [2018 review of 15 studies](https://pubmed.ncbi.nlm.nih.gov/30245619/) found that slow breathing, under 10 breaths per minute, was associated with higher heart rate variability and better emotional control, though the authors note the mechanisms are still under debate. In a [2023 Stanford-led trial of people practicing five minutes a day for a month](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947), exhale-focused [cyclic sighing](/glossary/#cyclic-sighing) gave the biggest daily boost in positive mood. The comparison group did mindfulness meditation, not a sham breathing exercise, so it was a comparison between practices rather than against a placebo ([Stanford Medicine's summary of the 111-person study](https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html)).
+
+None of these patterns needs a big library. Box, 4-7-8, a calm 4-6 rhythm, and the physiological sigh are all on our [free browser breathing tools](/tools/), with no account or subscription: the [box breathing timer](/tools/box-breathing-timer/), the [4-7-8 timer](/tools/4-7-8-breathing-timer/), [calm 4-6 breathing](/tools/calm-breathing-4-6/), and the [physiological sigh guide](/tools/physiological-sigh/). If you're shopping around, our comparison of [free breathing apps and what's actually free in each](/blog/best-free-breathing-apps/) covers more options.
+
+To put it plainly: the free tier suits people who already know a pattern or two and just want a pacer. Pro suits people who like being coached, enjoy music during sessions, or want a program that changes from week to week.
+
+### A note on breath holds and safety
+
+Since Pro advertises unlimited breath holds: holds aren't for everyone. If you're pregnant, or you have a heart or lung condition, epilepsy, or a history of fainting or panic, check with a clinician first. Never practice breath holds in water or while driving. If holds make you feel more anxious, [air hunger may be the reason, and there's an easier swap](/blog/why-does-box-breathing-make-me-anxious/).
+
+More broadly, [the NIH's integrative health center says relaxation techniques are generally safe](https://www.nccih.nih.gov/health/stress/relaxation.htm?nav=cd), though there are rare reports of symptoms getting worse in people with epilepsy, certain psychiatric conditions, or a history of trauma. Breathing doesn't replace care. For ongoing anxiety, sleep problems, or distress, talk to a professional. In a crisis, call or text 988 in the US or contact local emergency services.
+
+## A different moment to breathe: mid-scroll (our app)
+
+DeRot is a different kind of tool, not a breathwork library or a Breathwrk replacement. It meets you mid-scroll, after the feed has already wound you up, and pauses your apps while you reset with a few calming breaths. When you go back to the feed (or put the phone down), your shoulders are a bit lower and your head is clearer. It's coming soon to iOS, and the newsletter on this page is where we'll announce it.
+
+Here's a 30-second [4-6 breathing](/blog/4-6-breathing-how-to/) reset you can do now, no app needed:
+
+1. Look away from the screen or set the phone face down.
+2. Breathe in through your nose for 4 counts.
+3. Breathe out slowly through your nose or soft lips for 6 counts.
+4. Do three rounds (30 seconds), or five if you have closer to a minute.
+
+The longer exhale does most of the work. It tends to feel like easing off the accelerator. If you feel dizzy, lightheaded, or tingly, stop and breathe normally.
+
+## FAQ
+**Is Breathwrk completely free, or do you need Pro?**
+Breathwrk is free to download, and the free tier works on its own. Breathwrk's homepage (checked December 31, 2026) says it includes limited exercises for energy, stress and sleep, limited classes and programs, and 3 new classes daily. You don't need Pro for basic guided breathing. Pro adds 100+ exercises, sounds and music, and unlimited breath holds, at $9.00 to $12.00 USD a month on the monthly plan, depending on which Breathwrk page you read.
+
+**Will I be charged automatically after the Breathwrk free trial?**
+Assume yes. Breathwrk advertises a 7-day free trial for Pro but doesn't say what happens when it ends, so treat it as auto-renewing unless you cancel. On iPhone, go to Settings, tap your name, then Subscriptions. Breathwrk says to cancel before your renewal date. Apple's support page advises cancelling at least 24 hours before the trial ends. With some subscriptions, cancelling during a trial can also end access right away, so a reminder a day or two before the end is the safer plan.
+
+**Does deleting the Breathwrk app cancel my subscription?**
+No. Deleting the app doesn't stop billing, because on iPhone the subscription belongs to your Apple account. To cancel, open Settings, tap your name, tap Subscriptions, choose Breathwrk, and tap Cancel Subscription. If there's no Cancel button, Apple says it's already cancelled. If Breathwrk isn't listed, Apple Support has separate steps for subscriptions that don't appear.
+
+**Can I get a refund for Breathwrk?**
+If you paid through the iPhone App Store, ask Apple, not Breathwrk. Breathwrk's billing FAQ says that if you cancel on or after your renewal date you'll be charged and it can't refund that charge, and it points Apple subscribers to Apple's refund page. For other account or billing questions, Breathwrk's support email is info@breathwrk.com. Cancelling before the renewal date is the surest way to avoid a charge you don't want.
+
+**Why does the App Store show so many Breathwrk prices?**
+The US App Store listing shows 10 in-app purchase prices, from $1.99 to $69.99. Most are labeled just "Breathwrk Pro" with no billing period, and only one, a $9.00 "Breathwrk Premium 900 Monthly" line, says what it is. Breathwrk doesn't explain the rest. Go by the price and billing period on the in-app paywall, and check that Apple's confirmation sheet matches before you confirm the purchase.
+
+**Is Breathwrk Pro worth it if I only want box breathing or 4-7-8?**
+Probably not. Box breathing, 4-7-8, calm 4-6 breathing, and the physiological sigh are simple counted patterns, and the research behind slow breathing is about the pattern, not an app library. Breathwrk's free tier or a free browser timer covers them. Pro makes more sense if you want coached classes, programs, music, or a lot of variety.
+
+## Sources
+- Breathwrk: Breathing Exercises (US App Store listing): https://apps.apple.com/us/app/id1481804500?l=en-us
+- Get exclusive content with Breathwrk Pro: https://www.breathwrk.com/breathwrk-pro
+- Breathwrk is now part of Peloton: https://breathwrk.com/
+- Subscription & Billing FAQs: https://breathwrk.com/subscriptionandbillingfaqs
+- General FAQs: https://breathwrk.com/generalfaqs
+- Cancel a subscription from Apple: https://support.apple.com/en-US/118428
+- If you want to cancel a subscription from Apple (subscription not listed): https://support.apple.com/HT212052
+- How do I cancel a subscription after the free trial on App Store?: https://discussions.apple.com/thread/256105572
+- Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.): https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947
+- Cyclic sighing can help breathe away anxiety: https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html
+- Effect of breathwork on stress and mental health: a meta-analysis of RCTs (Fincham et al.): https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/
+- How Breath-Control Can Change Your Life (Zaccaro et al.): https://pubmed.ncbi.nlm.nih.gov/30245619/
+- Relaxation Techniques: What You Need To Know: https://www.nccih.nih.gov/health/stress/relaxation.htm?nav=cd
+
+---
+
 # Social Media Fatigue Symptoms: Drained but Still Scrolling
 
 URL: https://derot.org/blog/social-media-fatigue-symptoms/
