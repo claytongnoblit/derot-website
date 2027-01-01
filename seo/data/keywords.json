@@ -310,8 +310,9 @@
       "content_type": "how-to",
       "angle": "Cyclic sighing explained, plus a 1-minute and 5-minute timer.",
       "seasonality": [],
-      "status": "queued",
-      "notes": "Stanford Balban 2023 study drives interest."
+      "status": "covered",
+      "notes": "Stanford Balban 2023 study drives interest.",
+      "covered_by": "cyclic-sighing-vs-box-breathing"
     },
     {
       "keyword": "cyclic sighing vs box breathing",
@@ -323,8 +324,10 @@
       "content_type": "comparison",
       "angle": "Head-to-head of the two techniques using both the 5-minute Stanford trial and the 2026 one-minute pilot.",
       "seasonality": [],
-      "status": "queued",
-      "notes": "Few direct comparison pages; press releases and PDFs rank."
+      "status": "published",
+      "notes": "Few direct comparison pages; press releases and PDFs rank.",
+      "post": "cyclic-sighing-vs-box-breathing",
+      "published": "2027-01-01"
     },
     {
       "keyword": "cyclic sighing timer",
@@ -349,7 +352,8 @@
       "content_type": "comparison",
       "angle": "When to use a quick sigh versus a full box breathing round.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "cyclic-sighing-vs-box-breathing"
     },
     {
       "keyword": "extended exhale breathing",
@@ -566,7 +570,8 @@
       "content_type": "comparison",
       "angle": "A decision guide: sigh for fast, 4-6 for steady, box for focus, 4-7-8 for sleep.",
       "seasonality": [],
-      "status": "queued"
+      "status": "covered",
+      "covered_by": "cyclic-sighing-vs-box-breathing"
     },
     {
       "keyword": "breathing exercises for stress",
@@ -3868,9 +3873,10 @@
       "content_type": "explainer",
       "angle": "Why exhale-weighted sighing slows you down, explained plainly with a 60-second script for after a tense feed.",
       "seasonality": [],
-      "status": "queued",
+      "status": "covered",
       "source": "expansion",
-      "added": "2026-11-10"
+      "added": "2026-11-10",
+      "covered_by": "cyclic-sighing-vs-box-breathing"
     },
     {
       "keyword": "cyclic sighing for sleep",

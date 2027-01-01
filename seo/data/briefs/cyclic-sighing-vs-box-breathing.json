@@ -1,0 +1,291 @@
+{
+  "title_options": [
+    "Cyclic sighing vs box breathing: which one fits the moment you're in?",
+    "Cyclic sighing vs box breathing: what the research actually compared",
+    "Cyclic sighing vs box breathing: a fair head-to-head with 60-second scripts"
+  ],
+  "search_intent": "Comparison/decision: the searcher has heard of both techniques (often via the Stanford study) and wants to know which is better, how each works, and which to use when. Wants a quick verdict, a side-by-side, how-to steps, and an honest read of the evidence.",
+  "serp_summary": "Results are split between the Stanford trial itself (PMC, Stanford Medicine release, Huberman Lab page), news write-ups that overclaim (Inc.: \"confirms the 1 style\"), and brand-run head-to-heads (Vayu, Takeroon, WHOOP, Oura, Peloton) that pitch products mid-analysis, cite blogs, declare cyclic sighing the \"winner\" on near-identical numbers, and mostly skip safety and breath-hold guidance. Allostasis Project is the most careful. Common format: short answer, steps for each, Stanford summary, sometimes the 2026 pilot, FAQ. Few give timed scripts, real safety notes, or tie a technique to a specific moment.",
+  "gaps": [
+    "No ranking page puts the Stanford daily numbers side by side (positive mood +1.89 vs +1.84; state anxiety -3.85 vs -3.75; negative mood -1.48 vs -0.83) or says plainly the trial never compared cyclic sighing with box breathing directly; each was compared only with mindfulness.",
+    "Almost nobody notes the trial's box breathing was not fixed 4-4-4-4: count was set per person by a CO2 tolerance test and shortened if straining.",
+    "What the trial did not show is rarely covered: no resting HR, HRV, or sleep change; no advantage over mindfulness on anxiety or negative mood; exploratory, retrospectively registered, mostly undergraduates, small subgroups.",
+    "The 2026 one-minute pilot (Riedl et al.) is overstated elsewhere; honest framing is: both reduced anxiety vs control, no clear winner, box linked to fewer inhibition errors in one small pilot.",
+    "No page pairs a comparison table with a timed 60-second script for each technique.",
+    "No page ties the choice to a real moment in the day (mid-scroll wound-up vs wanting a steady count before a task).",
+    "Real safety guidance on breath holds and lightheadedness is thin or absent on brand pages."
+  ],
+  "outline": [
+    {
+      "h2": "Cyclic sighing vs box breathing: the quick answer",
+      "points": [
+        "Lead with the one-line verdict: cyclic sighing for the wound-up, mid-scroll moment when you need to come down; box breathing if you like a steady structured count and don't mind holds.",
+        "Say plainly that research shows both help and no study shows a clear winner between them.",
+        "Define each quotably: cyclic sighing = double inhale through the nose, then a long slow exhale (about 2x the inhales); box breathing = 4 in, 4 hold, 4 out, 4 hold.",
+        "Place the side-by-side table here: pattern, exhale vs inhale ratio, breath holds, time to feel it, best moment, who should skip it."
+      ]
+    },
+    {
+      "h2": "What is cyclic sighing, and why does the long exhale matter?",
+      "points": [
+        "Steps: full nose inhale, short top-up sip, long slow mouth exhale; exhale about 2x combined inhales (Greater Good).",
+        "Spiegel verbatim: 'the secret to cyclic sighing in particular is that long, slow exhale.'",
+        "Sigh physiology kept proportional: sighs reinflate alveoli (Cleveland Clinic), 'resetter' hypothesis (Vlemincx 2010), each sigh produced a cardiovascular response lasting about 50 s (Vaschillo 2015).",
+        "Physiological sigh vs cyclic sighing: a single sigh vs repeated for minutes; link to physiological sigh timer."
+      ]
+    },
+    {
+      "h2": "What is box breathing, and do you have to hold for 4?",
+      "points": [
+        "Cleveland Clinic steps: exhale fully, 4-4-4-4, 3 to 4 rounds.",
+        "The Stanford box count was set per person (3 to 4, 5 to 6, or 8 to 10 s) and shortened if straining, so 4 is a starting point, not a rule.",
+        "Holds can feel effortful for some; shorten to 2 to 3 s or drop them. Do not claim holds cause anxiety.",
+        "Link to box breathing timer."
+      ]
+    },
+    {
+      "h2": "What did the Stanford study actually compare?",
+      "points": [
+        "Balban 2023: remote RCT, 5 min/day for 28 days, 108 randomized across cyclic sighing, box breathing, cyclic hyperventilation with retention, and mindfulness.",
+        "Side-by-side daily numbers for cyclic sighing vs box.",
+        "Only cyclic sighing beat mindfulness significantly on positive mood, and the gain grew with days practiced; breathwork lowered respiratory rate more than mindfulness.",
+        "Each breathing group was compared with mindfulness, not with each other."
+      ]
+    },
+    {
+      "h2": "What the research does not show",
+      "points": [
+        "No resting HR, HRV, or sleep changes in the 28-day trial.",
+        "Breathwork did not beat mindfulness on state anxiety or negative mood.",
+        "Limitations: exploratory, retrospectively registered, remote, 4 weeks, no follow-up, mostly undergraduates, small subgroups; reported sample sizes vary, use 108 randomized.",
+        "2026 one-minute pilot (Riedl): both reduced state anxiety vs control in daily life, no clear winner; box linked to fewer inhibition errors; describe as a small pilot with university students.",
+        "Context: breathwork overall has a small-to-medium effect on stress (Fincham 2023); slow breathing raises vagally mediated HRV (Laborde 2022). Call out headlines that overclaim, without naming brands harshly."
+      ]
+    },
+    {
+      "h2": "Two 60-second scripts you can use right now",
+      "points": [
+        "Cyclic sighing script: about 5 to 6 slow cycles, with cues on what it feels like (shoulders drop, jaw unclenches). Common mistake: gulping the second inhale; make it a small sip.",
+        "Box breathing script: about 4 rounds at 4 s (or 3 s), gentle holds, no straining. Common mistake: bracing the throat during holds.",
+        "What to do if you feel lightheaded: stop, breathe normally."
+      ]
+    },
+    {
+      "h2": "Which should you use mid-scroll?",
+      "points": [
+        "DeRot view: how you feel after the feed counts for more than the minutes you spent on it, so pick the technique that fits the moment.",
+        "Mid-scroll, jaw-clenched and wired: cyclic sighing, since it has no holds, is easy to copy, and fits in about a minute.",
+        "One light mention: DeRot pauses your apps while you reset with a few calming breaths, meeting you mid-scroll."
+      ]
+    },
+    {
+      "h2": "Which should you pick? Clear if-then picks",
+      "points": [
+        "If you're wound up and want to come down fast, pick cyclic sighing.",
+        "If you like a steady count and a task needing accuracy is next, try box breathing (evidence from one pilot).",
+        "If holds feel effortful, pick cyclic sighing or shorten the holds.",
+        "If you're pregnant, have heart or lung conditions, or a history of fainting, seizures, or panic, check with a doctor before breath holds.",
+        "If you can't decide, either works; pick the one you'll actually do."
+      ]
+    },
+    {
+      "h2": "Safety notes: breath holds and lightheadedness",
+      "points": [
+        "Stop if dizzy, lightheaded, or tingly; keep breaths gentle, don't over-breathe.",
+        "Frequent habitual sighing can feed hyperventilation in ongoing anxiety (Cleveland Clinic).",
+        "Neither technique treats anxiety disorders, panic, or insomnia; persistent issues, talk to a professional; crisis: local emergency services or 988 in the US."
+      ]
+    }
+  ],
+  "questions": [
+    "Is cyclic sighing better than box breathing?",
+    "Is a physiological sigh the same as cyclic sighing?",
+    "How many cyclic sighs should I do, and how fast will I feel it?",
+    "Why does box breathing sometimes make me lightheaded, and do I have to hold for 4 seconds?",
+    "Does either technique raise HRV or lower heart rate?",
+    "Which is better before a presentation or a task that needs focus?",
+    "Can I do cyclic sighing quietly in public?",
+    "Is it bad to sigh a lot?"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.)",
+      "publisher": "Cell Reports Medicine / PMC",
+      "year": "2023",
+      "key_findings": "Remote RCT, 5 min/day for 28 days, 108 randomized. Positive mood: cyclic sighing +1.89, box +1.84, mindfulness +1.22 (ns). Anxiety: -3.85 vs -3.75. Only cyclic sighing beat mindfulness on positive mood. No HR, HRV, or sleep change. No direct CS vs box comparison. Box count set per person by CO2 tolerance test. 10% negative experience. Exploratory, mostly undergraduates."
+    },
+    {
+      "id": "S2",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "title": "Cyclic sighing can help breathe away anxiety",
+      "publisher": "Stanford Medicine",
+      "year": "2023",
+      "key_findings": "Preliminary trial in healthy participants; heart rate didn't change; cyclic sighing benefit grew over the month; Spiegel quotes on slower breathing throughout the day."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/10615806.2026.2659809",
+      "title": "Simply breathing anxiety away? A pilot just-in-time EMA study of one-minute cyclic sighing versus box breathing (Riedl et al.)",
+      "publisher": "Anxiety, Stress, & Coping (Taylor & Francis)",
+      "year": "2026",
+      "key_findings": "Preregistered real-life pilot: about one minute of either technique reduced state anxiety vs control, no clear difference; box linked to fewer inhibition errors; slower reaction times after both. Small student sample (figures unverified)."
+    },
+    {
+      "id": "S4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/",
+      "title": "Effect of breathwork on stress and mental health: a meta-analysis of RCTs (Fincham et al.)",
+      "publisher": "Scientific Reports",
+      "year": "2023",
+      "key_findings": "Stress g = -0.35 across 12 RCTs, 785 adults; anxiety g = -0.32; depressive symptoms g = -0.40; moderate risk of bias."
+    },
+    {
+      "id": "S5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39864026/",
+      "title": "Comparison of square, 4-7-8, and 6 breaths-per-minute breathing (Marchant et al.)",
+      "publisher": "Applied Psychophysiology and Biofeedback",
+      "year": "2025",
+      "key_findings": "84 college students; 6 breaths/min raised HRV more than square or 4-7-8; no mood or BP change; mild over-breathing. PMID match needs verification."
+    },
+    {
+      "id": "S6",
+      "url": "https://ro.uow.edu.au/test2021/5166",
+      "title": "Effects of voluntary slow breathing on HR and HRV: systematic review and meta-analysis (Laborde et al.)",
+      "publisher": "Neuroscience & Biobehavioral Reviews",
+      "year": "2022",
+      "key_findings": "223 studies; slow breathing raised vagally mediated HRV during, after one session, and after programs; few adverse effects expected."
+    },
+    {
+      "id": "S7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4386588",
+      "title": "The effects of sighing on the cardiovascular system (Vaschillo et al.)",
+      "publisher": "Biological Psychology / PMC",
+      "year": "2015",
+      "key_findings": "24 healthy adults; each paced sigh produced a cardiovascular response lasting about 50 s with no habituation."
+    },
+    {
+      "id": "S8",
+      "url": "https://research.vu.nl/en/publications/respiratory-variability-preceding-and-following-sighs-a-resetter-/",
+      "title": "Respiratory variability preceding and following sighs: a resetter hypothesis (Vlemincx et al.)",
+      "publisher": "Biological Psychology (VU Amsterdam)",
+      "year": "2010",
+      "key_findings": "Breathing variability changed after sighs but not in comparable stretches without a sigh; origin of the sigh-as-resetter idea."
+    },
+    {
+      "id": "S9",
+      "url": "https://health.clevelandclinic.org/i-sigh-a-lot-what-does-that-mean/",
+      "title": "I sigh a lot: what does that mean?",
+      "publisher": "Cleveland Clinic",
+      "year": "undated",
+      "key_findings": "About 12 spontaneous sighs per hour typical; sighs reinflate alveoli; frequent sighing can feed hyperventilation and anxiety; see a clinician with dizziness or breathlessness."
+    },
+    {
+      "id": "S10",
+      "url": "https://health.clevelandclinic.org/box-breathing-benefits",
+      "title": "Box breathing benefits",
+      "publisher": "Cleveland Clinic",
+      "year": "undated",
+      "key_findings": "Steps: exhale fully, 4-4-4-4, 3 to 4 rounds; Dr. Melissa Young: 'Stay at your comfort level, making sure you're breathing very gently and not straining.'"
+    },
+    {
+      "id": "S11",
+      "url": "https://greatergood.berkeley.edu/podcasts/item/how_to_breathe_away_anxiety",
+      "title": "How to breathe away anxiety",
+      "publisher": "Greater Good Science Center, UC Berkeley",
+      "year": "undated",
+      "key_findings": "Cyclic sighing steps; exhale about 2x the combined inhales; guided version about 1 minute; Spiegel: 'the secret to cyclic sighing in particular is that long, slow exhale.'"
+    },
+    {
+      "id": "S12",
+      "url": "https://www.healthline.com/health/box-breathing%23benefits",
+      "title": "Box breathing",
+      "publisher": "Healthline",
+      "year": "undated",
+      "key_findings": "Stop and breathe normally if breathless or dizzy; check with a doctor with heart conditions or pregnancy (verify on page)."
+    },
+    {
+      "id": "S13",
+      "url": "https://allostasisproject.org/articles/breathing-exercises-evidence/",
+      "title": "Breathing exercises evidence",
+      "publisher": "Allostasis Project",
+      "year": "undated",
+      "key_findings": "SERP context only: no study ranks these methods across all outcomes; repeated-practice results shouldn't be assumed for a single sigh."
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "The Stanford trial randomized 108 people to 5 minutes a day for 28 days of cyclic sighing, box breathing, cyclic hyperventilation with retention, or mindfulness.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "Daily positive mood rose +1.89 with cyclic sighing and +1.84 with box breathing; state anxiety fell -3.85 and -3.75 respectively.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "Only cyclic sighing was significantly better than mindfulness on positive mood, and its benefit grew with days practiced; no direct cyclic sighing vs box comparison was made.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "The trial found no change in resting heart rate, HRV, or sleep in any group.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "The trial's box breathing count was set per person by a CO2 tolerance test (3 to 4, 5 to 6, or 8 to 10 s per side), shortened if straining.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "90% of participants reported a positive experience and 10% a negative one, not broken down by technique.",
+      "source_id": "S1"
+    },
+    {
+      "fact": "Stanford described the trial as preliminary in healthy participants and reported heart rate didn't change.",
+      "source_id": "S2"
+    },
+    {
+      "fact": "In a 2026 real-life pilot, about one minute of either cyclic sighing or box breathing reduced state anxiety more than control, with no clear difference between them; box was linked to fewer inhibition errors.",
+      "source_id": "S3"
+    },
+    {
+      "fact": "A meta-analysis of 12 RCTs (785 adults) found breathwork had a small-to-medium effect on self-reported stress (g = -0.35).",
+      "source_id": "S4"
+    },
+    {
+      "fact": "In 84 college students, 6 breaths per minute raised HRV more than square or 4-7-8 breathing, with no mood or blood pressure change.",
+      "source_id": "S5"
+    },
+    {
+      "fact": "A meta-analysis of 223 studies found slow breathing raises vagally mediated HRV.",
+      "source_id": "S6"
+    },
+    {
+      "fact": "Each paced sigh produced a cardiovascular response lasting about 50 seconds without habituation.",
+      "source_id": "S7"
+    },
+    {
+      "fact": "In cyclic sighing the exhale is about twice as long as the combined inhales.",
+      "source_id": "S11"
+    },
+    {
+      "fact": "Cleveland Clinic box breathing: exhale fully, then 4 in, 4 hold, 4 out, 4 hold, for 3 to 4 rounds, breathing gently without straining.",
+      "source_id": "S10"
+    },
+    {
+      "fact": "About 12 spontaneous sighs per hour is typical; frequent habitual sighing can promote hyperventilation in anxiety.",
+      "source_id": "S9"
+    }
+  ],
+  "safety_notes": [
+    "Stop if dizzy, lightheaded, or tingly and return to normal breathing; keep breaths gentle and never strain (Cleveland Clinic, Healthline).",
+    "Make the second inhale of a cyclic sigh a small sip, not a gulp, to avoid over-breathing.",
+    "Box breath holds are optional to lengthen: shorten to 2 to 3 s or drop them if effortful. Do not claim holds cause anxiety.",
+    "Check with a doctor before breath-hold practice if pregnant or with heart or lung conditions, a history of fainting, seizures, or panic; the Stanford trial excluded heart disease, glaucoma, seizures, pregnancy.",
+    "Neither technique treats anxiety disorders, panic, or insomnia; use 'may help you feel calmer.' No sleep evidence for either.",
+    "Frequent habitual sighing can feed hyperventilation; breathing retraining with a professional is an option.",
+    "Persistent anxiety, sleep problems, or distress: talk to a professional. In crisis: local emergency services or 988 in the US.",
+    "Riedl 2026 sample details (n=47, timings) are unverified; describe as a small pilot with university students. Verify the Marchant PMID and Healthline pregnancy line before citing."
+  ],
+  "word_count_target": 1900,
+  "dropped_sources": [],
+  "research_notes": "# Research notes: cyclic sighing vs box breathing\n\nChecked 2027-01-01. This compares two techniques, not apps, so steps 5 and 7 (official app pages, App Store listings, how roundups rank apps) mostly don't apply. Where the pages that rank are brand-run, I note it under SERP ANALYSIS. Summary: the strongest evidence is one 28-day Stanford trial and one small 2026 pilot. Neither shows cyclic sighing clearly beating box breathing.\n\n---\n\n## SERP ANALYSIS\n\n**What ranks for \"cyclic sighing vs box breathing\"**\n1. **The Stanford trial itself** (PMC full text, the Huberman Lab publication page, the Stanford Medicine news release). These are primary or near-primary sources.\n2. **News write-ups** (Inc., Inverse, ScienceAlert, MDedge, PsyPost). Headlines like Inc.'s \"confirms the 1 style of breath work that is most effective\" overstate the trial.\n3. **Brand-run head-to-head posts**:\n   - vayu-prana.com (Vayu breathwork app). It opens with a short answer, then has a study table, a \"when to choose which\" table, FAQ, a brief safety section and 8 sources. Its verdict (\"evidence slightly favours cyclic sighing for mood\") is hedged, which is good. It discloses its app once, then pitches it all through the article (promo banner, \"Get Vayu\" buttons). Several claims cite blogs or newsletters instead of the studies. It says the exhale is \"twice as long,\" but its own 3+1 in, 6 out pattern is a 1.5 ratio.\n   - takeroon.com (a supplement brand). It has key takeaways, a verdict table, 6 FAQs, and covers both Balban 2023 and Riedl 2026. It has no safety section and nothing on breath holds. It says cyclic sighing \"wins\" on mood even though the daily gains were nearly the same. It stretches one pilot of 47 students into \"box breathing has the edge before a presentation.\" Its product pitches sit inside the analysis.\n   - theukjournal.co.uk, allostasisproject.org, Peloton, WHOOP and Oura blogs. WHOOP and Oura are wearable companies.\n4. **allostasisproject.org** is the most careful page. It says no study ranks these methods across every outcome, and that results from repeated practice shouldn't be assumed to apply to a single sigh.\n\n**Common format:** short answer, then how-to steps for each technique, a summary of the Stanford study, sometimes the 2026 pilot, FAQ. Few pages give timed scripts or real safety notes, and none ties either technique to a specific moment in the reader's day.\n\n## GAPS AND ANGLE\n\nWhat the pages that rank miss or get wrong, and where we can add something new:\n\n1. **The Stanford trial never compared cyclic sighing with box breathing directly.** Each breathing group was compared only with mindfulness ([PMC9873947](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947)). Cyclic sighing was the only group significantly better than mindfulness on positive mood, and the gain grew the more days people practiced. The raw daily changes were almost the same:\n   - Positive mood: cyclic sighing +1.89, box breathing +1.84\n   - State anxiety: cyclic sighing −3.85, box breathing −3.75\n   - Negative mood: cyclic sighing −1.48, box breathing −0.83\n\n   No page we found puts these numbers side by side.\n2. **The trial's \"box breathing\" was not fixed 4-4-4-4.** The count was set for each person by a CO2 tolerance test (3 to 4 s, 5 to 6 s, or 8 to 10 s per side), and people were told to shorten it if they strained. Almost nobody mentions this.\n3. **What the trial didn't show:**\n   - No change in resting heart rate or HRV in any group. Stanford's release also says heart rate didn't change.\n   - No sleep effects.\n   - Breathwork did not beat mindfulness on state anxiety or negative mood.\n   - It was exploratory and registered after the fact, ran remotely for 4 weeks with no follow-up, and recruited mostly Stanford undergraduates. The breathwork groups were too small to compare with each other reliably.\n   - Reports disagree on the sample size (108 randomized in the paper, 111 in the Stanford release, 114 in press). Use \"108 randomized\" and cite the paper.\n4. **The 2026 one-minute pilot is confirmed**: Riedl et al., *Anxiety, Stress, & Coping*, 2026, [tandfonline](https://www.tandfonline.com/doi/full/10.1080/10615806.2026.2659809). In everyday life, roughly one minute of either technique (about 70 s of cyclic sighing, about 69 s of box breathing) reduced state anxiety more than a control condition, with no clear winner between them. Box breathing was linked to fewer inhibition errors, and reaction times were slower after both. Caveat: the publisher page blocked direct access, and the university PDF wouldn't load. The n=47 students, the mostly young and female sample, and the 70/69 s timings come from search snippets and secondary pages (allostasisproject.org). The writer should describe it as a \"small pilot with university students\" unless the numbers can be verified.\n5. **Why holds might feel worse:** no source we found shows that box breathing's holds make people feel worse. What we do have:\n   - Cleveland Clinic advises \"breathing very gently and not straining.\"\n   - The Stanford protocol told people to shorten the count if they strained.\n   - 10% of all trial participants reported a negative experience, but the paper doesn't break this down by technique.\n\n   So the article can say holds feel effortful to some people and are optional to lengthen, but must not claim holds cause anxiety.\n6. **Breathing ratio:** in cyclic sighing the exhale is about 2x the combined inhales ([Greater Good](https://greatergood.berkeley.edu/podcasts/item/how_to_breathe_away_anxiety)). Box breathing is 1:1 with two holds. David Spiegel, verbatim in that source: \"the secret to cyclic sighing in particular is that long, slow exhale.\"\n7. **The DeRot angle:** match the technique to the moment.\n   - Mid-scroll, when you're wound up: cyclic sighing. It has no holds, one cycle is easy to copy, and it works in about a minute.\n   - Wanting a steady count, or a task that needs accuracy next: box breathing, though that attention result comes from one pilot.\n   - Lead with how the reader feels after the feed, not minutes spent. A 60-second script for each technique plus a comparison table: no page that ranks has both.\n8. **Related evidence that gives the \"which is best\" question context:**\n   - A meta-analysis found breathwork overall has a small-to-medium effect on stress (Fincham 2023).\n   - In a lab study, 6 breaths per minute raised HRV more than square (box) breathing or 4-7-8, with no mood or blood pressure change, and caused mild over-breathing (Marchant 2025).\n   - A systematic review and meta-analysis found slow breathing raises vagally mediated HRV (Laborde 2022).\n\n## QUESTIONS\n\nPeople Also Ask style questions. I couldn't pull Reddit threads directly, so these come from FAQ sections on pages that rank and from the search results.\n- Is cyclic sighing better than box breathing? Does the research favor one?\n- Is a physiological sigh the same as cyclic sighing?\n- How does cyclic sighing work? Why is the long exhale the important part?\n- How many cyclic sighs should I do, and how fast will I feel it? One or two breaths, one minute, or five minutes?\n- Why does box breathing sometimes make me feel more anxious or lightheaded? Do I have to hold for 4?\n- Does either one raise HRV or lower heart rate? (The 28-day trial found no resting change.)\n- Which is better before a presentation or a task that needs focus?\n- Which breathing technique is best for anxiety or for sleep? (We have no sleep evidence for either, and Balban found no sleep effect.)\n- Can I do cyclic sighing with my mouth closed, or in public?\n- Is it bad to sigh a lot?\n\n## SOURCES\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9873947 | Brief structured respiration practices enhance mood and reduce physiological arousal (Balban et al.) | Cell Reports Medicine / PMC | 2023 |\n- Design: remote RCT, 5 min/day for 28 days, data collected June to Sept 2020, registered retrospectively as NCT05304000.\n- Groups: 108 randomized (mindfulness 24, cyclic sighing 30, box breathing 21, cyclic hyperventilation with retention 33).\n- Daily positive mood change: cyclic sighing +1.89 (p=0.025), box +1.84 (p=0.026), hyperventilation +1.97, mindfulness +1.22 (p=0.06, not significant).\n- State anxiety: cyclic sighing −3.85, box −3.75, hyperventilation −1.81, mindfulness −3.95. Within-group changes p<0.0001.\n- Only cyclic sighing was significantly better than mindfulness on positive mood, and the gain grew with days practiced. Breathwork combined and cyclic sighing lowered respiratory rate more than mindfulness (p<0.05).\n- No change in resting HR, HRV or sleep. No direct cyclic sighing vs box comparison. No difference from mindfulness on anxiety or negative mood.\n- Box count was set per person by a CO2 tolerance test (3 to 4, 5 to 6 or 8 to 10 s), shortened if straining.\n- 90% of participants reported a positive experience and 10% a negative one.\n- Exclusions included heart disease, glaucoma, seizures, pregnancy.\n- Authors' limitations: exploratory, remote, 4 weeks with no follow-up, small subgroups, mostly undergraduates.\n\nhttps://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html | Cyclic sighing can help breathe away anxiety | Stanford Medicine | 2023 |\n- Reports 111 volunteers and says the trial was preliminary, with healthy participants only.\n- Positive mood rose 1.91 points/day in the breathing groups vs 1.22 for mindfulness.\n- The cyclic sighing benefit grew over the month. Heart rate didn't change.\n- Includes how-to steps.\n- Verbatim, David Spiegel: \"Controlled breathing exercises may have a more rapid, more direct effect on physiology than mindfulness\". Also: \"They were breathing more slowly not just during the exercise, but throughout the day\".\n\nhttps://www.tandfonline.com/doi/full/10.1080/10615806.2026.2659809 | Simply breathing anxiety away? A pilot, just-in-time ecological momentary intervention study of one-minute cyclic sighing versus box breathing as tools for acute anxiety reduction and attention promotion in real life (Riedl et al.) | Anxiety, Stress, & Coping (Taylor & Francis) | 2026 |\n- Preregistered pilot in everyday life: about 70 s of cyclic sighing vs about 69 s of box breathing vs a control.\n- Both reduced state anxiety more than control, with no clear difference between them.\n- Box breathing was linked to fewer inhibition errors. Reaction times were slower after both.\n- About 47 university students, mostly young and female. These figures come from secondary sources, and the full text couldn't be fetched.\n- Authors say it's unclear how long effects last or whether they generalize.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/ | Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials (Fincham et al.) | Scientific Reports | 2023 |\n- Self-reported stress: g = −0.35 [95% CI −0.55, −0.14], p=0.0009, across 12 RCTs and 785 adults.\n- Anxiety: g = −0.32 (k=20). Depressive symptoms: g = −0.40 (k=18).\n- Moderate risk of bias. The authors urge caution.\n\nhttps://pubmed.ncbi.nlm.nih.gov/39864026/ | Comparison of square, 4-7-8, and 6 breaths-per-minute breathing (Marchant et al.) | Applied Psychophysiology and Biofeedback | 2025 |\n- 84 college students (60% female).\n- 6 breaths/min (4:6 and 5:5 ratios) raised HRV more than square or 4-7-8 breathing, with small-to-medium effects.\n- No meaningful change in blood pressure or mood under any condition. 6 breaths/min caused mild over-breathing.\n- Notes that square and 4-7-8 breathing \"have little empirical support\".\n- Caveat: PubMed showed a browser check when fetched. The PMID-to-paper match comes from the search snippet, so verify it before citing.\n\nhttps://ro.uow.edu.au/test2021/5166 | Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis (Laborde et al.) | Neuroscience & Biobehavioral Reviews | 2022 |\n- 223 studies included.\n- Vagally mediated HRV rose with slow breathing during the session, right after one session, and after multi-session programs.\n- Few adverse effects expected.\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4386588 | The effects of sighing on the cardiovascular system (Vaschillo et al.) | Biological Psychology | 2015 |\n- 24 healthy adults did 10 paced sighs, one every 50 s.\n- Each sigh produced a cardiovascular response lasting about 50 s, with no habituation.\n- Reviews the evidence that sighs restore lung compliance and act as a \"resetter of the respiratory system\".\n\nhttps://research.vu.nl/en/publications/respiratory-variability-preceding-and-following-sighs-a-resetter-/ | Respiratory variability preceding and following sighs: a resetter hypothesis (Vlemincx et al.) | Biological Psychology (VU Amsterdam record) | 2010 |\n- After a sigh, correlated breathing variability increased. No change in comparable stretches without a sigh.\n- The origin of the idea that a sigh \"resets\" breathing.\n\nhttps://health.clevelandclinic.org/i-sigh-a-lot-what-does-that-mean/ | I sigh a lot: what does that mean? | Cleveland Clinic | undated |\n- About 12 spontaneous sighs per hour is typical. Sighs help reinflate alveoli.\n- Prolonged frequent sighing can worsen anxiety by promoting hyperventilation.\n- See a clinician if frequent sighing comes with dizziness, shortness of breath or excessive anxiety.\n\nhttps://health.clevelandclinic.org/box-breathing-benefits | Box breathing benefits | Cleveland Clinic | undated |\n- Steps: exhale fully, then 4 in, 4 hold, 4 out, 4 hold, for 3 to 4 rounds, once or twice a day.\n- Verbatim, Melissa Young, MD: \"Stay at your comfort level, making sure you're breathing very gently and not straining.\"\n\nhttps://greatergood.berkeley.edu/podcasts/item/how_to_breathe_away_anxiety | How to breathe away anxiety | Greater Good Science Center, UC Berkeley | undated |\n- Cyclic sighing steps. The exhale is about 2x the combined inhales, with about 3 cycles minimum, and the guided version lasts about 1 minute.\n- Spiegel quotes: \"the secret to cyclic sighing in particular is that long, slow exhale.\" and \"It's a little unfair to meditation\" (about the 5-min comparison).\n- Note: Spiegel co-founded the self-hypnosis app Reveri.\n\nhttps://www.healthline.com/health/box-breathing%23benefits | Box breathing | Healthline | undated |\n- If breathless or dizzy, stop and breathe normally. Seek care if symptoms persist.\n- Check with a doctor first with a heart condition, a serious illness, or pregnancy. This comes from a search snippet, so verify it on the page before citing.\n\nSERP and context only (not for health claims):\n- https://vayu-prana.com/discover/cyclic-sighing-vs-box-breathing\n- https://www.takeroon.com/blog/cyclic-sighing-vs-box-breathing\n- https://allostasisproject.org/articles/breathing-exercises-evidence/\n- https://www.inc.com/nick-hobson/new-stanford-research-confirms-1-style-of-breath-work-that-is-most-effective-at-reducing-stress-improving-mood.html (an example of overclaiming)\n\n## SAFETY\n\n- **Dizziness:** stop if you feel dizzy, lightheaded or tingly, and go back to normal breathing. Keep breaths gentle and don't over-breathe (Healthline; Cleveland Clinic \"not straining\"). Don't gulp the second inhale of a cyclic sigh; make it a small top-up sip. Even slow paced breathing can cause mild over-breathing (Marchant 2025).\n- **Breath holds (box):** shorten them (2 to 3 s) or drop them if they feel effortful. The Stanford protocol itself told people to shorten the count when straining. Check with a doctor before breath-hold practice if you're pregnant or have a heart or lung condition, a history of fainting or seizures, or panic. The Stanford trial excluded heart disease, glaucoma, seizure history and pregnancy.\n- **Limits of the evidence:** the studies were small, short and in healthy people, mostly students. No evidence that either technique treats anxiety disorders, panic or insomnia. Use \"may help you feel calmer.\"\n- **Frequent sighing** (the habit, not the exercise) can feed hyperventilation in ongoing anxiety (Cleveland Clinic). Breathing retraining with a professional is an option.\n- **Persistent anxiety, sleep problems or distress:** talk to a professional. If in crisis, contact local emergency services or 988 in the US.\n\nSources:\n- [Balban et al. 2023, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947)\n- [Stanford Medicine news](https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html)\n- [Riedl et al. 2026, tandfonline](https://www.tandfonline.com/doi/full/10.1080/10615806.2026.2659809)\n- [Fincham et al. 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/)\n- [Marchant et al. 2025, PubMed](https://pubmed.ncbi.nlm.nih.gov/39864026/)\n- [Laborde et al. 2022](https://ro.uow.edu.au/test2021/5166)\n- [Vaschillo et al. 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4386588)\n- [Vlemincx et al. 2010](https://research.vu.nl/en/publications/respiratory-variability-preceding-and-following-sighs-a-resetter-/)\n- [Cleveland Clinic, sighing](https://health.clevelandclinic.org/i-sigh-a-lot-what-does-that-mean/)\n- [Cleveland Clinic, box breathing](https://health.clevelandclinic.org/box-breathing-benefits)\n- [Greater Good](https://greatergood.berkeley.edu/podcasts/item/how_to_breathe_away_anxiety)\n- [Healthline](https://www.healthline.com/health/box-breathing%23benefits)\n- [Vayu](https://vayu-prana.com/discover/cyclic-sighing-vs-box-breathing)\n- [Takeroon](https://www.takeroon.com/blog/cyclic-sighing-vs-box-breathing)\n- [Allostasis Project](https://allostasisproject.org/articles/breathing-exercises-evidence/)\n- [Inc.](https://www.inc.com/nick-hobson/new-stanford-research-confirms-1-style-of-breath-work-that-is-most-effective-at-reducing-stress-improving-mood.html)"
+}
